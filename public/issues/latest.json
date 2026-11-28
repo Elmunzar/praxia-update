@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T17:01:52Z",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T15:52:18Z",
   "counts": {
     "articles": 544,
     "journals_with_articles": 10,
@@ -6383,6 +6383,30 @@
       "count": 120,
       "articles": [
         {
+          "pmid": "43102641",
+          "title": "Diabetes mellitus, perioperative glycaemic control and infection-related revision arthroplasty: a retrospective cohort study of 5071 patients.",
+          "authors": [
+            "Jacobs MMJ",
+            "Hommel I",
+            "Heesterbeek PJC"
+          ],
+          "abstract": "BACKGROUND: Patients with diabetes mellitus (DM) are at increased risk of postoperative infections and all-cause revision after total joint arthroplasty. This retrospective study aims to investigate whether patients with DM were more likely to undergo revision hip or knee arthroplasty due to infection rather than other indications. In addition, we explored perioperative glycaemic control during revision surgery.\n\nMETHODS: Data on revision arthroplasties was obtained from our revision database and combined with data on DM diagnoses and perioperative glucose measurements. 2,928 rTKA and 2,143 rTHA patients were included, of whom 576 had DM (11.4%). Univariate testing of potential risk factors for infection as revision indication was performed, followed by multivariable logistic regression. Glucose measurements in DM patients were transformed into last preoperative, mean postoperative day 0 (POD + 0) and mean postoperative day 1 (POD + 1) values, and the incidence of hyperglycaemia (glucose ≥ 10 mmol/l) per time point was evaluated. Changes in glucose levels over time were analyzed using a repeated-measures ANOVA.\n\nRESULTS: Infection as revision indication occurred in 10.0% (rTKA) and 16.6% (rTHA) of patients. In rTKA patients, both DM (P = 0.041) and male sex (P = 0.001) were associated with infection as revision indication. In rTHA patients, only male sex was significantly associated with infection (P < 0.001). The mean glucose was 8.5 mmol/l preoperatively, 11.6 mmol/l on POD + 0 (P < 0.001) and 9.8 mmol/l on POD + 1 (P < 0.001).\n\nCONCLUSIONS: This study showed that patients with DM were more likely to have infection as indication for their rTKA than patients without DM, whereas no such finding was observed among patients undergoing rTHA. Male sex was an independent nonmodifiable risk factor for both rTHA and rTKA patients. Postoperative hyperglycaemia occurred in the majority of patients with DM. Future studies should focus on identifying poorly regulated DM patients and investigate whether interventions to optimize glycaemic control can mitigate infection risk in these patients.",
+          "doi": "10.1007/s00402-026-06570-3",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "146",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Nov",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43102641/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06570-3",
+          "journal_key": "aots"
+        },
+        {
           "pmid": "43097160",
           "title": "Trends in inpatient surgical treatment of multifragmentary proximal radius fractures in Germany, 2010-2024: a nationwide analysis of procedure statistics.",
           "authors": [
@@ -9664,34 +9688,6 @@
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42584497/",
           "doi_url": "https://doi.org/10.1007/s00402-026-06432-y",
           "journal_key": "aots"
-        },
-        {
-          "pmid": "42579172",
-          "title": "Tibial bone transport using external fixation in adults: a systematic review.",
-          "authors": [
-            "Giuli C",
-            "Di Pietro G",
-            "Farine F",
-            "Bocchi MB",
-            "Vitiello R",
-            "Palmacci O"
-          ],
-          "abstract": "INTRODUCTION: Tibial bone transport using external fixation is widely employed for the reconstruction of large and complex tibial bone defects; however, indications and surgical strategies remain highly heterogeneous. Tibial bone transport using external fixation is a demanding but reliable reconstructive technique, characterized by low failure rates and generally favorable outcomes despite frequent complications. Adequate soft-tissue management, selective docking-site grafting, and early functional rehabilitation were commonly reported. Further prospective studies are needed to standardize treatment strategies and improve clinical decision-making.  MATERIALS AND METHODS: A systematic review was conducted in accordance with PRISMA guidelines in April 2025, searching PubMed/MEDLINE and the Cochrane Library. Extracted data included patient demographics, comorbidities, indications, defect length, surgical technique, frame type, external fixation time, healing index, complications, failures, and ASAMI bone and functional outcomes. Methodological quality was assessed using the MINORS score and results were synthesized descriptively.\n\nRESULTS: A total of 3543 patients from 89 studies were included. Post-traumatic infection or osteomyelitis accounted for 58.5% of indications. The mean defect length was 7.04 cm. Bifocal bone transport was performed in 82.4% of cases, and circular external fixation was used in 79.0%. Early weight-bearing was allowed in approximately 95% of patients. The mean external fixation time was 11.0 months, with a healing index of 54.2 days/cm. The overall failure rate was 25/2748 (0.9%). Most studies were Level III-IV and were of fair-to-good methodological quality.\n\nCONCLUSION: Tibial bone transport using external fixation is a demanding but reliable reconstructive technique, characterized by low failure rates andgenerally favorable outcomes despite frequent complications. Adequate soft-tissue management, selective docking-site grafting, and early functional rehabilitation were commonlyreported. Further prospective studies are needed to standardize treatment strategies and improve clinical decision-making.\n\nLEVEL OF EVIDENCE: III-IV.",
-          "doi": "10.1007/s00402-026-06438-6",
-          "journal_ta": "Arch Orthop Trauma Surg",
-          "volume": "146",
-          "issue": "1",
-          "pub_year": "2026",
-          "pub_month": "Aug",
-          "pages": "",
-          "pub_types": [
-            "Journal Article",
-            "Systematic Review"
-          ],
-          "section": "Systematic Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42579172/",
-          "doi_url": "https://doi.org/10.1007/s00402-026-06438-6",
-          "journal_key": "aots"
         }
       ]
     },
@@ -11968,6 +11964,56 @@
       "is_new": false,
       "count": 120,
       "articles": [
+        {
+          "pmid": "43102618",
+          "title": "In-hospital management and disposition outcomes for patients with mild traumatic brain injury and isolated traumatic subarachnoid haemorrhage.",
+          "authors": [
+            "Vesterager JD",
+            "Dyrskjøt J",
+            "Aagaard KA",
+            "Riis JJ"
+          ],
+          "abstract": "OBJECTIVE: This study aims to review the in-hospital management and disposition of patients with traumatic brain injury (TBI) and a Glasgow coma score (GCS) ≥ 13 with isolated traumatic subarachnoid haemorrhage.\n\nMATERIALS AND METHODS: Retrospective single-center cohort study, using prospectively collected data from patient charts. All patients admitted to a neurosurgical department at a Danish university hospital, after TBI with radiological confirmed intracranial haemorrhage and GCS ≥ 13, were included. Data on the type of haemorrhage was collected. The outcomes of interest were length of hospital stay (LOS), repeated head CT (RHCT), discharge to in-patient rehabilitation, and neurosurgical intervention. Relative risk (RR) for discharge to inpatient rehabilitation and RHCT was calculated with traumatic subarachnoid haemorrhage (tSAH) as reference for acute subdural haemorrhage (aSDH), traumatic intracerebral haemorrhage (tICH) and epidural haemorrhage (EDH) as a pooled category.\n\nRESULTS: In the period April 1st, 2022, to December 31st, 2024, a total of 127 patients were included. The crude RR of discharge to in-patient rehabilitation was 2.6 (95% CI: 1.1-5.8) for the pooled group compared with tSAH. The crude RR of RHCT was 1.3 (95% CI: 1.1-1.6) for the pooled group compared with tSAH. The mean LOS was 2.0 days for tSAH and 3.2 days for the pooled group. Two patients from the pooled group required neurosurgical intervention. In the tSAH group, antiplatelet treatment did not increase the risk of discharge to inpatient rehabilitation.\n\nCONCLUSION: Patients admitted with mild TBI and isolated tSAH have a shorter LOS, lower risk of RHCT, and a lower risk of requiring inpatient rehabilitation at discharge, compared to patients with mild TBI and other types of intracranial haemorrhage. However, the current study is limited to a single-center retrospective design.",
+          "doi": "10.1007/s00068-026-03383-2",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "52",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Nov",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43102618/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03383-2",
+          "journal_key": "ejtes"
+        },
+        {
+          "pmid": "43102615",
+          "title": "Expanding minimally invasive options in emergency general surgery: a multicentre evaluation of a novel MIS platform.",
+          "authors": [
+            "Cadière B",
+            "Mercoli H",
+            "Keller DS"
+          ],
+          "abstract": "PURPOSE: Emergency general surgery (EGS) carries elevated morbidity, and minimally invasive surgery (MIS) may reduce surgical trauma but remains limited by staffing, logistical, and technical barriers. The Maestro® Platform is a collaborative robotic system designed to enhance surgeon autonomy during MIS. This study compares Maestro-assisted versus conventional laparoscopic EGS, stratified by procedure type.\n\nMETHODS: This multicentre retrospective study compared 24 Maestro-assisted EGS cases (July 2024-April 2025) with 25 consecutive conventional laparoscopic cases performed by the same surgical team. Outcomes analysed included surgery time, conversion rate, postoperative complications, length of stay, and 30-day mortality. Analysis was stratified by procedure type: appendectomy, emergency colectomy, and small bowel obstruction surgery. Additional Maestro cases without baseline comparators were reported descriptively.\n\nRESULTS: Within comparable procedure groups, Maestro-assisted cases showed shorter surgery times: appendectomy (33.5 [31.5-42.3] vs. 76.0 [70.0-81.0] min, p = 0.002), emergency colectomy (135.0 [122.0-165.0] vs. 197.5 [159.3-220.0] min, p = 0.08), and small bowel obstruction (107.0 [28.0-110.0] vs. 108.0 [90.8-127.5] min, p = 0.54). No Maestro cases required conversion to open surgery, compared with 3 of 25 baseline cases (12%). Complication rates and length of stay were similar between groups. No device-related adverse events occurred.\n\nCONCLUSION: In this preliminary procedure-stratified analysis, Maestro-assisted EGS was associated with shorter surgery times and a trend toward shorter length of stay and lower conversion rates in complex procedures such as colectomy, while maintaining comparable safety outcomes. The platform appeared adaptable across diverse emergency indications and may support minimally invasive approaches in emergency settings. Larger, prospective studies will be necessary to confirm these observations and define the role of collaborative robotic platforms in emergency surgical care.",
+          "doi": "10.1007/s00068-026-03396-x",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "52",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Nov",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43102615/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03396-x",
+          "journal_key": "ejtes"
+        },
         {
           "pmid": "43097167",
           "title": "Non-operative management of penetrating abdominal trauma in a low-volume environment: a single center experience.",
@@ -15344,65 +15390,6 @@
           "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42565894/",
           "doi_url": "https://doi.org/10.1007/s00068-026-03281-7",
-          "journal_key": "ejtes"
-        },
-        {
-          "pmid": "42565843",
-          "title": "A prospective study on abdominal trauma: patterns of injury, clinical presentation, organ involvement, associated injuries, and outcomes at a tertiary hospital in Mogadishu, Somalia.",
-          "authors": [
-            "Mohamud AA",
-            "Hassan AI",
-            "Ali AK",
-            "Jubur AA",
-            "Ahmed MR",
-            "Mohamed SS",
-            "Mohamed MM",
-            "Bashir AM"
-          ],
-          "abstract": "BACKGROUND: Trauma is a major global public health problem and one of the leading causes of death and disability worldwide, particularly among individuals younger than 44 years of age. Approximately 6 million people die each year as a result of traumatic injuries, with nearly 90% of these deaths occurring in low- and middle-income countries. Previous epidemiological studies have reported postoperative complication rates ranging from 18% to 42% and mortality rates between 8.5% and 13%.\n\nOBJECTIVE: To evaluate the patterns of injury, clinical presentation, organ involvement, associated injuries, management strategies, and outcomes among adult patients with abdominal trauma in Mogadishu, Somalia.\n\nMETHODS: A prospective observational study was conducted from August 2023 to July 2024 at Mogadishu Somali-Türkiye Recep Tayyip Erdoğan Training and Research Hospital. A total of 146 adult patients with abdominal trauma were enrolled. Data were collected using a pretested structured questionnaire and analyzed using Stata version 16. Univariable and multivariable logistic regression analyses were performed to identify factors independently associated with in-hospital mortality.\n\nRESULTS: The study population consisted predominantly of young adult males, with a mean age of 30.18 ± 9.2 years, and males accounted for 97.3% of all patients. Penetrating trauma was the predominant mechanism of injury (95.9%), with gunshot wounds representing the most common cause (71.9%). The small intestine and colon were the most frequently injured organs, each accounting for 40.4% of cases, and multiple organ injuries were identified in 56.8% of patients. Surgical intervention was performed in 88.4% of patients, while the overall in-hospital mortality rate was 16.4%. Multivariable logistic regression identified intensive care unit (ICU) admission (adjusted odds ratio [AOR] = 12.85; 95% confidence interval [CI]: 2.34-70.59) and delayed surgical intervention (≥ 6 h) (AOR = 107.9; 95% CI: 12.9-903.5) as independent predictors of mortality.\n\nCONCLUSION: Penetrating abdominal trauma, predominantly caused by gunshot wounds, represents the leading mechanism of injury in Mogadishu and primarily affects young adult males. Injuries to the small intestine and colon were the most common, and multiple organ involvement was frequently encountered. Most patients required operative management, and prompt surgical intervention was associated with improved survival. ICU admission and delayed surgical intervention were independent predictors of in-hospital mortality. These findings underscore the urgent need to strengthen trauma care infrastructure, optimize emergency surgical services, and implement preventive strategies tailored to Somalia's high-risk environment.",
-          "doi": "10.1007/s00068-026-03284-4",
-          "journal_ta": "Eur J Trauma Emerg Surg",
-          "volume": "52",
-          "issue": "1",
-          "pub_year": "2026",
-          "pub_month": "Aug",
-          "pages": "",
-          "pub_types": [
-            "Journal Article",
-            "Observational Study"
-          ],
-          "section": "Observational Study",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42565843/",
-          "doi_url": "https://doi.org/10.1007/s00068-026-03284-4",
-          "journal_key": "ejtes"
-        },
-        {
-          "pmid": "42550258",
-          "title": "Comparison of fluoroscopic versus electromagnetic distal locking in humeral shaft osteosynthesis using intramedullary nail: a retrospective study.",
-          "authors": [
-            "Madeja R",
-            "Szeliga J",
-            "Voves J",
-            "Pometlova J",
-            "Konde A",
-            "Janosek J",
-            "Dousa P"
-          ],
-          "abstract": "PURPOSE: Intramedullary nailing is a standard method for osteosynthesis of diaphyseal humeral fractures. Distal locking, however, typically requires fluoroscopic guidance, which increases radiation exposure. This study aimed to compare standard fluoroscopy-guided distal locking with the Ezy-Aim system (Austofix, Australia) based on electromagnetic pulse detection from the perspectives of surgical times, radiation exposure, and complications.\n\nMETHODS: A retrospective study included 58 patients treated for diaphyseal humeral fractures (AO/OTA 12A, 12B) between 2019 and 2023. Group A (n = 28) received osteosynthesis using the Ezy-Aim system; Group B (n = 30) underwent fluoroscopy-guided distal locking. Data on operative time, fluoroscopy time, radiation dose, and complications were analysed.\n\nRESULTS: In all, distal locking was not successful at the first attempt in 14.3% (4/28) of screws placed with Ezy-Aim and 20.0% (6/30) when fluoroscopy was used. Time and dose analyses were performed on the remaining 48 patients. The total surgical time was significantly longer with the Ezy-Aim system (median 58 min) compared to fluoroscopy (median 52 min, p = 0.034), primarily due to the time required for the device assembly. However, distal screw placement was faster with Ezy-Aim (median 12 min vs. 14 min, p = 0.019). Radiation exposure was significantly lower in the Ezy-Aim group (median total dose 418 cGy/cm2 vs. 582 cGy/cm2, p = 0.003). No complications were observed in either group.\n\nCONCLUSIONS: The Ezy-Aim system reduces radiation exposure and speeds up distal screw placement, though it prolongs total operative time due to assembly requirements. This method offers a safe and effective alternative to fluoroscopic guidance for distal locking in humeral shaft fractures.",
-          "doi": "10.1007/s00068-026-03290-6",
-          "journal_ta": "Eur J Trauma Emerg Surg",
-          "volume": "52",
-          "issue": "1",
-          "pub_year": "2026",
-          "pub_month": "Aug",
-          "pages": "",
-          "pub_types": [
-            "Journal Article",
-            "Comparative Study"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42550258/",
-          "doi_url": "https://doi.org/10.1007/s00068-026-03290-6",
           "journal_key": "ejtes"
         }
       ]
