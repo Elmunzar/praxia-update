@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T15:54:32Z",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T19:47:02Z",
   "counts": {
     "articles": 544,
     "journals_with_articles": 10,
@@ -11870,7 +11870,6 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article",
             "Editorial"
           ],
           "section": "Editorial",
