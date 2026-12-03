@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T03:42:47Z",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:22:34Z",
   "counts": {
-    "articles": 543,
+    "articles": 545,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 3
+    "new_issues": 0
   },
   "groups": [
     {
@@ -16,7 +16,7 @@
       "issue": "14",
       "pub_year": "2026",
       "pub_month": "Dec",
-      "is_new": true,
+      "is_new": false,
       "count": 33,
       "articles": [
         {
@@ -1005,7 +1005,7 @@
       "issue": "12",
       "pub_year": "2026",
       "pub_month": "Dec",
-      "is_new": true,
+      "is_new": false,
       "count": 14,
       "articles": [
         {
@@ -1139,7 +1139,8 @@
           "pages": "1425-1435",
           "pub_types": [
             "Journal Article",
-            "Observational Study"
+            "Observational Study",
+            "Validation Study"
           ],
           "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43112897/",
@@ -1774,9 +1775,10 @@
           "pages": "1487-1495",
           "pub_types": [
             "Journal Article",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43112906/",
           "doi_url": "https://doi.org/10.1302/0301-620X.108B12.BJJ-2026-0639.R2",
           "journal_key": "bjj"
@@ -1847,7 +1849,7 @@
       "issue": "12",
       "pub_year": "2026",
       "pub_month": "Dec",
-      "is_new": true,
+      "is_new": false,
       "count": 32,
       "articles": [
         {
@@ -4524,7 +4526,7 @@
       "pub_year": "2026",
       "pub_month": "Nov",
       "is_new": false,
-      "count": 67,
+      "count": 69,
       "articles": [
         {
           "pmid": "41329416",
@@ -4893,6 +4895,65 @@
           "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42752738/",
           "doi_url": "https://doi.org/10.1186/s10195-026-00967-x",
+          "journal_key": "jot_trauma"
+        },
+        {
+          "pmid": "43120220",
+          "title": "Pulsed electromagnetic fields (PEMFs) in complex regional pain syndrome type I (CRPS-I) of the foot: a randomised controlled trial.",
+          "authors": [
+            "Covelli I",
+            "Setti S",
+            "De Terlizzi F",
+            "Raele MV",
+            "Montesardo SC",
+            "Patano C",
+            "Solarino G",
+            "Notarnicola A"
+          ],
+          "abstract": "BACKGROUND: Complex regional pain syndrome type I (CRPS-I) is a condition characterised by pain, swelling, loss of function, trophic skin changes and vasomotor dysfunction. Biophysical stimulation with a specific combination of pulsed electromagnetic field (PEMF) parameters exerts an anti-inflammatory effect, supporting the rehabilitation process.\n\nMATERIALS AND METHODS: We recruited 32 patients with CRPS-I of the foot or ankle, previously treated with an initial course of IV neridronate. Participants were randomised to one of two groups: a treatment programme combining PEMF (1.5 mT, 75 Hz; I-One® therapy, IGEA) for 4 h a day for 60 days and exercises for 30 min a day for 6 weeks (I-One® therapy group), or treatment with exercise only (control group). Patients were clinically assessed at 3, 6 and 12 months with: Visual Analogue Score (VAS), American Orthopaedic Foot and Ankle Society (AOFAS) Ankle-Hindfoot Score, allodynia, hyperalgesia, pain during passive range of motion (ROM), oedema, Roles and Maudsley scores and non-steroidal anti-inflammatory drug (NSAID) intake.\n\nRESULTS: In both groups, VAS was significantly reduced and AOFAS improved significantly compared with baseline at all follow-up points. The I-One® therapy group saw statistically significant improvements compared with the control group at all follow-up points, not only in terms of VAS and AOFAS scores, but also in the resolution of allodynia, hyperalgesia and pain during passive ROM. At 3 months, the I-One® therapy group also showed a significantly lower intake of NSAIDs. The I-One® therapy group showed better patient satisfaction outcomes, with significantly lower Roles and Maudsley scores compared with the control group at 6 and 12 months.\n\nCONCLUSIONS: I-One® therapy in association with a rehabilitation program may offer additional benefits in terms of pain reduction, functional recovery, oedema, allodynia and hyperalgesia resolution and NSAIDs use in CRPS-I of the foot and ankle.\n\nTRIAL REGISTRATION: registered on the ClinicalTrials.gov platform (NCT05922618) on 6 August 2023.\n\nLEVEL OF EVIDENCE: Level II, therapeutic study.",
+          "doi": "10.1186/s10195-026-00966-y",
+          "journal_ta": "J Orthop Traumatol",
+          "volume": "27",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Sep",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Randomized Controlled Trial"
+          ],
+          "section": "Randomized Trial",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120220/",
+          "doi_url": "https://doi.org/10.1186/s10195-026-00966-y",
+          "journal_key": "jot_trauma"
+        },
+        {
+          "pmid": "43120139",
+          "title": "Bone segment transport with all-internal systems (BTN or PABST): a single-center retrospective analysis of 31 cases.",
+          "authors": [
+            "Valentini M",
+            "Smolle MA",
+            "Zötsch S",
+            "Zettl R",
+            "Sagmeister M",
+            "Leithner A",
+            "Puchwein P",
+            "Lanz P"
+          ],
+          "abstract": "BACKGROUND: Bone transport techniques enable biological reconstruction of segmental long bone defects in the lower limb. This study reports the outcomes of patients treated with all-internal bone transport systems, i.e., bone transport nails (BTN) or plate-assisted bone segment transports (PABST), for reconstruction of femoral or tibial defects.\n\nMATERIALS AND METHODS: All patients treated with BTN or PABST for bone segment defects of the tibia or femur at a single university hospital between July 2019 and June 2024 were retrospectively included.\n\nRESULTS: A total of 31 patients were included (mean age 39.6 years [SD, 16.3], 71% men, 22:9 BTN:PABST). The bone defects (18:13 tibia: femur) were postinfectious (19), posttraumatic (9), or due to resection of malignant tumors (3). Median follow-up was 22 months (IQR, 17-37; minimum set at 1 year). The end of transport was reached with all-internal techniques, and limb salvage was achieved in all cases. Median time to transport end was 3.4 (IQR, 2.6-4.9) months, with a median transport length of 75 (IQR, 55-94) mm. Median time to full weight-bearing was 5.4 (IQR, 4.7-7.1) months. Complications were observed in 58% of patients (18/31): deep infections in 16% (5/31; 4/5 persistent, none in posttraumatic bone defects) and mechanical complications in 42% (13/31). At least one reoperation was required for most patients (87%, 27/31); reoperations were exclusively planned in 29% (9/31) of patients. All comparative analyses were conducted in the non-oncological subpopulation (28/31). Rechargings were performed significantly more often at the femoral compared with the tibial site (p = 0.004). Given the limited sample size, no further statistically significant differences between the two techniques or bone sites and no significant risk factors were detected.\n\nCONCLUSIONS: All-internal transport systems can be successfully used to achieve limb salvage and the planned transport length in the biological reconstruction of femoral and tibial bone defects. However, patients must be thoroughly counseled regarding prolonged aftercare, high rates of planned and unplanned reoperations, and the inherent complication risks associated with these complex procedures.\n\nLEVEL OF EVIDENCE: Level III, therapeutic study.",
+          "doi": "10.1186/s10195-026-00962-2",
+          "journal_ta": "J Orthop Traumatol",
+          "volume": "27",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Sep",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120139/",
+          "doi_url": "https://doi.org/10.1186/s10195-026-00962-2",
           "journal_key": "jot_trauma"
         },
         {
@@ -6806,6 +6867,34 @@
       "is_new": false,
       "count": 120,
       "articles": [
+        {
+          "pmid": "43123359",
+          "title": "The influence of different preservation methods on the mechanical in vitro properties of porcine metatarsals in cyclic loading.",
+          "authors": [
+            "Dos Santos V",
+            "Kühlein-Lehr M",
+            "Ketter V",
+            "Ziller V",
+            "Ruchholtz S",
+            "Paletta JRJ",
+            "Bäumlein M"
+          ],
+          "abstract": "INTRODUCTION: Mechanical testing of in vitro specimens is the standard approach for evaluating osteosynthesis materials. In addition to load-to-failure tests, cyclic loading is used to approximate physiological conditions after fracture fixation. The availability of fresh or fresh-frozen human bone is limited, so chemically preserved specimens are used. However, the extent to which chemical fixation alters mechanical behavior remains unclear. The aim of this study was to investigate the influence of different preservation methods on the mechanical stability of plate osteosynthesis under cyclic loading.\n\nMATERIALS AND METHODS: Porcine metatarsals were randomized into seven groups according to preservation methods (n ≥ 19): fresh (control), fresh-frozen (- 20 °C), repeated freeze/thaw cycles, vacuum-sealed and refrigerated (6 °C), or chemically fixed using formalin, ethanol-glycerol, or Thiel fixation. Bone mineral density (BMD) of each specimen was determined by dual-energy X-ray absorptiometry (DXA). Fractured specimens underwent plate osteosynthesis (DCP small fragment set, Synthes®, Germany) and were subjected to 10,000 cycles of submaximal loading. Subsequently, a load-to-failure test was performed to assess the residual stability of the osteosynthesis. Statistical analysis was conducted using IBM SPSS Statistics with a significance level of p < 0.05.\n\nRESULTS: During cyclic loading, there were no significant differences between groups regarding the number of cycles sustained; however, glycerol and vacuum showed higher failure rates. In load-to-failure, formalin-, glycerol- and Thiel-fixed bones showed significantly reduced displacement parameters indicating a diminished plastic deformation capacity. The force-based parameters showed no statistically significant differences.\n\nCONCLUSION: Physical preservation methods had little effect on the stability of plate osteosyntheses in porcine metatarsals under cyclic loading, whereas chemical fixation reduced plastic deformation capacity up to 60-70% (e.g. formalin: 3.21 mm vs. fresh: 9.55 mm). Biomechanical results obtained from chemically preserved bones should therefore be interpreted with caution when comparing to fresh or fresh-frozen bones.",
+          "doi": "10.1007/s00402-026-06582-z",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "146",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43123359/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06582-z",
+          "journal_key": "aots"
+        },
         {
           "pmid": "43117527",
           "title": "Long-term outcomes of two-stage exchange arthroplasty for chronic hip and knee periprosthetic joint infection: treatment-strategy success and competing-risks recurrence after reimplantation.",
@@ -10076,33 +10165,6 @@
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42622668/",
           "doi_url": "https://doi.org/10.1007/s00402-026-06434-w",
           "journal_key": "aots"
-        },
-        {
-          "pmid": "42608504",
-          "title": "Hexapod-assisted limb salvage after talectomy: outcomes of tibiocalcaneal arthrodesis using the TL-hex system.",
-          "authors": [
-            "Guerrero Serrano JA",
-            "Sánchez Morata E",
-            "García López JM",
-            "Mencía González S",
-            "Vilá Y Rico J"
-          ],
-          "abstract": "BACKGROUND: Severe talar destruction due to infection, trauma, avascular necrosis, or neuroarthropathy represents a major reconstructive challenge. Talectomy followed by tibiocalcaneal arthrodesis (TCA) is a limb-salvage option in selected high-risk patients, although optimal fixation remains controversial. Modern hexapod external fixators offer computer-assisted multiplanar control that may improve alignment and fusion after talectomy. The aim of this study was to evaluate the clinical and radiographic outcomes of talectomy followed by TCA using the TL-HEX system in a series of high-risk patients.\n\nMETHODS: A retrospective observational study was conducted between January 2020 and January 2024 including all patients who underwent total talectomy followed by TCA using a TL-HEX circular external fixator. Indications included talar destruction secondary to infection, avascular necrosis, post-traumatic collapse, Charcot neuroarthropathy, and aseptic loosening of total ankle arthroplasty. Primary outcomes were radiographic fusion and hindfoot alignment. Secondary outcomes included time to union, functional scores (AOFAS, EFAS), pain (VAS), complications, and patient satisfaction. Preoperative and final follow-up outcomes were compared using paired statistical tests, with significance set at p < 0.05.\n\nRESULTS: Thirteen patients (mean age 57 years) were included with a mean follow-up of 24 months. Radiographic fusion was achieved in 11 of 13 patients (84.6%) using the TL-HEX alone, with a mean time to union of 22.1 ± 3.1 weeks. Two patients required conversion to intramedullary fixation, both achieving final consolidation. Mean AOFAS score improved from 39.2 ± 10.8 to 74.1 ± 9.7 (p < 0.001), VAS pain score from 5.1 ± 1.2 to 1.4 ± 1.1 (p < 0.001), EFAS score from 3.2 ± 1.8 to 14.3 ± 3.8 (p < 0.001), and SF-36 PCS from 23.4 ± 2.6 to 38.6 ± 3.5 (p < 0.001). Mean final hindfoot alignment was 6.5° of valgus, and all fused patients obtained a stable, plantigrade foot without bracing. No postoperative strut adjustments were required in any patient. Patient satisfaction was high (84.6% satisfied, 15.4% partially satisfied, none dissatisfied). No deep infections, amputations, or neurovascular complications occurred.\n\nCONCLUSION: Tibiocalcaneal arthrodesis using a TL-HEX hexapod fixator appears to be a feasible limb-salvage strategy after talectomy in selected high-risk patients, achieving satisfactory fusion, alignment, and functional improvement in our cohort.\n\nLEVEL OF CLINICAL EVIDENCE: IV.",
-          "doi": "10.1007/s00402-026-06379-0",
-          "journal_ta": "Arch Orthop Trauma Surg",
-          "volume": "146",
-          "issue": "1",
-          "pub_year": "2026",
-          "pub_month": "Aug",
-          "pages": "",
-          "pub_types": [
-            "Journal Article",
-            "Observational Study"
-          ],
-          "section": "Observational Study",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42608504/",
-          "doi_url": "https://doi.org/10.1007/s00402-026-06379-0",
-          "journal_key": "aots"
         }
       ]
     },
@@ -12568,9 +12630,10 @@
           "pages": "",
           "pub_types": [
             "Journal Article",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43102615/",
           "doi_url": "https://doi.org/10.1007/s00068-026-03396-x",
           "journal_key": "ejtes"
@@ -13914,9 +13977,10 @@
           "pub_month": "Oct",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42842002/",
           "doi_url": "https://doi.org/10.1007/s00068-026-03350-x",
           "journal_key": "ejtes"
