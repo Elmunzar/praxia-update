@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T08:22:34Z",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T15:27:07Z",
   "counts": {
     "articles": 545,
     "journals_with_articles": 10,
@@ -737,9 +737,9 @@
           "pages": "3594-3607",
           "pub_types": [
             "Journal Article",
-            "Review"
+            "Scoping Review"
           ],
-          "section": "Review",
+          "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42578445/",
           "doi_url": "https://doi.org/10.1177/03635465261464420",
           "journal_key": "ajsm"
@@ -12894,16 +12894,16 @@
           "authors": [
             "Spencer Netto F",
             "Afifi I",
-            "ElMenyar A",
+            "El-Menyar A",
             "Alahmad M",
             "Khan N",
             "Kloub A",
             "Abdelrahman H",
-            "AlHassani A",
+            "Al-Hassani A",
             "AlMadani A",
             "Peralta R",
             "Rizoli S",
-            "AlThani H"
+            "Al-Thani H"
           ],
           "abstract": "INTRODUCTION: Patients with anatomical damage to the heart after blunt trauma are rarely seen in hospital settings due to their elevated prehospital mortality. The aim of this study is to review our center experience with this entity.\n\nMETHODS: After institutional research board approval, a local Trauma Databank search (Qatar National Trauma Registry) was performed from 2016 to 2025. Cases presented with blunt trauma and anatomical changes to pericardium or heart, detected in imaging or surgery, in patients above 13 years old were diagnosed as blunt anatomical cardiac injury - BACI and included.\n\nRESULTS: Amongst 17542 blunt trauma cases admitted to our Trauma Center during the study period, 15 patients (0.09% incidence) met the inclusion/exclusion criteria. All patients were males, with average age of 43 years (ranges 26-75), with ISS of 32 (ranges 10-75). The most common mechanism of injury was pedestrian struck (5cases -33%). Hypotension at trauma room assessment was common (8 cases - 53% of patients) and 8 patients (53%) required surgery. FAST, echocardiogram and computed tomography were used as diagnostic tools. The patients presented in 4 anatomical patterns: (a) intracardiac/valve damage; (b) pericardial effusion; (c) pericardial laceration and (d) cardiac rupture. Three patients (20%) died, all during emergent surgery and sustaining cardiac rupture.\n\nCONCLUSION: BACI is uncommonly seen at Emergency Departments and carries elevated early mortality in cases with cardiac rupture, requiring high index of suspicion for diagnosis. Different clinical presentations of BACI were observed and described in this series. Further studies with larger number of patients are needed to further clarify possible differences in severity, surgical requirement and mortality according to the BACI structural presentation.",
           "doi": "10.1007/s00068-026-03358-3",
