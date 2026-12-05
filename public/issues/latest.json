@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T15:27:07Z",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:58:31Z",
   "counts": {
-    "articles": 545,
+    "articles": 546,
     "journals_with_articles": 10,
     "journals_searched": 11,
     "new_issues": 0
@@ -4526,7 +4526,7 @@
       "pub_year": "2026",
       "pub_month": "Nov",
       "is_new": false,
-      "count": 69,
+      "count": 70,
       "articles": [
         {
           "pmid": "41329416",
@@ -4895,6 +4895,39 @@
           "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42752738/",
           "doi_url": "https://doi.org/10.1186/s10195-026-00967-x",
+          "journal_key": "jot_trauma"
+        },
+        {
+          "pmid": "43137844",
+          "title": "Lateral extra-articular procedures combined with anterior cruciate ligament reconstruction may improve graft healing quality but not clinical outcomes: a systematic review.",
+          "authors": [
+            "Li X",
+            "Liu G",
+            "Yuan D",
+            "Juma T",
+            "Ergashevich IM",
+            "Dzhumabekov S",
+            "Olzhas B",
+            "Xiao W",
+            "Li Y",
+            "Wei L",
+            "Bai R"
+          ],
+          "abstract": "BACKGROUND: The purpose of this study was to investigate the effects of lateral extraarticular procedures (LEAPs) combined with anterior cruciate ligament reconstruction (ACLR) on graft healing quality and clinical outcomes compared with isolated ACLR.\n\nMETHODS: We systematically searched databases for clinical studies comparing ACLR combined with LEAPs versus isolated ACLR reporting graft signal-to-noise quotient (SNQ) or clinical outcomes. Data on SNQ, Lysholm, International Knee Documentation Committee (IKDC), and Tegner scores; Howell and Ge classifications; and complications were extracted. Methodological quality and results were analyzed descriptively.\n\nRESULTS: Nine studies (one level II, eight level III) were included. SNQ outcomes varied by follow-up duration and LEAP type. Nine studies assessed graft maturation using the SNQ at 6-24 months postoperatively. Most demonstrated significantly lower SNQ values following ACLR combined with LEAPs compared with isolated ACLR, whereas others reported no significant between-group differences, reflecting heterogeneity in reference standards, graft sources, and measurement protocols. Regarding bone tunnel changes, one study showed lower femoral but higher tibial tunnel widening in the combined group, whereas another found comparable tibial tunnel widening. Postoperative Lysholm, IKDC, and Tegner scores were comparable, as were Howell and Ge classifications. Return-to-sports rates and complications did not differ significantly.\n\nCONCLUSIONS: ACLR combined with LEAPs may confer potential benefits in graft healing quality, but available evidence is limited by nonrandomized study designs and substantial heterogeneity. No significant differences in clinical functional scores were observed, and long-term benefits await validation through high-quality randomized controlled trials.\n\nTRIAL REGISTRATION: PROSPERO 2026 CRD420261309163.\n\nLEVEL OF EVIDENCE: Level III, systematic review of II and III studies.",
+          "doi": "10.1186/s10195-026-00963-1",
+          "journal_ta": "J Orthop Traumatol",
+          "volume": "27",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Sep",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "section": "Systematic Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137844/",
+          "doi_url": "https://doi.org/10.1186/s10195-026-00963-1",
           "journal_key": "jot_trauma"
         },
         {
