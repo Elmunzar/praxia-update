@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T15:59:58Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T20:18:04Z",
   "counts": {
-    "articles": 500,
+    "articles": 501,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 1
+    "new_issues": 0
   },
   "groups": [
     {
@@ -4526,7 +4526,7 @@
       "pub_year": "2026",
       "pub_month": "Nov",
       "is_new": false,
-      "count": 70,
+      "count": 71,
       "articles": [
         {
           "pmid": "41329416",
@@ -4865,6 +4865,36 @@
           "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42878961/",
           "doi_url": "https://doi.org/10.1186/s10195-026-00969-9",
+          "journal_key": "jot_trauma"
+        },
+        {
+          "pmid": "43145226",
+          "title": "Spinopelvic alignment changes after unilateral total knee arthroplasty associated with functional recovery.",
+          "authors": [
+            "Bi Z",
+            "Zhu C",
+            "Bi Z",
+            "Wang J",
+            "Wang Z",
+            "Shi X",
+            "Han Y",
+            "Liao S",
+            "Li M"
+          ],
+          "abstract": "BACKGROUND: The biomechanical interaction between knee pathology and spine-pelvis alignment in advanced knee osteoarthritis (KOA) has received increasing attention. This study evaluated short-term changes in spinopelvic alignment after unilateral total knee arthroplasty (TKA) and examined their associations with functional outcomes.\n\nMETHODS: This observational cohort study included 100 patients who underwent unilateral TKA between November 2022 and November 2023. Standing whole-spine radiographs were obtained preoperatively and 6 months postoperatively. Sagittal parameters included spinal tilt (ST), thoracic kyphosis (TK), lumbar lordosis (LL), pelvic incidence (PI), sacral slope (SS), pelvic tilt (PT), sagittal vertical axis (SVA), and PI-LL mismatch. Coronal parameters included Cobb angle, C7 plumb line-central sacral vertical line distance (C7PL-CSVL), and iliac obliquity (IO). Functional outcomes were assessed using the Knee Society Score (KSS) and instrumented timed up and go (iTUG) test.\n\nRESULTS: At 6 months after TKA, ST, LL, and SS increased significantly, whereas PT, SVA, and PI-LL mismatch decreased significantly; PI remained stable. Cobb angle, C7PL-CSVL, and IO also decreased significantly. KSS increased and iTUG time decreased. Multivariable analyses showed that selected preoperative sagittal and coronal parameters, as well as their postoperative changes, were associated with postoperative functional outcomes. These findings describe concurrent short-term radiographic and functional changes and do not establish a causal effect of TKA on spinopelvic alignment.\n\nCONCLUSIONS: Unilateral TKA was followed by short-term changes in standing sagittal and coronal spinopelvic parameters at 6 months. These radiographic changes were associated with functional outcomes, but should be interpreted as early flexible postural readaptation rather than structural remodeling of the spine-pelvis complex. Further studies with longer follow-ups are needed to determine whether these changes persist.",
+          "doi": "10.1186/s10195-026-00965-z",
+          "journal_ta": "J Orthop Traumatol",
+          "volume": "27",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Sep",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145226/",
+          "doi_url": "https://doi.org/10.1186/s10195-026-00965-z",
           "journal_key": "jot_trauma"
         },
         {
@@ -6921,7 +6951,8 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Comparative Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142465/",
@@ -10213,7 +10244,7 @@
       "issue": "2",
       "pub_year": "2026",
       "pub_month": "Dec",
-      "is_new": true,
+      "is_new": false,
       "count": 34,
       "articles": [
         {

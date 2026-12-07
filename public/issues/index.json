@@ -2,6 +2,15 @@
   "base_url": "https://Elmunzar.github.io/praxia-update",
   "issues": [
     {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T20:18:04Z",
+      "count": 501,
+      "journals_with_articles": 10,
+      "pdf_url": "https://Elmunzar.github.io/praxia-update/issues/2026-12-07.pdf",
+      "json_url": "https://Elmunzar.github.io/praxia-update/issues/2026-12-07.json",
+      "app_url": "https://Elmunzar.github.io/praxia-update/?date=2026-12-07"
+    },
+    {
       "date": "2026-12-06",
       "generated_at": "2026-12-06T15:59:58Z",
       "count": 500,
