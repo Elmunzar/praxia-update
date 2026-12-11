@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T23:37:16Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T23:58:29Z",
   "counts": {
-    "articles": 289,
+    "articles": 291,
     "journals_with_articles": 10,
     "journals_searched": 11,
     "new_issues": 1
@@ -7051,272 +7051,141 @@
       "key": "jorthotr",
       "journal": "Journal of Orthopaedic Trauma",
       "ta": "J Orthop Trauma",
-      "volume": "40",
-      "issue": "12S",
-      "pub_year": "2026",
-      "pub_month": "Dec",
-      "is_new": false,
-      "count": 10,
+      "volume": "41",
+      "issue": "1S",
+      "pub_year": "2027",
+      "pub_month": "Jan",
+      "is_new": true,
+      "count": 5,
       "articles": [
         {
-          "pmid": "43023659",
-          "title": "What Is New With Patient-Reported Outcomes Measurement Information System in Orthopaedic Trauma.",
+          "pmid": "43170377",
+          "title": "Setting the Foundation for Orthopaedic Trauma Service, Education, and Research.",
           "authors": [
-            "Sajid MI",
-            "Mir A",
-            "Mir HR"
-          ],
-          "abstract": "Patient-reported outcome measures provide standardized assessment of recovery from the patient's perspective. This review evaluates the emergence of Patient-Reported Outcomes Measurement Information System (PROMIS) as a preferred instrument compared with legacy measures across upper extremity, lower extremity, pelvic, and pediatric injuries. There is evolving evidence to suggest that PROMIS has a strong correlation with traditional scores, reduced respondent fatigue through computer-adaptive testing, and lower floor and ceiling effects. PROMIS holds potential to dictate key clinical decision making and assess cost-effectiveness while highlighting influences of socioeconomic and psychological factors on patient-perceived recovery. Overall, PROMIS offers efficient, sensitive, and comprehensive evaluation, supporting its expanding role in patient-centered orthopaedic outcomes research. The aim of this article was to address the differences and similarities between PROMIS scores and legacy measures and underscore its importance in health care decision making.",
-          "doi": "10.1097/BOT.0000000000003261",
-          "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S1-S4",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023659/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003261",
-          "journal_key": "jorthotr"
-        },
-        {
-          "pmid": "43023658",
-          "title": "Patient-Reported Outcomes in Orthopaedic Trauma: Transforming Care Delivery and Quality Improvement.",
-          "authors": [
-            "Nguyen MP",
-            "Cunningham BP"
+            "Dunbar RP",
+            "Born CT",
+            "Sorkin A"
           ],
           "abstract": "",
-          "doi": "10.1097/BOT.0000000000003271",
+          "doi": "10.1097/BOT.0000000000003270",
           "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S1-S2",
+          "volume": "41",
+          "issue": "1S",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "S1-S3",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023658/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003271",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170377/",
+          "doi_url": "https://doi.org/10.1097/BOT.0000000000003270",
           "journal_key": "jorthotr"
         },
         {
-          "pmid": "43023660",
-          "title": "Lessons Learned from Patient-Reported Outcome Measure Databases for Orthopaedic Trauma Patients: A Rapid Scoping Review.",
+          "pmid": "43170378",
+          "title": "Building Toward International Orthopaedic Trauma Success: Collaborative Models for Sustainable Trauma Care in Low- and Middle-Income Countries.",
           "authors": [
-            "Saxby NE",
-            "Wilson P",
-            "Saxby SM",
-            "Malloy M",
-            "Bagley P",
-            "Miller AN"
+            "Woolley PM"
           ],
-          "abstract": "OBJECTIVES: Patient-reported outcome measures (PROMs) have become increasingly important in orthopaedic surgery as a means to evaluate treatment effectiveness and track patient recovery. Databases that focus on the orthopaedic trauma population and collect PROMs are needed to improve research on patient outcomes. This study aimed to identify large databases currently collecting PROMs in the orthopaedic trauma population.\n\nDATA SOURCES: In collaboration with a research librarian, a rapid scoping review search strategy was developed and searched in PubMed to identify relevant manuscripts published from database inception through February 2026.\n\nSTUDY SELECTION: Studies were included if they evaluated orthopaedic trauma populations and reported PROMs collected within a large, multicenter database or registry. Single-center and single-study datasets were excluded.\n\nDATA EXTRACTION: Title/abstract screening and full-text review, as well as data extraction, were conducted independently by 2 reviewers using Covidence, at each stage. Discrepancies were resolved through discussion and consensus with the research team.\n\nDATA SYNTHESIS: Extracted data included study and registry characteristics, types of PROMs used, and timing of PROM collection. Findings were summarized using a narrative synthesis approach, with descriptive statistics used to characterize the data.\n\nRESULTS: A total of 360 studies were retrieved from PubMed, with 38 proceeding to full-text review and 24 to data extraction. Most studies (87.5%) used the Victorian Orthopaedic Trauma Outcomes Registry, with additional studies using the Swedish Fracture Register and the Norwegian Hip Fracture Register. The most commonly reported PROM was EQ-5D-3L (70.8%), with Glasgow Outcome Scale-Extended, SF-12, and Short Musculoskeletal Function Assessment also reported.\n\nCONCLUSIONS: Few large databases seem to be collecting PROMs, and those contributing to research on patient outcomes are based in Australia, Sweden, and Norway. The development of a large, dedicated orthopaedic trauma database in the United States that systematically collects validated PROMs would substantially expand opportunities for patient-centered outcomes research in this region.\n\nLEVEL OF EVIDENCE: Level III. See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.1097/BOT.0000000000003273",
+          "abstract": "OBJECTIVES: Global orthopaedics initiatives and mission-based surgical programs expanded significantly after World War II as the burden of trauma and disability highlighted the need for orthopaedic care in austere and resource-limited settings. Humanitarian organizations, missionary groups, academic institutions, and professional societies progressively contributed to the evolution of trauma care systems worldwide. The historical evolution, collaborative frameworks, and measurable outcomes associated with global orthopaedic trauma initiatives and trauma system development in low- and middle-income countries were reviewed.\n\nMETHODS: A narrative review of major global orthopaedic trauma initiatives, academic collaborations, and humanitarian programs was performed with emphasis placed on surgical education, implant innovation, trauma systems development, and reported clinical outcomes.\n\nRESULTS: Wartime surgical experience, natural disasters, and humanitarian crises significantly influenced the development of modern global orthopaedic trauma systems. During the Vietnam War, Lewis Zirkle recognized the need for affordable fracture care solutions adapted for resource-limited environments, contributing to the development of SIGN Fracture Care International and fluoroscopy-independent intramedullary fixation systems. The 2010 Haiti earthquake further accelerated international orthopaedic collaboration and trauma education efforts. Organizations including SIGN Fracture Care International, AO Alliance, the Foundation for Orthopedic Trauma, the Orthopaedic Trauma Association, the Institute for Global Orthopaedics and Traumatology, Orthopedic Relief Services International, the Harvard Global Orthopaedic Collaborative, and SONA Global expanded access to fracture care, strengthened surgical education, improved trauma registries, and increased local surgical capacity in low- and middle-income countries. Reported outcomes included improved fracture union rates, earlier mobilization, reduced infection and malunion rates, and expansion of evidence-based trauma care protocols.\n\nCONCLUSIONS: Global Orthopaedic trauma care evolved from episodic humanitarian intervention toward long-term systems-based collaboration emphasizing education, research, local leadership, and institutional partnership. Continued investment in trauma systems development and equitable international collaboration remained essential to improving musculoskeletal care worldwide.\n\nLEVEL OF EVIDENCE: Level V. See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.1097/BOT.0000000000003278",
           "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S5-S10",
+          "volume": "41",
+          "issue": "1S",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "S4-S7",
           "pub_types": [
-            "Journal Article",
-            "Scoping Review"
+            "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023660/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003273",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170378/",
+          "doi_url": "https://doi.org/10.1097/BOT.0000000000003278",
           "journal_key": "jorthotr"
         },
         {
-          "pmid": "43023661",
-          "title": "Utility of Patient-Reported Outcome Measures in Clinical Trauma Practice.",
+          "pmid": "43170379",
+          "title": "Rapid Visualization Assay Identifies Polymicrobial Bacterial Presence in 30 minutes: A Case Report of an Underdiagnosed Pediatric Osteomyelitis.",
           "authors": [
-            "Agoro KS",
-            "Shapiro LM",
-            "Jones CB",
-            "Cunningham BP"
+            "Segal KR",
+            "Born CT",
+            "Navarro J",
+            "Eberson CP",
+            "Garcia DR"
           ],
-          "abstract": "The integration of patient-reported outcomes (PROs) into orthopaedic trauma practice has become increasingly important as health care shifts toward value-based, patient-centered models. While traditional clinical metrics such as radiographic healing and range of motion remain essential, they do not fully capture the functional and psychosocial impact of traumatic injury. PROs provide a means of assessing outcomes directly from the patient perspective, including pain, functional recovery, and quality of life. In orthopaedic trauma, the acute and heterogeneous nature of injury presents unique challenges in clinical decision making, recovery assessment, and long-term outcome evaluation. PROs can enhance shared decision making by aligning treatment strategies with patient goals, providing insight into recovery trajectories over time, and offering a more comprehensive understanding of functional outcomes. In addition, integration of PRO measures into clinical workflows supports more patient-centered care and may contribute to quality improvement initiatives and value-based reimbursement models. Despite challenges, including loss to follow-up, incomplete data collection, and variability in injury patterns, continued refinement of PRO implementation strategies and advancements in data integration and predictive analytics offer opportunities to expand their clinical utility. PROs are an important tool for advancing the assessment and delivery of care in orthopaedic trauma.",
-          "doi": "10.1097/BOT.0000000000003263",
+          "abstract": "The rapid visualization assay (RVA) in conjunction with quantitative confocal microscopy offers a powerful diagnostic aid in the management of complex bone and soft-tissue infections. A 10-month-old previously healthy boy had been diagnosed with osteomyelitis of the proximal humerus. Standard culture data revealed a sole isolate, methicillin-resistant Staphylococcus aureus, from which antibiotic therapy was tailored. However, after failure to improve clinically with antibiotics and an operative debridement, samples of the patient's bone and soft tissue were analyzed using an antibody-based visualization assay and confocal microscopy. This quick, 30-minute process revealed the additional presence of Gram-negative bacteria, which had not previously been identified by conventional microbiologic diagnostics and could explain the lack of improvement with standard treatment. This case illustrates how adjunct rapid diagnostic technologies, such as RVA, can identify polymicrobial infections missed by standard culture methods, potentially enabling more timely and appropriate antimicrobial management.",
+          "doi": "10.1097/BOT.0000000000003284",
           "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S11-S15",
+          "volume": "41",
+          "issue": "1S",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "S8-S12",
           "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023661/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003263",
-          "journal_key": "jorthotr"
-        },
-        {
-          "pmid": "43023662",
-          "title": "Selecting Appropriate Patient-Reported Outcome Measures in Orthopaedic Trauma: A Framework With Foot and Ankle Trauma as a Case Example.",
-          "authors": [
-            "Schweser KM"
-          ],
-          "abstract": "Patient-reported outcome measures (PROMs) have become central to orthopaedic trauma research, quality assessment, and value-based care. However, selecting an appropriate PROM is a nuanced process. Choosing an instrument that lacks validation for a specific injury type may fail to capture clinically relevant domains, systematically misrepresent outcomes in key patient subgroups, introduce bias, obscure treatment effects, and ultimately mislead clinical decision making. This review used foot and ankle trauma as a case example to provide orthopaedic trauma surgeons with a practical, stepwise framework for PROM selection.",
-          "doi": "10.1097/BOT.0000000000003269",
-          "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S16-S21",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023662/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003269",
-          "journal_key": "jorthotr"
-        },
-        {
-          "pmid": "43023663",
-          "title": "The Emergence of Patient Reported Outcomes for the Chest Wall: A PRO Frontier for Orthothoracic Surgery.",
-          "authors": [
-            "Xu JL",
-            "Winter JD",
-            "Cole PA"
-          ],
-          "abstract": "Although multiple patient-reported outcomes (PROs) exist and are integrated into clinical practice for extremities in orthopaedics, the scope of orthopaedics is starting to include chest wall injury. Only recently has a general chest wall injury-specific PRO been developed, the Chest Wall Injury Quality of Life questionnaire (C-QoL). Previous legacy PROs used for patients with chest wall injuries vary between the PROMIS (Patient-Reported Outcomes Measurement Information System) Global Health (PROMIS 10), 36-Item Short-Form Health Survey (SF-36), 12-Item Short-Form (SF-12), RAND 36-Item Health Survey, EuroQol (EQ-5D-5L), and McGill Pain Questionnaire (MPQ). These tools, intentionally general, do not capture the nuances of symptoms and have not been validated in populations with chest wall injuries. Future research would benefit from standardized and specific chest wall functional outcome tools, as the field is multidisciplinary and guidelines continue to be developed.",
-          "doi": "10.1097/BOT.0000000000003268",
-          "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S22-S26",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023663/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003268",
-          "journal_key": "jorthotr"
-        },
-        {
-          "pmid": "43023664",
-          "title": "Quantifying the Impact of Postoperative Complications Using PROMIS-Global Physical Health Scores in Orthopaedic Trauma Patients.",
-          "authors": [
-            "Thomas GM",
-            "Zeller NP",
-            "Dornan LD",
-            "Rivard RL",
-            "Vang S",
-            "Agoro KS",
-            "Cunningham BP",
-            "Nguyen MP",
-            "Busel GA"
-          ],
-          "abstract": "OBJECTIVES: This study aimed to (1) correlate orthopaedic trauma postoperative complications and PROMIS-GPH scores and (2) quantify the impact of complications on reduction of scores.\n\nDESIGN: Retrospective cohort study.\n\nSETTING: Multicenter of 3 institutions.\n\nPATIENT SELECTION CRITERIA: Included were all orthopaedic trauma patients with operative injuries from 2018 to 2024 who completed at least 1 postoperative PROMIS-Global Physical Health (PROMIS-GPH) survey at 6 weeks, 3 months, 6 months, or 1 year.\n\nOUTCOME MEASURES AND COMPARISONS: Primary study outcome was the development of major or minor complications. Major complications were defined as any fracture-related reoperation within 1 year or fracture-related readmission within 90 days. Minor complications were defined as symptomatic hardware removal within 1 year or 90-day readmission or emergency department visit. Average PROMIS-GPH scores at each timepoint was compared between patients with major or minor complications and no complications.\n\nRESULTS: A total of 3475 orthopaedic trauma patients with operative injuries who completed at least 1 postoperative PROMIS-GPH survey were included. Female patients were 62.1% of the cohort. Average age of the entire cohort was 58.4 (range 18-103). The most common fracture subtypes were ankle injuries (21.9%) and hip injuries (21.8%). Of all patients, 9.2% had major complications and 13.6% minor complications. Of patients with no complications, 29.3% were in the lowest PROMIS-GPH quartile at some timepoint compared with 36.1% with minor complications and 43.6% with major complications (P < 0.0001). Being in the lowest quartile of PROMIS-GPH scores was a significant predictor of major complications (aOR 1.5, 95% confidence interval: 1.2-2.0, P = 0.002). At all timepoints, patients with no complications had significantly higher scores than patients with major or minor complications, by at least an average 1.5 points.\n\nCONCLUSIONS: Significant associations between postoperative major or minor complications and poor PROMIS-GPH scores existed in orthopaedic trauma patients presenting for operative management.\n\nLEVEL OF EVIDENCE: Level III, Retrospective Cohort Study. See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.1097/BOT.0000000000003279",
-          "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S27-S32",
-          "pub_types": [
-            "Journal Article",
-            "Multicenter Study",
-            "Observational Study"
-          ],
-          "section": "Observational Study",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023664/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003279",
-          "journal_key": "jorthotr"
-        },
-        {
-          "pmid": "43023665",
-          "title": "Impact of Social Determinants of Health on Patient-Reported Outcome Measures and Survey Completion in Orthopaedic Trauma.",
-          "authors": [
-            "Zeller NP",
-            "Thomas GM",
-            "Rivard RL",
-            "Vang S",
-            "Peterson TA",
-            "Agoro KS",
-            "Cunningham BP",
-            "Nguyen MP",
-            "Morshed S"
-          ],
-          "abstract": "OBJECTIVES: To compare demographic characteristics and social determinants of health between patients who completed at least one Patient-Reported Outcomes Measurement Information System Global Health 10 (PROMIS) survey and patients who did not, and to identify patient factors associated with worse PROMIS outcomes among patients who completed surveys.\n\nDESIGN: Retrospective cohort.\n\nSETTING: Multicenter metropolitan health care system.\n\nPATIENT SELECTION CRITERIA: Orthopaedic trauma surgical patients from 2018 to 2024.\n\nOUTCOME MEASURES AND COMPARISONS: Completion of at least one PROMIS survey defined patients as completers, and those who did not complete a survey was classified as noncompleters. Area Deprivation Index (ADI) was calculated from 1 (least deprived) to 10 (most deprived) and grouped into quintiles. A logistic regression model was used to identify predictors of PROMIS completion and outcomes based on demographics, comorbidities, and ADI.\n\nRESULTS: A total of 5713 patients were included (3433 women; average age 60.0 ± 20.2 years). There were 3451 PROMIS completers (60.4%). Asian patients (odds ratio [OR]: 0.49, 95% CI: 0.34-0.70, P < 0.001), Black or African American patients (OR: 0.36, 95% CI: 0.29-0.45, P < 0.001), Hispanic or Latino patients (OR: 0.44, 95% CI: 0.33-0.58, P < 0.001), and patients in the highest quintile ADI (OR: 0.51, 95% CI: 0.41-0.65, P < 0.001), as well as those with higher ADI (OR: 0.53, 95% CI: 0.45-0.63, P < 0.001) and medium ADI (OR: 0.76, 95% CI: 0.65-0.90, P = 0.004), were significantly less likely to complete PROMIS surveys. Black or African American patients (OR: 2.89, 95% CI: 2.04-4.08, P < 0.001), Hispanic or Latino patients (OR: 2.43, 95% CI: 1.59-3.73, P < 0.001), and patients in the highest ADI quintile (OR: 1.86, 95% CI: 1.34-2.59, P < 0.001), as well as those with higher ADI (OR: 1.52, 95% CI: 1.20-1.92, P = 0.004), medium ADI (OR: 1.43, 95% CI: 1.17-1.76, P = 0.002), and lower ADI (OR: 1.22, 95% CI: 1.01-1.48, P = 0.04), were significantly more likely to be in the lowest PROMIS score quartile.\n\nCONCLUSIONS: Race/ethnicity and higher ADI were independently associated with poor PROMIS survey completion and worse outcomes following orthopaedic trauma. These findings underscore the need for targeted interventions to improve survey completion and outcomes among socioeconomically disadvantaged populations.\n\nLEVEL OF EVIDENCE: Prognostic, Level III. See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.1097/BOT.0000000000003272",
-          "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S33-S38",
-          "pub_types": [
-            "Journal Article",
-            "Multicenter Study"
+            "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023665/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003272",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170379/",
+          "doi_url": "https://doi.org/10.1097/BOT.0000000000003284",
           "journal_key": "jorthotr"
         },
         {
-          "pmid": "43023666",
-          "title": "The Intersection of Mental Health and Orthopaedic Trauma Outcomes.",
+          "pmid": "43170380",
+          "title": "Plasma Metabolomic Profiling Discriminates Fracture-Related Infection From Uninfected Controls: A Prospective Case-Control Pilot Study.",
           "authors": [
-            "Vallier HA"
+            "Arora D",
+            "Ghosh P",
+            "Hill LC",
+            "Barger M",
+            "Slaven JE",
+            "Malek S",
+            "Rajwa B",
+            "Natoli RM"
           ],
-          "abstract": "Trauma not only causes physical injuries but also creates long-lasting psychological effects. Posttraumatic stress disorder, anxiety, or depression can be commonly observed in patients after major trauma. Recent evidence has recommended the implementation of supportive recovery programs by trauma centers to address these important mental health conditions in trauma patients. Patient-reported outcomes play an essential role in both screening for and monitoring improvement in various mental health conditions. The purpose of the study was to review common patient-reported outcome measures and their impact on trauma recovery and patient outcomes.",
-          "doi": "10.1097/BOT.0000000000003262",
+          "abstract": "OBJECTIVES: To compare profiles of small-molecule metabolites in plasma between patients with fracture-related infection (FRI) and uninfected fracture controls and assess classifier discrimination of FRI status.\n\nDESIGN: Single-center, prospective pilot case-control study, no a priori sample-size calculation.\n\nSETTING: Level I trauma center.\n\nPATIENT SELECTION: Adults aged 18 years and older with an extremity, pelvic ring, or acetabular fracture surgically treated with a retained implant, enrolled at a Level I trauma center. FRI was defined by international FRI Consensus Group criteria; controls were fracture patients who remained infection free for ≥6 months.\n\nOUTCOME MEASURES AND COMPARISONS: Untargeted plasma metabolomic profiling (>6600 metabolites) was performed using ultra-performance liquid chromatography-tandem mass spectrometry. Differential abundance analysis, principal component analysis, partial least squares-discriminant analysis (PLS-DA), and weighted gene coexpression network analysis were performed. Random forest, Elastic Net, support vector machine (SVM), and XGBoost classifiers were evaluated via cross-validation and a held-out test, with permutation/bootstrap validation.\n\nRESULTS: Twenty-three FRI (mean age 47.4 [range 24-71], 17 male) and 22 infection-free control patients (mean age 48.8 [range 24-67], 15 male) were included. Enrolled fractures included Orthopaedic Trauma Association (OTA)/AO types 12-A, 2R3-A, 2U2-A/B, 32-B, 41-A/B/C, 42-A/B/C, 43-A/B/C, 44-B/C, 62-B/C, and 82-C. Seventy-one metabolites differed significantly between FRI and uninfected fracture control groups (18 up and 53 down in FRI). PLS-DA model effectively differentiated between groups. For discriminating FRI from controls, the 4 classifiers evaluated achieved a mean receiver operating characteristic-area under the curve (ROC-AUC) of 0.92-0.98 (cross-validation) and up to 1.0 (held-out), with above-chance permutation results.\n\nCONCLUSIONS: Plasma metabolomics revealed a distinct FRI signature and supports high-performing diagnostic classifiers as a potential adjunct to standard clinical assessment.\n\nLEVEL OF EVIDENCE: Prognostic Level III. See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.1097/BOT.0000000000003291",
           "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S39-S43",
+          "volume": "41",
+          "issue": "1S",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "S13-S19",
           "pub_types": [
-            "Journal Article",
-            "Review"
+            "Journal Article"
           ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023666/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003262",
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170380/",
+          "doi_url": "https://doi.org/10.1097/BOT.0000000000003291",
           "journal_key": "jorthotr"
         },
         {
-          "pmid": "43023667",
-          "title": "Current Challenges and Future Directions for Patient-Reported Outcome Measures in Orthopaedic Research.",
+          "pmid": "43170381",
+          "title": "Twenty Years of Grant-Funded Research by the Foundation for Orthopedic Trauma (FOT): What Impact Have We Made?",
           "authors": [
-            "Parry JA",
-            "Slobogean GP",
-            "O'Hara NN"
+            "Kwong B",
+            "Andriani NT",
+            "Gage MJ",
+            "Johnson JP",
+            "Spitler C",
+            "Natoli RM",
+            "Yoon RS",
+            "Foundation for Orthopedic Trauma Research Consortium"
           ],
-          "abstract": "The use of patient-reported outcome measures (PROMs) in orthopaedic surgery is widespread. The American Board of Orthopaedic Surgeons recently incorporated PROM collection into the board approval process, and the Centers for Medicare & Medicaid Services has instituted mandates for PROM collection in hip and knee arthroplasty patients. However, the use of PROMs as the sole primary outcome in orthopaedic research has challenges including (1) a high administrative and cognitive burden in their collection, leading to low participation rates; (2) using PROMs that were developed without the input of the specific patient population being investigated; (3) challenges comparing the relative recovery of individual patients, limiting the interpretability of their findings; and (4) insensitivity to detecting meaningful differences in adverse events between treatment groups. The purpose of this review was to examine these challenges and to offer future directions for conducting PROMs research that is meaningful to both patients and physicians, specifically by incorporating PROMs into patient-centered hierarchical composite outcomes for analysis using the win ratio method.",
-          "doi": "10.1097/BOT.0000000000003276",
+          "abstract": "OBJECTIVES: The aim of this study was to characterize both the amount of research funding and the publication rates of research projects funded by the Foundation for Orthopedic Trauma (FOT).\n\nMETHODS: Two independent reviewers performed a literature review comprised of a comprehensive search of PubMed and Google Scholar for projects funded by the FOT. Secondary outcomes, such as national conference presentations, were determined using search engines as well as an internal administrative tracking log from the FOT of author-reported outcomes. A survey was administered to principal investigators of the FOT Research Consortium to determine subsequent research funding.\n\nRESULTS: There were 116 grant-funded orthopaedic research projects by the FOT between 2006 and 2023. The total grant funding for all projects was $2,209,782.64, and the average for each project was $19,049.85. Of the funded projects, 35 (30.2%) were published in peer-reviewed journals. There were 57 (49.1%) funded studies accepted for an abstract presentation, and of those, 23 (40.4%) were subsequently published. The median time from grant allocation to publication was 4 (2-5.75) years. Of the 30 survey responders, 10 (33.3%) reported that receiving an initial FOT grant led to subsequent grant attainment.\n\nCONCLUSION: This study demonstrates that the Foundation for Orthopedic Trauma has made a positive impact in orthopaedic trauma research through their grant allocation to support motivated investigators. The publication rates of projects supported by FOT grants highlight the growing impact of the organization in the realm of orthopaedic trauma research.\n\nLEVEL OF EVIDENCE: IV. See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.1097/BOT.0000000000003302",
           "journal_ta": "J Orthop Trauma",
-          "volume": "40",
-          "issue": "12S",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "S44-S47",
+          "volume": "41",
+          "issue": "1S",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "S20-S24",
           "pub_types": [
-            "Journal Article",
-            "Review"
+            "Journal Article"
           ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023667/",
-          "doi_url": "https://doi.org/10.1097/BOT.0000000000003276",
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170381/",
+          "doi_url": "https://doi.org/10.1097/BOT.0000000000003302",
           "journal_key": "jorthotr"
         }
       ]
@@ -7329,7 +7198,7 @@
       "issue": "1",
       "pub_year": "2026",
       "pub_month": "Dec",
-      "is_new": true,
+      "is_new": false,
       "count": 2,
       "articles": [
         {
@@ -7399,8 +7268,84 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 39,
+      "count": 44,
       "articles": [
+        {
+          "pmid": "43166059",
+          "title": "Artificial intelligence in fracture detection and classification in trauma and orthopaedics: Bridging the gap between experimental performance and clinical applicability.",
+          "authors": [
+            "Colorado Villegas M"
+          ],
+          "abstract": "BACKGROUND: Fractures are among the most frequent presentations to emergency and trauma services. Conventional radiograph interpretation carries a reported missed-fracture rate of 2.4-7.6% depending on the anatomical segment, with false negatives predominating over false positives. Artificial intelligence (AI), particularly deep learning (DL), has emerged as a potential diagnostic support tool in this context.\n\nMETHODS: A narrative review was conducted following SANRA quality criteria. A PubMed search was performed in March 2026 using a structured strategy combining MeSH terms and free-text keywords for artificial intelligence, machine learning, deep learning, bone fractures, and medical imaging modalities. After applying filters for date and full-text availability, 275 records were screened. Twenty-seven articles were selected based on clinical relevance to fracture detection and classification in trauma and orthopaedics, prioritising studies with external validation, multicentre designs, or evidence of real-world applicability; three additional articles identified through citation tracking and five contextual references were incorporated, yielding 35 references in total.\n\nRESULTS: AI models achieved diagnostic performance comparable to or exceeding that of non-subspecialised clinicians across multiple anatomical segments, with pooled sensitivities of 0.77-0.92 and area under the receiver operating characteristic curve (AUC) values of 0.90-0.99 under controlled conditions. Clinician-assisted AI improved pooled sensitivity from 77% to 87% and specificity from 88% to 92%. Performance was most consistent for binary fracture detection (hip, distal radius, vertebral column) and least consistent for complex classification tasks. External validation studies consistently demonstrated performance drops when models were deployed outside their training centre, with sensitivity falling from 95.5% to 75.0% in at least one pivotal study. Classification accuracy was structurally limited by the interobserver variability inherent to orthopaedic classification systems (kappa 0.49-0.65 among experts).\n\nCONCLUSIONS: AI demonstrates robust technical capacity for fracture detection and shows consistent benefit as a second-reader tool in high-demand trauma settings, particularly for non-subspecialised clinicians. However, performance degrades systematically outside training environments, and classification accuracy is bounded by the instability of the reference standards on which models are trained. Bridging the gap between experimental performance and clinical applicability requires contextual external validation, explainability mechanisms for regulatory compliance, and prospective studies measuring patient-level outcomes rather than model metrics alone.",
+          "doi": "10.1016/j.injury.2026.113976",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166059/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113976",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43166062",
+          "title": "Gut microbiome dysbiosis and injury: A scoping review.",
+          "authors": [
+            "Vuong KA",
+            "Aitcheson S",
+            "Cramb SM"
+          ],
+          "abstract": "BACKGROUND: Traumatic injuries are a major global health concern, causing 4.4 million deaths annually. Recent research indicates that injuries alter the gut microbiome, leading to an imbalance called dysbiosis which can hinder recovery post-injury. However, a comprehensive review examining the impact of all traumatic injuries on the human gut microbiome is lacking. This scoping review aims to address this gap, investigating which bacteria are affected by injuries and how microbial diversity and composition vary by injury type, severity, or patient characteristics.\n\nMETHODS: Guided by the Arksey and O'Malley framework and recent advances, conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews checklist. To identify relevant literature, a systematic search was conducted across the PubMed, CINAHL, and Web of Science databases for English-language articles published from the year 2000 onwards. The selection criteria focused on studies reporting the impact of traumatic injury on the diversity or taxonomic composition of the human gut microbiome, supplemented by reference list screening.\n\nRESULTS: Twenty-nine articles were identified, focusing on spinal cord injury (41%), burns (24%), trauma (17%), traumatic brain injury (14%), and sprains (3%). Post-injury dysbiosis was frequently observed across the included studies, characterised by shifts in alpha and beta diversity, Firmicutes:Bacteroidetes ratio, and altered microbial abundance or enrichment.\n\nCONCLUSION: Spinal cord injuries, burns, traumatic brain injuries, trauma and sprains consistently induce gut dysbiosis marked by the depletion of beneficial commensals and an enrichment of opportunistic pathogens. While microbial profiles show potential for long-term recovery, heterogeneity in study design and the effects of hospitalisation limit definitive conclusions. Further research should employ standardised metrics to determine the factors and timeframes influencing dysbiosis, providing the evidence-base needed for targeted modulation strategies that improve patient wellbeing.",
+          "doi": "10.1016/j.injury.2026.113962",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166062/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113962",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43166060",
+          "title": "Comparative performance of the hospital frailty risk score versus the Charlson Comorbidity Index and Modified Frailty Index-5 for predicting one-year mortality after proximal humerus fracture.",
+          "authors": [
+            "Adio AA",
+            "Issa C",
+            "Daher M",
+            "Abboud F",
+            "Horneff JG",
+            "Kassam HF",
+            "Abboud JA"
+          ],
+          "abstract": "BACKGROUND: Proximal humerus fractures (PHF) are among the most common fragility fractures, and one-year mortality is substantial and largely driven by underlying frailty, yet the comparative performance of frailty measures in this population is unknown. We compared three routinely available indices, the Hospital Frailty Risk Score (HFRS), the Charlson Comorbidity Index (CCI), and the modified Frailty Index-5 (mFI-5), for predicting one-year mortality after PHF.\n\nMETHODS: In a retrospective cohort of adults admitted with an acute PHF between 2008 and 2019 in the MIMIC-IV database, the HFRS, CCI, and mFI-5 were calculated from information available at patient admission. The primary outcome was one-year all-cause mortality. Discrimination was assessed by the area under the receiver-operating-characteristic curve (AUC), estimated by five-fold cross-validation. Pairwise differences were tested by bootstrap resampling. Mortality was examined across each index's published risk tiers. Independent binary predictors of death, identified separately from the three indices by multivariable logistic regression, were rendered as a points-based nomogram.\n\nRESULTS: Among 571 patients (median age 72 years, 71% female), one-year mortality was 16.8%. In age- and sex-adjusted models, the HFRS achieved the highest discrimination (AUC 0.81), followed by the CCI (0.80) and mFI-5 (0.73). The HFRS significantly outperformed the mFI-5 (ΔAUC 0.08, 95% CI 0.04-0.13, P < 0.001) and was comparable to the CCI (P = 0.44). One-year mortality rose steeply across HFRS tiers (3%, 17%, 46%) and CCI categories (6%, 9%, 28%, 43%), whereas mFI-5 tiers separated poorly (12%, 11%, 27%). A seven-factor model built from individual comorbidities, age, and treatment, rather than from any index, discriminated one-year mortality with a cross-validated AUC of 0.81 and was well calibrated (calibration slope 1.03, intercept 0.00).\n\nCONCLUSION: The HFRS provides superior risk stratification to the widely used mFI-5 and performs comparably to the Charlson index, supporting its use for identification of high-risk PHF patients. A nomogram derived from routinely available clinical factors converts these factors into an individual predicted mortality with good internal calibration and requires external validation.\n\nLEVEL OF EVIDENCE: Level III (Prognostic; retrospective comparative cohort).",
+          "doi": "10.1016/j.injury.2026.113960",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166060/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113960",
+          "journal_key": "injury"
+        },
         {
           "pmid": "43160098",
           "title": "Clinical outcomes of a standardized surgical protocol using a low-profile external joint stabilizer-elbow for chronic unreduced elbow dislocation.",
@@ -7525,6 +7470,59 @@
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142939/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113956",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43166063",
+          "title": "Trends and disparities in accidental injury and concussion among migrant and non-migrant youth in British Columbia.",
+          "authors": [
+            "Ramsay S",
+            "Metha Y",
+            "Villalobos MC",
+            "Rana M",
+            "Saewyc E"
+          ],
+          "abstract": "OBJECTIVES: To explore 10-year trends (2013-2023) in unintentional injuries and concussions among migrant and Canadian-born youth in British Columbia, examining how migrant status affects: 1) injury incidence, 2) mechanisms of injury, and 3) healthcare access over time.\n\nMETHODS: Secondary analysis of the British Columbia Adolescent Health Survey (BC AHS) data from 2013, 2018, and 2023 among public school students in grades 7-12. Age-adjusted logistic regressions using Complex Samples procedures were conducted to identify temporal trends and disparities between groups, accounting for clustering, stratification, and data weighting.\n\nRESULTS: Unintentional injuries increased substantially for all groups by 2023, though migrant youth consistently reported lower odds of both unintentional injuries and suspected concussions compared to Canadian-born peers across all survey years. Between 2013 and 2023, concussion reports among migrant youth decreased by nearly half, with significant disparities emerging by 2023. Organized and recreational sports remained the predominant injury mechanisms across all years for both groups. Migrant youth may sustain a concussion from activities that have no formal concussion reporting protocol, leading to underreporting and inaccurate estimations of annual incidence rates Migrant youth generally reported lower unmet medical needs; however, migrant boys in 2018 reported significantly higher odds of needing but not receiving medical help compared to Canadian-born boys.\n\nCONCLUSION: Findings indicate that injury mechanisms are shaped by complex interactions between activity type, migration status, and gender, underscoring the need for culturally responsive injury prevention strategies, improved surveillance systems that account for unique contexts of migrant populations, and equitable healthcare access to ensure appropriate treatment for youth.",
+          "doi": "10.1016/j.injury.2026.113952",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166063/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113952",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43166061",
+          "title": "Head injuries from kinetic impact projectiles: A structured review of clinical evidence, biomechanical mechanisms and injury assessment.",
+          "authors": [
+            "Song J",
+            "Wang S",
+            "Wu J",
+            "Chen B",
+            "Chen Y"
+          ],
+          "abstract": "BACKGROUND: Kinetic impact projectiles (KIPs) are intended to incapacitate targets through blunt impact while reducing the likelihood of fatal injury. However, head impacts can still cause craniofacial and skull fractures, traumatic brain injury (TBI), and death. Evidence on clinical injury patterns, biomechanical mechanisms, and injury assessment remains fragmented, and the relationships among injury outcomes, biomechanical responses, and assessment criteria have not been adequately integrated.\n\nOBJECTIVE: This review aims to summarize the major anatomical sites, types, and severities of head injuries associated with KIP impacts; examine the relationships between injury outcomes and biomechanical responses; and compare the mechanical basis, prediction targets, and limitations of existing injury assessment criteria.\n\nMETHODS: A structured narrative review was conducted to identify and synthesize clinical, experimental, and computational evidence related to KIP head impacts. Evidence was organized according to clinical injury characteristics, local contact loading, translational and rotational head motion, intracranial pressure, and brain tissue stress-strain responses. Injury assessment criteria were compared according to their underlying mechanical variables, intended injury outcomes, and applicability to KIP head impacts.\n\nRESULTS: KIP head impacts produce a broad spectrum of injuries, including soft-tissue injury, craniofacial and skull fractures, intracranial hemorrhage, and TBI. Local contact loading is primarily associated with craniofacial and skull structural injury, whereas translational and rotational head motion, intracranial pressure, and brain tissue deformation contribute to different forms of brain injury. Existing criteria assess different levels of the biomechanical response, including local impact loading, global head kinematics, and tissue-level brain deformation, and consequently differ in their prediction targets and limitations. No single criterion currently captures the full range of injury mechanisms and outcomes associated with KIP head impacts.\n\nCONCLUSION: KIP head impacts involve multiple biomechanical mechanisms and heterogeneous injury outcomes. Safety assessment should therefore move beyond reliance on a single threshold and integrate projectile characteristics, local loading, head kinematics, and tissue-level responses according to the injury outcome of interest. Future research should establish and validate a mechanism-oriented, multiparametric assessment framework using standardized experimental protocols, clinical and human-relevant data, and validated computational models.",
+          "doi": "10.1016/j.injury.2026.113955",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166061/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113955",
           "journal_key": "injury"
         },
         {
@@ -8511,8 +8509,63 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 5,
+      "count": 7,
       "articles": [
+        {
+          "pmid": "43170975",
+          "title": "Pancreatic trauma in the Netherlands: incidence, management and outcomes.",
+          "authors": [
+            "Tol MC",
+            "Scharringa SA",
+            "van Diepen M",
+            "Krijnen P",
+            "Huurman VAL",
+            "de Koning EJP",
+            "Schipper IB",
+            "PARAAT Study Group"
+          ],
+          "abstract": "PURPOSE: Pancreatic trauma is rare, and its management and long-term endocrine outcomes remain incompletely characterised. We estimated national incidence and described injury patterns, management and outcomes in a Dutch multicentre cohort. As a secondary exploratory aim, we assessed barriers to autologous islet transplantation (IAT) among patients undergoing pancreatic resection in this study.\n\nMETHODS: National incidence of hospital-admitted pancreatic injury was estimated using aggregated Dutch National Trauma Registry data for 2012-2021. A separate retrospective cohort from 14 hospitals provided detailed clinical data. Pancreatic resection frequencies and exploratory unadjusted associations with resection were described. The IAT assessment characterised potential barriers rather than confirmed eligibility or clinical effectiveness.\n\nRESULTS: The national registry identified 453 patients, corresponding to an incidence of 2.65 per 10⁶ person-years. The detailed cohort included 271 patients, of whom 90 had high-grade injuries. Partial resection was performed in 24/271 patients (8.9%, 95% CI 6.0-12.8%): 1/181 with low-grade injuries (0.6%) and 23/90 with high-grade injuries (25.6%). Among adults with high-grade injury, 22/62 underwent resection (35.5%). One resected patient had non-viable pancreatic tissue, a study-defined absolute barrier to IAT, and 13 had concomitant liver injury, a relative contraindication requiring individual assessment.\n\nCONCLUSION: Pancreatic trauma is uncommon, and resection was used selectively, also for high-grade injuries, in this multicentre cohort. These data do not establish the comparative effectiveness of treatment strategies. Most resected patients had no documented absolute IAT contraindication as defined for this study, but actual suitability, technical feasibility and clinical benefit remain unestablished.",
+          "doi": "10.1007/s00068-026-03404-0",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "53",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170975/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03404-0",
+          "journal_key": "ejtes"
+        },
+        {
+          "pmid": "43170810",
+          "title": "Emergency department-based comparison of inflammatory biomarkers and established scoring systems for mortality prediction in Fournier's gangrene.",
+          "authors": [
+            "Ertürk N",
+            "Ercan FG",
+            "İçme F",
+            "Avcıoğlu G",
+            "Özensoy HS"
+          ],
+          "abstract": "BACKGROUND: Fournier gangrene (FG) is a rapidly progressing, life-threatening emergency where early risk assessment can help determine the prognosis. Traditional scoring systems, including the Fournier Gangrene Severity Index (FGSI), Simplified FGSI (SFGSI), Laboratory Risk Indicator for Necrotizing Fasciitis (LRINEC), and Fournier Gangrene Mortality Index (FGMI), require multiple parameters and may be less practical in emergency settings. This study aimed to evaluate the discriminative performance of readily available inflammatory biomarkers, including the neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), C-reactive protein-to-albumin ratio (CAR), systemic immune-inflammation index (SII), and procalcitonin (PCT), for in-hospital mortality and to compare their performance with that of established scoring systems in patients with FG.\n\nMETHODS: This retrospective observational cohort study included adult patients hospitalized with FG from the emergency department of a tertiary care hospital between April 2019 and August 2024. Demographic, clinical, and laboratory data were obtained from electronic medical records. Inflammatory biomarkers and FG-specific scoring systems (FGSI, SFGSI, LRINEC, and FGMI) were retrospectively calculated based on initial admission values. Discriminative performance was assessed using receiver operating characteristic (ROC) curve analysis. A p-value < 0.05 was considered statistically significant.\n\nRESULTS: A total of 154 patients were included, of whom 32 (20.8%) died during hospitalization. FGMI showed the numerically highest observed AUC (0.750, 95% CI 0.661-0.839), followed by CAR (AUC 0.743, 95% CI 0.641-0.846), FGSI (AUC 0.702, 95% CI 0.597-0.807), SFGSI (AUC 0.697, 95% CI 0.602-0.793), PCT (AUC 0.689, 95% CI 0.597-0.781), and LRINEC (AUC 0.672, 95% CI 0.568-0.776). SII and PLR did not show statistically significant discrimination for in-hospital mortality. NLR showed limited discrimination (AUC, 0.625; 95% CI, 0.514-0.736). After adjustment for multiple pairwise comparisons, FGMI had significantly higher AUCs than SII and NLR; no other pairwise differences remained statistically significant.\n\nCONCLUSIONS: FGMI had the highest observed AUC, followed by CAR, and demonstrated moderate discrimination for in-hospital mortality. After Holm correction, the AUC of FGMI was significantly higher than those of SII and NLR, while no other pairwise differences remained statistically significant. Prospective studies assessing calibration and clinical utility are required before these measures can be recommended for clinical decision-making.",
+          "doi": "10.1007/s00068-026-03415-x",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "53",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170810/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03415-x",
+          "journal_key": "ejtes"
+        },
         {
           "pmid": "43158870",
           "title": "Determinants of ICU admission in pediatric pelvic ring fractures: the role of associated injuries and injury severity.",
