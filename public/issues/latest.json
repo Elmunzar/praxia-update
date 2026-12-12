@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T23:58:29Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T22:47:10Z",
   "counts": {
-    "articles": 291,
+    "articles": 297,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 1
+    "new_issues": 0
   },
   "groups": [
     {
@@ -7055,7 +7055,7 @@
       "issue": "1S",
       "pub_year": "2027",
       "pub_month": "Jan",
-      "is_new": true,
+      "is_new": false,
       "count": 5,
       "articles": [
         {
@@ -7268,8 +7268,111 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 44,
+      "count": 50,
       "articles": [
+        {
+          "pmid": "43171851",
+          "title": "Efficacy of rh-EGF combined with kangfuxin liquid on wound healing and scar formation in pediatric maxillofacial soft tissue trauma.",
+          "authors": [
+            "Sun F",
+            "Zhang B"
+          ],
+          "abstract": "OBJECTIVES: This investigation aims to evaluate the individual and combined therapeutic roles of rh-EGF and Kangfuxin Liquid in wound repair, scar development, and cosmetic outcomes among pediatric patients sustaining maxillofacial soft tissue injuries, while also considering their influence on facial aesthetics and pediatric psychological well-being.\n\nMETHODS: We conducted a prospective randomized controlled study involving 152 pediatric patients who had open maxillofacial soft tissue injuries. These children received treatment at our hospital during the period from January through June 2025. Using random assignment, all participants were divided into four equal clusters, each containing 38 individuals. The four clusters received the following regimens: rh‑EGF gel for cluster A, Kangfuxin Liquid for cluster B, a combination of rh‑EGF gel plus Kangfuxin Liquid for cluster C, and conventional dressings for cluster D. Following standardized procedures including debridement, hemostasis, and layered closure, each group received its designated topical regimen; outcomes included wound healing time, VSS, POSAS, aesthetic VAS scores, satisfaction rate and adverse complications.\n\nRESULTS: Group C, which received the combination therapy, showed significantly shorter times for wound closure and other healing-related outcomes (all P < 0.001). At 7 days, 14 days, and 3 months, this group also had lower VSS and POSAS scores at each time point. Moreover, the combination group attained better aesthetic VAS scores and higher levels of caregiver satisfaction. All groups experienced few adverse events, and between-group comparisons revealed no statistically meaningful differences (P > 0.05).\n\nCONCLUSIONS: Combining rh-EGF with Kangfuxin Liquid yields marked acceleration of wound healing, shortens the repair period, lessens scar formation, and boosts cosmetic satisfaction. This approach also offers dependable safety, thereby meriting widespread clinical adoption.",
+          "doi": "10.1016/j.injury.2026.113983",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171851/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113983",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43171849",
+          "title": "The relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in high-energy trauma.",
+          "authors": [
+            "Ferhatlar ME",
+            "Koca Y",
+            "Ulgen MA",
+            "Ak A",
+            "Bozan O",
+            "Kalkan A"
+          ],
+          "abstract": "INTRODUCTION: The aim of this study is to evaluate the relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in patients who underwent chest CT following high-energy trauma.\n\nMETHODS: This retrospective case-control study included 118 patients with scapular fractures and 118 trauma controls without scapular fractures who underwent chest CT after high-energy blunt trauma. Controls were selected from the same institutional trauma population and were frequency matched to the case group by age, sex, and mechanism of injury at an overall 1:1 control-to-case ratio. Thoracic inlet anteroposterior diameter, transverse diameter, thoracic inlet area, and right and left scapulothoracic angles were obtained from chest CT images. ISS and associated injuries were recorded in both groups.\n\nRESULTS: The groups had identical joint distributions of age, sex, and injury mechanism. There were no significant differences between the groups in the anteroposterior diameter, transverse diameter, and area of the thoracic inlet (p = 0.137, p = 0.214, and p = 0.760, respectively). No statistically significant between-group differences were observed in the right and left scapulothoracic angle values (p = 0.346 and p = 0.854, respectively). No significant difference was found between the scapulothoracic angle values on the fracture side and the contralateral side (p = 0.421). The most common fracture type was a body fracture, and the most common mechanism of injury was a motorcycle accident.\n\nCONCLUSIONS: In this retrospective case-control study, thoracic inlet measurements and scapulothoracic angle values were not statistically significantly associated with scapular fracture in this sample. Their potential biomechanical relevance remains uncertain.",
+          "doi": "10.1016/j.injury.2026.113989",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171849/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113989",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43171848",
+          "title": "Short-term immobilization combined with early rehabilitation versus immobilization alone for acute grade I-II ankle sprains: An open-label randomized clinical trial.",
+          "authors": [
+            "Dezfooli ST",
+            "Afshar OY",
+            "Valipour AM",
+            "Rezaei M",
+            "Naderkhani M",
+            "Lasfer C",
+            "Javan A"
+          ],
+          "abstract": "BACKGROUND: Acute lateral ankle sprain is one of the most common musculoskeletal injuries seen in emergency and orthopedic settings. Whether patients recover faster with strict immobilization or with early, structured rehabilitation remains debated, particularly for mild-to-moderate (grade I-II) injuries.\n\nOBJECTIVE: To compare the effectiveness of short-term immobilization alone against short-term immobilization combined with a three-phase rehabilitation program in reducing pain and swelling and in accelerating return to daily activity after acute isolated lateral ligament (grade I-II) ankle sprains.\n\nMETHODS: In this open-label, two-arm, parallel-group randomized clinical trial, 200 patients aged 18-60 years with acute, isolated lateral ligament ankle sprains (clinical grade I-II) presenting to Hazrat Rasoul Akram Hospital, Tehran, Iran, between March and December 2025 were randomized 1:1 to a splint/bandage-only group (n = 100) or to the same immobilization protocol plus a supervised rehabilitation program (n = 100) comprising early mobilization, balance training, and progressive strengthening. Grade III sprains, suspected deltoid or syndesmotic injuries, and chronic instability were excluded. Outcomes were assessed at 7-10 days and at 1 month. Between-group comparisons used the Mann-Whitney U test for non-normally distributed variables, the independent-samples t-test for approximately normal variables, and the chi-square (or Fisher's exact) test for categorical outcomes, with significance set at p < 0.05.\n\nRESULTS: Baseline injury-grade distribution did not differ between groups (p = 0.396). At one week, the rehabilitation group had less swelling (2.84 ± 1.03 vs. 3.49 ± 0.97, p < 0.001), less pain (5.17 ± 1.97 vs. 6.08 ± 2.05, p = 0.002), and a shorter immobilization period (2.98 ± 1.81 vs. 4.93 ± 1.82 days, p < 0.001) than the splint-only group. At one month, the rehabilitation group again showed lower swelling, lower pain, shorter immobilization, and an earlier return to daily activity (8.30 ± 2.92 vs. 12.21 ± 3.85 days, p < 0.001); skin-complication rates were similar between groups (8% vs. 13%, p = 0.356). Effect sizes for the one-month outcomes were moderate to large (Cohen's d 0.46-1.14).\n\nCONCLUSION: Adding early, supervised rehabilitation to brief immobilization was associated with faster symptom resolution and earlier return to daily activity than immobilization alone in grade I-II lateral ankle sprains, without increasing skin complications. The trial was open-label, outcomes were short-term and largely subjective, and residual instability and recurrence were not assessed.",
+          "doi": "10.1016/j.injury.2026.113982",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171848/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113982",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43171847",
+          "title": "Arthroplasty for displaced intracapsular fractures of the femoral neck: A GRADE-based evidence review and decision guide.",
+          "authors": [
+            "Spiezia F",
+            "Migliorini F",
+            "Maffulli N"
+          ],
+          "abstract": "Displaced intracapsular fractures of the femoral neck in older adults are among the commonest and most consequential injuries in orthopaedic practice. The question is no longer whether to replace the femoral head, but how. This review appraises the randomised, meta-analytic and registry evidence on the choice of implant, its fixation and the surgical approach, and grades each recommendation with the GRADE framework. In older patients, arthroplasty is preferable to internal fixation for displaced fractures (strong recommendation; high certainty). Total hip arthroplasty (THA) did not reduce secondary procedures compared with hemiarthroplasty (HA) in the largest trial (7.9% vs 8.3%), its functional advantage was judged clinically unimportant, and it roughly doubles the risk of dislocation; it should be reserved for the fit and independently mobile patient (conditional; moderate certainty). The femoral stem should be cemented: cementation improves health-related quality of life, lowers 12-month mortality (risk ratio 0.86), reduces periprosthetic fracture and is cost-saving (strong; moderate to high certainty). Registry data confine the excess mortality associated with cement to the first postoperative day, which supports a structured team protocol for bone cement implantation syndrome rather than abandonment of cement. High-dose dual-antibiotic cement confers no advantage. Unipolar and bipolar heads perform alike. The posterior approach for HA increases dislocation without improving quality of life. When THA is chosen, a dual-mobility cup reduces one-year dislocation from 4.2% to 1.3% (strong; high certainty). Ultra-early surgery does not reduce mortality, whereas orthogeriatric co-management does. A one-page algorithm and an evidence table translate these findings into decisions for the general orthopaedic and trauma surgeon.",
+          "doi": "10.1016/j.injury.2026.113972",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171847/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113972",
+          "journal_key": "injury"
+        },
         {
           "pmid": "43166059",
           "title": "Artificial intelligence in fracture detection and classification in trauma and orthopaedics: Bridging the gap between experimental performance and clinical applicability.",
@@ -7373,6 +7476,32 @@
           "journal_key": "injury"
         },
         {
+          "pmid": "43171850",
+          "title": "Association between regional elderly driver collision burden and clinical outcomes among EMS-transported traffic injury patients: A nationwide registry-based study.",
+          "authors": [
+            "Kim S",
+            "Kim TH",
+            "Kim K",
+            "Song KJ",
+            "Hong KJ"
+          ],
+          "abstract": "OBJECTIVE: The association between regional elderly driver collision burden and clinical outcomes among traffic accident victims remains unclear. We investigated whether a district-level elderly driver motor vehicle collision (ED-MVC) risk index was associated with mortality and injury severity among EMS-transported traffic injury patients in South Korea.\n\nMETHODS: We conducted a nationwide retrospective observational study using the Korean National Severe Trauma Registry. Adult patients (aged ≥18 years) with motor vehicle collision-related injuries who were transported by emergency medical services between 2017 and 2021 were included. The primary exposure was the district-level ED-MVC Risk Index, calculated from the proportion of elderly-driver-related collisions relative to the proportion of elderly licensed drivers across 229 administrative districts using 2019 data. Patients were categorized into quartiles of their assigned district ED-MVC Risk Index. The primary outcome was death at the first receiving hospital, including death on arrival (DOA). Secondary outcomes were severe disability or death (Glasgow Outcome Scale 1-3) and major trauma (Injury Severity Score >15). Multivariable logistic regression analyses were performed adjusting for age, sex, urbanization, insurance status, comorbidities, temporal factors, and vehicle position. Generalized estimating equations (GEE) accounted for clustering within districts.\n\nRESULTS: Among 74,389 patients, mortality across increasing ED-MVC-RI quartiles was 17.9%, 17.2%, 18.2%, and 15.9%. Compared with the lowest quartile, adjusted mortality odds ratios were 0.873 (95% CI 0.820-0.929), 0.948 (0.891-1.009), and 0.909 (0.852-0.969). With district clustering, the corresponding estimates were 0.847 (0.712-1.008), 0.870 (0.748-1.012), and 0.846 (0.700-1.022). Quartile comparisons for severe disability or death and major trauma were not statistically significant in these GEE models.\n\nCONCLUSIONS: Q2-Q4 versus Q1 comparisons for mortality, severe disability or death, and major trauma were not statistically significant after accounting for district clustering. These findings do not establish that collisions caused by older drivers are less severe. Further studies are needed to clarify these associations.",
+          "doi": "10.1016/j.injury.2026.113947",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171850/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113947",
+          "journal_key": "injury"
+        },
+        {
           "pmid": "43160101",
           "title": "Ulnar shortening osteotomy for idiopathic ulnar impaction syndrome in patients aged 65 years or older.",
           "authors": [
@@ -7470,6 +7599,36 @@
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142939/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113956",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43171852",
+          "title": "Retrospective analysis of road traffic crash injury outcomes in Rwanda, 2015-2024: Severity, age, sex, seasonality, and District-level patterns.",
+          "authors": [
+            "Bucyibaruta G",
+            "Twizeyimana E",
+            "Nzashimimana E",
+            "Barros J",
+            "Mithi V",
+            "Belachew AG",
+            "Alayande BT",
+            "Byiringiro JC",
+            "Bekele A"
+          ],
+          "abstract": "BACKGROUND: Road traffic crashes (RTCs) are a major cause of morbidity and mortality in sub-Saharan Africa. This study examined the temporal, spatial, seasonal, and demographic distribution of police-reported road traffic injury outcomes in Rwanda between 2015 and 2024.\n\nMETHODS: We conducted a retrospective ecological analysis of aggregated road traffic injury outcomes reported by the Rwanda National Police between January 2015 and August 2024. Descriptive analyses characterized temporal trends, seasonal patterns, and geographical distributions of minor injuries, serious injuries, and fatalities. Quasi-Poisson regression models were used to estimate adjusted count ratios (aCRs) and 95% confidence intervals (CIs) across age, sex, season, and geographical categories.\n\nRESULTS: A total of 51,984 injury outcomes were reported, comprising 38,023 minor injuries (73.1%), 7499 serious injuries (14.4%), and 6462 fatalities (12.4%). Reported serious injuries declined significantly over time (ρ = -0.5103, p < 0.001), whereas fatalities showed no statistically significant trend (ρ = 0.1385, p = 0.1381). A marked reduction in reported outcomes occurred around March-April 2020, and monthly fatalities consistently exceeded serious injuries from June 2021 onward. Districts outside Kigali accounted for 67.5% of serious injuries and 76.4% of fatalities. Compared with Kigali, these districts had higher expected counts of serious injuries (aCR = 2.59, 95% CI: 2.28-2.95) and fatalities (aCR = 3.37, 95% CI: 2.92-3.91). Males also had higher expected counts of serious injuries (aCR = 3.33, 95% CI: 2.93-3.79) and fatalities (aCR = 5.07, 95% CI: 4.31-5.99) than females. The short rainy season accounted for the largest proportion of reported outcomes (31.4%), although seasonal durations differed.\n\nCONCLUSION: Road traffic injury outcomes in Rwanda exhibited distinct temporal and geographical patterns, with declining reported serious injuries but no comparable decline in fatalities. Serious injuries and fatalities were disproportionately concentrated outside Kigali, while reported counts varied across demographic and seasonal categories. These findings support targeted road safety interventions and highlight the need for improved injury surveillance, including consistent reporting and classification practices.",
+          "doi": "10.1016/j.injury.2026.113954",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171852/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113954",
           "journal_key": "injury"
         },
         {
