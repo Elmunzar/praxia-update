@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T22:47:10Z",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T22:22:13Z",
   "counts": {
-    "articles": 297,
+    "articles": 307,
     "journals_with_articles": 10,
     "journals_searched": 11,
     "new_issues": 0
@@ -7097,9 +7097,10 @@
           "pub_month": "Jan",
           "pages": "S4-S7",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Review"
           ],
-          "section": "Article",
+          "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170378/",
           "doi_url": "https://doi.org/10.1097/BOT.0000000000003278",
           "journal_key": "jorthotr"
@@ -7123,9 +7124,10 @@
           "pub_month": "Jan",
           "pages": "S8-S12",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Case Reports"
           ],
-          "section": "Article",
+          "section": "Case Report",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170379/",
           "doi_url": "https://doi.org/10.1097/BOT.0000000000003284",
           "journal_key": "jorthotr"
@@ -7199,8 +7201,85 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 2,
+      "count": 5,
       "articles": [
+        {
+          "pmid": "43180435",
+          "title": "Association of nail-to-isthmus ratio and transverse fragment displacement with radiographic healing after intramedullary nailing of tibial shaft fractures.",
+          "authors": [
+            "Sezer T",
+            "Dabak TK"
+          ],
+          "abstract": "BACKGROUND: Fracture healing after intramedullary nailing of tibial shaft fractures is influenced by mechanical, injury-related, and patient-related factors. However, the relationships between nail-canal engagement, residual fracture displacement, and radiographic healing remain incompletely defined. This study evaluated the association between the nail-to-isthmus (N/I) ratio and 6-month radiographic healing, with postoperative transverse fragment displacement assessed as a secondary mechanical parameter.\n\nMETHODS: This retrospective cohort study included 106 tibial shaft fractures in 103 adult patients treated with reamed, statically locked intramedullary nails between 2014 and 2019. Radiographic healing was assessed using the Radiographic Union Score for Tibial fractures (RUST) at 3, 6, 9, and 12 months. The primary endpoint was achievement of RUST ≥ 7 at 6 months. Multivariable logistic regression was used to identify factors independently associated with failure to reach this threshold, and receiver operating characteristic (ROC) analysis evaluated the discriminatory performance of the N/I ratio and transverse fragment displacement. A sensitivity analysis was performed using the more stringent RUST ≥ 10 criterion at 6 months.\n\nRESULTS: At 6 months, 73 of 106 fractures (68.9%) reached the RUST ≥ 7 threshold. In the primary multivariable analysis, smoking (aOR, 2.29; 95% CI, 1.11-3.35; p = 0.01), greater transverse fragment displacement (per 1-mm increase: aOR, 1.25; 95% CI, 1.05-1.46; p = 0.04), and alcohol use (aOR, 1.40; 95% CI, 1.09-1.89; p = 0.04) were independently associated with failure to reach this threshold, whereas the N/I ratio was not (aOR, 1.75; 95% CI, 0.84-3.67; p = 0.14). For the primary outcome, an N/I ratio cut-off of 0.85 showed modest discrimination (AUC, 0.692; sensitivity, 72%; specificity, 70%), whereas transverse fragment displacement showed better discrimination, with a cut-off of 1.75 mm (AUC, 0.803; sensitivity, 80%; specificity, 82%). In the RUST ≥ 10 sensitivity analysis, a higher N/I ratio was independently associated with lower odds of failing to reach the healing threshold (per 0.1-unit increase: aOR, 0.42; 95% CI, 0.19-0.90; p = 0.026), while greater transverse fragment displacement remained independently associated with impaired healing (aOR, 1.19; 95% CI, 1.04-1.36; p = 0.012).\n\nCONCLUSIONS: Transverse fragment displacement was the most consistent radiographic factor associated with impaired 6-month healing, remaining independently associated across both RUST definitions. In contrast, the association between the N/I ratio and radiographic healing was dependent on the RUST threshold applied. ROC-derived cut-offs for both parameters should be considered exploratory rather than definitive clinical thresholds. These findings support careful fracture reduction and appropriate nail-canal engagement as complementary components of the mechanical environment for tibial fracture healing.",
+          "doi": "10.1007/s00402-026-06589-6",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "147",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43180435/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06589-6",
+          "journal_key": "aots"
+        },
+        {
+          "pmid": "43180398",
+          "title": "The burden of foot, ankle, and lower leg fractures in Germany: nationwide age- and sex-stratified incidence trends using statutory health insurance data.",
+          "authors": [
+            "Gerhardinger K",
+            "Popp D",
+            "Klute L",
+            "Krueckel J",
+            "Rupp M",
+            "Alt V",
+            "Dominik S"
+          ],
+          "abstract": "INTRODUCTION: Fractures of the foot, ankle, and lower leg are among the most frequent musculoskeletal injuries, yet German epidemiologic data derive largely from inpatient cohorts and underrepresent nonoperatively managed cases. We quantified their nationwide burden from 2015 to 2022 using outpatient statutory health insurance data.\n\nMATERIALS AND METHODS: This was a retrospective analysis of nationwide outpatient billing data from the Central Institute for Statutory Health Insurance Physicians (ZI), covering approximately 88% of the German population. All ICD-10 diagnoses of the lower leg, ankle, and foot (S82.3-S82.9, S92.0-S92.9) from 2015 to 2022 were included; identical diagnoses repeated within 4 quarters were excluded. Incidence was calculated per 100,000 inhabitants using Federal Statistical Office population data and analyzed by anatomic site, age, and sex.\n\nRESULTS: Overall, 4,132,848 fractures were identified. In 2022, 540,929 were recorded (incidence 641.22/100,000; +6.04% since 2015). Foot fractures accounted for 62.0% and lower leg/ankle fractures for 38.0%; the most frequent were lesser-toe (150.11), metatarsal (116.75), and lateral malleolar (92.32) fractures. Resolved across individual age bands, the rise was driven predominantly by patients aged 50 to 64 years (+ 14.6%; 55.6% of the net increase), whereas incidence changed little in those 65 years or older (+ 2.5%) and declined in children and adolescents. Only 22.2% of cases occurred in patients aged 65 years or older (incidence ratio 65 years or older/younger than 65 years: 1.00). Incidence was higher in women (732.29 vs. 547.44/100,000; ratio 1.34). A transient 6.9% decline occurred in 2020.\n\nCONCLUSIONS: Foot, ankle, and lower leg fractures impose a substantial, gradually rising burden that affects working-age and older adults comparably, with the increase concentrated in late-working-age adults and a gradient from forefoot injuries in the young to ankle fractures in older adults. Outpatient data complement inpatient registries for epidemiologic and health-policy planning.",
+          "doi": "10.1007/s00402-026-06590-z",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "147",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43180398/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06590-z",
+          "journal_key": "aots"
+        },
+        {
+          "pmid": "43180391",
+          "title": "Influence of tibial surface characteristics on bone cement adhesion in total knee arthroplasty: conventional versus robotic resection.",
+          "authors": [
+            "de Armentia SL",
+            "Paz E",
+            "Neira I",
+            "Del Real JC",
+            "Forriol F"
+          ],
+          "abstract": "INTRODUCTION: The characteristics of the bone-cement interface are important for achieving stable fixation of cemented tibial components in total knee arthroplasty (TKA). The objective of this study is to evaluate differences in surface roughness and cement adhesion between tibial resections performed using conventional and robotic-assisted techniques.\n\nMATERIALS AND METHODS: Resections of 43 tibiae were obtained on patients undergoing primary total knee arthroplasty surgeries randomly distributed. Of these, 24 resections were performed using robotic assistance (ROSA®, Zimmer-Biomet, Warsaw, IN, USA) and 19 were conducted manually by the same surgeon. Surface roughness measurements were taken using optical profilometry in three regions of the tibial surface: lateral, central, and medial. Bone cement adhesion to the tibia was tested using pull-off tests with aluminum fixtures. Cement thicknesses of 1.5 mm and 3 mm were tested to investigate the effect of cement layer thickness on adhesion strength.\n\nRESULTS: Tibiae of the Robotic Group showed significantly higher Maximum Height of the Surface (Sz) values in the central zone (p = 0.006). Mean adhesion strength did not differ significantly between groups. Weibull analysis showed differences in adhesion reliability, with greater variability in the robotic-assisted group despite higher characteristic strength under the 3-mm cement condition.\n\nCONCLUSIONS: The central zone of the tibial metaphysis in robotic resections showed a statistically significant increase in the Maximum Height of the Surface (Sz) roughness values. Our findings underscore that both robotic and manual cutting techniques can produce stable cement-bone interfaces, with no clear evidence that one method provides superior adhesion strength.",
+          "doi": "10.1007/s00402-026-06569-w",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "147",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43180391/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06569-w",
+          "journal_key": "aots"
+        },
         {
           "pmid": "43158902",
           "title": "Clinical outcomes after arthroscopic revision surgery compared with primary arthroscopic surgery for osteochondral lesions of the talus (OLT): a prospective multicenter registry study (KnorpelRegister DGOU).",
@@ -7268,8 +7347,141 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 50,
+      "count": 57,
       "articles": [
+        {
+          "pmid": "43179661",
+          "title": "Burn-related neurologic injury: a narrative review of mechanisms, clinical manifestations, diagnosis, and management.",
+          "authors": [
+            "Pérez-Malagón CD",
+            "Castañeda-Rodríguez H",
+            "Reyes-Melendres DA",
+            "Marquez-Romero JM"
+          ],
+          "abstract": "Burn injury is increasingly recognized as a systemic disease capable of producing a broad spectrum of complications, from which the central and peripheral nervous systems are not exempt. Neurologic manifestations contribute substantially to acute morbidity and long-term disability, yet they remain underrecognized and are often discussed in isolation. This narrative review provides a comprehensive overview of burn-related neurologic injury by integrating current evidence on its pathophysiologic mechanisms, clinical manifestations, diagnostic evaluation, therapeutic considerations, and long-term outcomes. A structured literature search was conducted in PubMed/MEDLINE, Scopus, and Web of Science, incorporating both clinical and experimental studies. The pathophysiology of burn-related neurologic injury involves the interaction of direct neural injury with the systemic consequences of burns and critical illness, although much of the evidence regarding the underlying mechanisms derives from experimental studies. The clinical spectrum encompasses acute complications involving both the central and peripheral nervous systems, as well as chronic neurologic and neurobehavioral sequelae that may persist long after wound healing. Clinical evaluation requires a syndrome-oriented approach to the selection and interpretation of complementary diagnostic studies, while emerging diagnostic tools still require clinical validation. Therapeutic and rehabilitation strategies largely rely on established principles of neurologic management adapted to the particular circumstances of burn patients. Important knowledge gaps remain regarding the mechanisms, epidemiology, and long-term outcomes of neurologic injury, as well as the effectiveness of targeted therapeutic interventions. Addressing these gaps may contribute to improved recognition, prevention, and management of neurologic complications in burn survivors.",
+          "doi": "10.1016/j.injury.2026.113994",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179661/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113994",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43179665",
+          "title": "Association between prehospital tourniquet use and adverse events in civilian trauma patients.",
+          "authors": [
+            "Georges P",
+            "Nguyen PA",
+            "Marc K",
+            "Emannuel R",
+            "Oscar T"
+          ],
+          "abstract": "BACKGROUND: Prehospital tourniquet use has become widespread in both civilian and military trauma care because of its effectiveness in controlling life-threatening extremity hemorrhage. However, concerns remain about potential complications, particularly with the increasing use of tourniquets by nonspecialists and the risk of prolonged ischemia.\n\nOBJECTIVE: To evaluate the incidence of complications associated with prehospital tourniquet application and identify potential risk factors for adverse outcomes.\n\nMETHODS: We conducted a retrospective, two-center observational study at two Level I trauma centers in the Paris region between 2017 and 2024. Patients admitted for severe trauma who had received a prehospital tourniquet were included. The primary outcome was the rate of tourniquet-related complications, classified as severe or non-severe. Secondary outcomes included the appropriateness of tourniquet use, duration of ischemia, and factors associated with complications.\n\nRESULTS: Of 4411 trauma patients, 208 met the inclusion criteria. The overall complication rate was 8.7%, including 3 severe complications (1 death and 2 amputations). A high proportion of tourniquets (65.4%) were considered to have been applied inappropriately. The median ischemia duration was 90 min (interquartile range, 55-120). Significant associations were identified between complications and AIS score of > 3, appropriate tourniquet indication, and vasopressor use.\n\nCONCLUSION: Prehospital tourniquet use appears to be associated with a low complication rate, with most adverse events classified as non-severe. Despite the frequent inappropriate application of tourniquets, adverse events were uncommon. These findings emphasize the importance of early reassessment and optimization of tourniquet use rather than restricting its initial application.",
+          "doi": "10.1016/j.injury.2026.113966",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179665/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113966",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43179664",
+          "title": "Fractures in motorcycle accidents: A nationwide cohort study from the Swedish Fracture Register.",
+          "authors": [
+            "Ota M",
+            "Brüggemann A",
+            "Wolf O"
+          ],
+          "abstract": "BACKGROUND: Motorcycle accidents remain a major global cause of trauma-related morbidity and mortality. Previous studies, mostly from urban and warm-climate regions, report that lower extremity fractures are the most common injuries. This study aimed at describing the anatomical distribution, demographic characteristics, treatment patterns, and temporal trends of fractures sustained in motorcycle accidents in Sweden.\n\nMETHODS: We conducted a nationwide cohort study using prospectively collected data from the Swedish Fracture Register (SFR). Data on patients aged ≥ 18 years with motorcycle-related fractures sustained between January 2015 and September 2023 were extracted from the SFR. Variables analyzed included age, sex, date of injury, injury energy level, open fracture status, fracture location and segment, and treatment method for each fracture as the investigated entity. Descriptive statistics were used, and operative rates were calculated by anatomical region.\n\nRESULTS: A total of 10,546 fractures in 8194 patients were analyzed. The median age was 40 years (IQR 27-53), and 88.5% of fractures were sustained by men. Fracture occurrence peaked between 20 and 30 years. There was a second peak around 50 years for both men and women. More than half of the fractures were in the upper extremity, and the most common fracture locations were clavicle (15.8%), forearm (15.2%), hand (14.4%), tibia (12.2%), and foot (11.9%). Open fractures accounted for 5.9% of cases. Operative treatment was performed in 35.4% of all fractures, with the highest rates observed in femur (87.8%), tibia (62.5%), ankle (48.6%), acetabulum (48.0%), and in forearm (44.8%) fractures. Most fractures occurred between May and August, on Saturdays and Sundays.\n\nCONCLUSION: Motorcycle-related fractures in Sweden predominantly affected young and middle-aged males and occurred most frequently during weekends in the summer months. Upper extremity fractures were most common. One-third of all fractures were operatively treated, with the highest rates in the less common fractures of the acetabulum and lower extremities. These findings emphasize the importance of recognizing both the frequency and clinical severity of injuries in developing targeted preventive strategies. Seasonal pre-riding initiatives, including safety education and rider re-engagement programs, may help mitigate injury risks following prolonged periods of motorcycle inactivity.",
+          "doi": "10.1016/j.injury.2026.113990",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179664/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113990",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43179663",
+          "title": "Early hip fracture surgery in patients with residual direct oral anticoagulant activity: Safety and outcomes in a before-and-after study.",
+          "authors": [
+            "Gauthier T",
+            "Benhamida H",
+            "Bréget JM",
+            "Couffin S",
+            "Naline C",
+            "Pujol N",
+            "Bellik B",
+            "Flaujac C",
+            "Schaefer A"
+          ],
+          "abstract": "BACKGROUND: Early surgery after hip fracture improves prognosis but may conflict with residual direct oral anticoagulant (DOAC) activity. Plasma thresholds used to guide surgical timing remain poorly validated and inconsistently applied.\n\nOBJECTIVE: To evaluate the impact of a revised institutional protocol permitting hip fracture surgery without systematic delay for predefined DOAC concentration thresholds.\n\nDESIGN: Retrospective before-and-after study.\n\nSETTING: Single-centre non-university general hospital, France. Before period: July 2022-July 2024; after period: July 2024-December 2025.\n\nPATIENTS: 154 consecutive patients aged ≥ 65 years admitted for proximal femur fracture while receiving long-term DOAC therapy.\n\nINTERVENTION: During the before period, surgery was deferred until plasma DOAC concentrations fell below predefined thresholds (≤30 ng.ml⁻¹ for arthroplasty, ≤50 ng.ml⁻¹ for intramedullary nailing). During the after period, surgery was permitted irrespective of residual DOAC levels, except in cases of biological overdose (≥400 ng.ml⁻¹ for factor Xa inhibitors; ≥200 ng.ml⁻¹ for dabigatran).\n\nMAIN OUTCOME MEASURES: Primary outcome: incidence of perioperative red blood cell transfusion.\n\nSECONDARY OUTCOMES: time from admission to surgery, 90-day mortality, and major postoperative complications.\n\nRESULTS: Baseline characteristics were comparable between periods (48 vs 106 patients). The revised protocol was associated with a trend toward lower transfusion rates (adjusted OR 0.39, 95% CI 0.14-1.04, p = 0.06) and significantly shorter time to surgery (median 28.7 vs 49.4 h, p < 0.001). Ninety-day mortality (18.8% vs 16.0%) and major complications, including acute kidney injury and major adverse cardiovascular events, did not differ between periods. In a predefined subgroup analysis, surgery performed with residual DOAC levels > 100 ng.ml⁻¹ was not associated with a detectable increase in transfusion risk after adjustment, although confidence intervals were wide.\n\nCONCLUSIONS: Allowing timely hip fracture surgery despite residual DOAC activity was associated with a trend toward lower transfusion rates and significantly shorter surgical delays, without an apparent increase in mortality or major complications.",
+          "doi": "10.1016/j.injury.2026.113967",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179663/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113967",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43179662",
+          "title": "Biomechanical comparison of three knotless anchor suture-bridge configurations for Achilles tendon rupture repair in fresh bovine Achilles tendon models.",
+          "authors": [
+            "Li F",
+            "Xiao N",
+            "Liu X",
+            "Zhang J",
+            "Xu F",
+            "Wei S"
+          ],
+          "abstract": "BACKGROUND: The minimally invasive knotless anchor suture-bridge techniques, which do not require direct suturing of the tendon stumps, offer several configurations for repairing acute Achilles tendon ruptures. Which configuration is the most reliable for aggressive rehabilitation remains debatable. This study compared the biomechanical properties and strength of three configurations in fresh bovine Achilles tendon models.\n\nMETHODS: Twenty-seven fresh bovine Achilles tendons with attached calcaneus were transected 4 cm proximal to the calcaneal insertion and repaired with one of three different configurations (9 specimens per group): dual-suture/dual-anchor/parallel (DDP), dual-suture/single-anchor/V-shaped (DSV), and single-suture/single-anchor (SS). Each specimen underwent cyclic loading through four stages (250 cycles/stage at 0.6 Hz): 20-100 N, 20-200 N, 20-300 N, and 20-400 N. Gap formations and failure rates were recorded. Specimens surviving 1000 cycles underwent tensile testing at 25 mm/s to determine the ultimate failure load. All statistical analyses were performed using a Bayesian analysis. Posterior probabilities (PPs) were calculated for superiority.\n\nRESULTS: All specimens passed Stage 1 (20-100 N). During subsequent cyclic loading, the DSV and SS specimens failed, with median survival of approximately 580 and 300 cycles, respectively. Five DDP specimens (55.6%) survived all 1000 cycles, with a mean ultimate failure load of 552 ± 24 N (range: 521-584 N). Compared with DDP, survival time was 25% shorter for DSV and 70% shorter for SS (DSV: PP = 0.9993; SS: PP > 0.9999). At 100 N, the mean gap was 1.83 mm larger for DSV and 3.61 mm larger for SS than for DDP at the 100-N reference (intercept); from 100 to 300 N, gap progression was greater for DSV (+2.63 mm) and SS (+5.77 mm). All specimens reached critical gap formation (> 5 mm) by the 300-N stage.\n\nCONCLUSION: A Bayesian Weibull survival model demonstrated that the proximal locking suture-bridge repair using knotless anchors provides adequate initial mechanical stability. The DDP configuration provides the strongest biomechanical stability, followed by the DSV, while the SS demonstrates the lowest stability. However, all specimens exceeded the critical gap at 300 N, indicating that passive dorsiflexion restriction remains necessary in the early stage.",
+          "doi": "10.1016/j.injury.2026.113971",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179662/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113971",
+          "journal_key": "injury"
+        },
         {
           "pmid": "43171851",
           "title": "Efficacy of rh-EGF combined with kangfuxin liquid on wound healing and scar formation in pediatric maxillofacial soft tissue trauma.",
@@ -7346,6 +7558,30 @@
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171848/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113982",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43179666",
+          "title": "Methamphetamine exposure and postoperative complications following operatively treated tibial shaft fractures.",
+          "authors": [
+            "Hall RP",
+            "Park C",
+            "Jones CB"
+          ],
+          "abstract": "OBJECTIVES: To evaluate whether methamphetamine (MA) exposure is associated with increased postoperative complications following operatively treated tibial shaft fractures.\n\nMETHODS: Patients with operatively treated tibial shaft fractures (OTA/AO 42; ICD-10-CM S82.2) were retrospectively identified using the TriNetX US Collaborative Network. Because case identification relied on ICD-10-CM coding, the cohort reflects the ICD-10 era (October 2015 onward). The MA-positive cohort required a positive amphetamine/methamphetamine urine or serum screen within 7 days of fracture and excluded patients receiving prescription amphetamines; controls required a documented drug screen within the same window and no amphetamine-positive result within 2 years. Cohorts were propensity score matched 1:1 on demographics, comorbidities, open/closed fracture status and Gustilo-Anderson tier, and concomitant injury burden. The primary outcome was postoperative infection. Secondary outcomes included wound dehiscence, irrigation and debridement, hospital admission, venous thromboembolism, mortality, and nonunion/malunion, assessed at 30 days, 90 days, 1 year, and 2 years.\n\nRESULTS: After matching, 1730 patients were included (865 MA-positive; 865 controls). MA-positive patients had higher odds of infection at every interval (30-day OR 1.58, 95% CI 1.11-2.26; 90-day OR 1.71, 95% CI 1.30-2.24; 1-year OR 1.69, 95% CI 1.33-2.15; 2-year OR 1.74, 95% CI 1.38-2.18). Wound dehiscence and irrigation and debridement (I&D) were likewise elevated at every interval. Hospital admission was higher among MA-positive patients at 30 days (OR 1.39, 95% CI 1.10-1.76) but did not differ significantly thereafter. Venous thromboembolism (VTE), mortality, and nonunion/malunion did not differ significantly at any interval.\n\nCONCLUSION: Methamphetamine exposure was associated with a consistent increase in postoperative infection, wound dehiscence, and irrigation and debridement across all intervals following operatively treated tibial shaft fractures, together with increased early hospital admission. Venous thromboembolism, mortality, and nonunion did not differ significantly. These findings support heightened perioperative soft-tissue and infection surveillance in MA-exposed patients.\n\nLEVEL OF EVIDENCE: III.",
+          "doi": "10.1016/j.injury.2026.113987",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179666/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113987",
           "journal_key": "injury"
         },
         {
@@ -7599,6 +7835,34 @@
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142939/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113956",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43179667",
+          "title": "Incidence and predictors of concussion following acute traumatic shoulder dislocation: A national claims-based cohort study of 736,379 patients.",
+          "authors": [
+            "DiCesare R",
+            "Hali K",
+            "Koucheki R",
+            "Leider H",
+            "Abbas A",
+            "Khoshbin A",
+            "Hauer T"
+          ],
+          "abstract": "BACKGROUND: Acute traumatic shoulder dislocation and concussion frequently result from the same high-energy mechanisms, including contact sports, falls, and motor vehicle collisions. During the acute evaluation, the obvious musculoskeletal injury may function as a distracting injury, potentially delaying recognition of concomitant concussion. Despite this plausible association, the population-level incidence of concussion diagnosed after shoulder dislocation has not been described. This study aimed to determine the incidence of concussion diagnosed within 30 days of acute traumatic shoulder dislocation and to identify demographic factors associated with concussion diagnosis.\n\nMETHODS: The PearlDiver Mariner all-payer claims database was queried for patients presenting with a first-time acute traumatic shoulder dislocation between January 2010 and December 2023. Patients younger than 10 years and those with recurrent dislocations or non-traumatic shoulder instability were excluded. The primary outcome was a coded diagnosis of concussion within 30 days of the index encounter. Incidence was calculated overall and stratified by age and sex. Multivariable logistic regression evaluated independent predictors of concussion diagnosis after adjustment for age, sex, comorbidity burden, insurance type, geographic region, and index year. Cohorts of patients with shoulder girdle fractures and shoulder muscle/tendon injuries were analyzed for context.\n\nRESULTS: Among 736,379 patients with acute traumatic shoulder dislocation (mean age, 47.3 years; 56.2% male), 2054 were diagnosed with concussion within 30 days (278.9 per 100,000; 95% CI, 267.1-291.2). Adolescents (10-17 years) demonstrated the highest incidence (478.3 per 100,000), nearly twice that observed among patients aged ≥ 41 years (risk ratio [RR], 1.89; 95% CI, 1.68-2.13; P < 0.001). Male patients had higher rates than female patients (309.2 vs 240.1 per 100,000; RR, 1.29; 95% CI, 1.18-1.41; P < 0.001). After adjustment, younger age, male sex, and greater comorbidity burden remained independently associated with concussion diagnosis. In the comparator cohort of 1423,051 patients with shoulder girdle fractures, concussion was diagnosed in 449.5 per 100,000 patients within 30 days.\n\nCONCLUSIONS: Although uncommon, concussion was diagnosed in nearly 3 per 1000 patients following acute traumatic shoulder dislocation and occurred more frequently among adolescents and male patients. Clinicians evaluating acute shoulder trauma should consider concomitant concussion, particularly in younger patients.",
+          "doi": "10.1016/j.injury.2026.113961",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179667/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113961",
           "journal_key": "injury"
         },
         {
@@ -8692,7 +8956,8 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170975/",
@@ -8718,9 +8983,11 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study",
+            "Comparative Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170810/",
           "doi_url": "https://doi.org/10.1007/s00068-026-03415-x",
           "journal_key": "ejtes"
