@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:22:13Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T02:54:05Z",
   "counts": {
-    "articles": 307,
+    "articles": 312,
     "journals_with_articles": 10,
     "journals_searched": 11,
     "new_issues": 0
@@ -4927,7 +4927,7 @@
       "pub_year": "2026",
       "pub_month": "Nov",
       "is_new": false,
-      "count": 71,
+      "count": 72,
       "articles": [
         {
           "pmid": "41329416",
@@ -5508,6 +5508,35 @@
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43004091/",
           "doi_url": "https://doi.org/10.1186/s10195-026-00961-3",
+          "journal_key": "jot_trauma"
+        },
+        {
+          "pmid": "43181613",
+          "title": "Sex differences in clinical outcomes and complications after total hip arthroplasty: a systematic review.",
+          "authors": [
+            "Salamanna F",
+            "Di Martino A",
+            "Veronesi F",
+            "Borsari V",
+            "Nucera F",
+            "Faldini C",
+            "Giavaresi G"
+          ],
+          "abstract": "BACKGROUND: Biological sex may influence postoperative outcomes after total hip arthroplasty (THA) through differences in bone biology, muscle function, immune response, and systemic recovery. However, clinical evidence on sex-specific outcome patterns remains inconsistent and fragmented. The objective of this review was to systematically evaluate the influence of biological sex on postoperative outcomes, complication risk, and recovery trajectories following primary THA.\n\nMETHODS: A systematic review was conducted according to preferred reporting items for systematic reviews and meta-analyses (PRISMA) guidelines and registered in the International Prospective Register of Systematic Reviews (PROSPERO). PubMed, Scopus, and Web of Science were searched for studies published between December 2015 and December 2025, comparing postoperative outcomes between female and male patients undergoing primary THA. Study selection, data extraction, and risk-of-bias assessment (risk of bias in nonrandomized studies-of interventions (ROBINS-I)) were performed independently by multiple reviewers. Owing to substantial heterogeneity, a qualitative synthesis was conducted.\n\nRESULTS: A total of 26 studies encompassing over 2.3 million patients were included, predominantly retrospective cohort and registry-based analyses. Sex-specific differences were observed across multiple outcome domains, including revision risk, periprosthetic femoral fracture (PFF), complications, discharge patterns, and patient-reported outcomes. Women demonstrated a modestly higher risk of revision and PFF in specific age groups, particularly younger patients and elderly individuals receiving uncemented fixation. By contrast, men exhibited higher rates of early medical complications, including cardiac events, acute kidney injury, and mortality. Implant fixation strategy and design interacted with sex and age to influence revision risk. Patient-reported outcomes revealed sex-specific recovery patterns, with women experiencing greater improvements in mental quality of life and pain relief, while men showed faster early physical recovery.\n\nCONCLUSIONS: Sex significantly modulates postoperative outcomes following THA through complex interactions with age, implant choice, fixation strategy, and biological factors. Consistent sex-specific patterns were observed across complication profiles, revision risk, and recovery trajectories, supporting the clinical relevance of sex-aware risk stratification and personalized surgical planning. This review provides a comprehensive synthesis across multiple outcome domains and highlights the context-dependent nature of sex-related effects, offering a clinically oriented framework for interpreting these differences. However, the predominance of retrospective and registry-based studies, along with substantial heterogeneity in outcome definitions and adjustment strategies, limit the ability to draw definitive causal inferences. Well-designed prospective studies and randomized controlled trials are warranted to validate these findings and to clarify the mechanisms underlying sex-related differences in THA outcomes.\n\nLEVEL OF EVIDENCE: Level III.\n\nREGISTRATION: https://www.crd.york.ac.uk/PROSPERO/view/CRD420261290382.",
+          "doi": "10.1186/s10195-026-00949-z",
+          "journal_ta": "J Orthop Traumatol",
+          "volume": "27",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Jul",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43181613/",
+          "doi_url": "https://doi.org/10.1186/s10195-026-00949-z",
           "journal_key": "jot_trauma"
         },
         {
@@ -7347,7 +7376,7 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 57,
+      "count": 58,
       "articles": [
         {
           "pmid": "43179661",
@@ -7373,6 +7402,34 @@
           "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179661/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113994",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43181140",
+          "title": "Clinical triggers for pregnancy screening among female trauma patients in Cameroon.",
+          "authors": [
+            "Ramesh MK",
+            "Touko AD",
+            "Delon FND",
+            "Oke R",
+            "Juillard C",
+            "Chichom AM",
+            "Christie SA"
+          ],
+          "abstract": "BACKGROUND: Standard trauma care recommends pregnancy testing for females of reproductive age, yet many low-resource settings lack standardized screening protocols. We evaluated pregnancy testing practices and factors associated with screening among injured females of childbearing age in Cameroon.\n\nMETHODS: We analyzed Cameroon Trauma Registry data for female trauma patients aged 15-49 years presenting to ten hospitals between 2022 and 2024. Demographic and injury characteristics associated with urine pregnancy testing (UPT) recommendations were evaluated using multivariable logistic regression.\n\nRESULTS: Among 7527 trauma patients, 981 (13%) were females of reproductive age (median age 31 years, IQR 24-40). UPT was recommended in 3% (26/981) of patients and completed in 92% (24/26), representing 2.4% of eligible patients; 13% (3/24) of completed tests were positive. Married women were more likely to receive UPT recommendations (aOR 3.66, 95% CI 1.38-9.66), while prior healthcare engagement was associated with lower odds of testing (aOR 0.10, 95% CI 0.02-0.46). Injury characteristics and location were not associated with testing.\n\nCONCLUSIONS: Pregnancy screening was rare despite a 13% positivity rate among tested patients. Implementation of standardized screening protocols is warranted to improve identification of pregnant trauma patients and optimize care in resource-limited settings.",
+          "doi": "10.1016/j.injury.2026.113978",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43181140/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113978",
           "journal_key": "injury"
         },
         {
@@ -8932,8 +8989,98 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 7,
+      "count": 10,
       "articles": [
+        {
+          "pmid": "43184748",
+          "title": "Surgery within 24 h associated with reduced complications and mortality after geriatric hip fracture: an analysis of the registry for Geriatric Trauma (ATR-DGU).",
+          "authors": [
+            "Pass B",
+            "Kuroczik T",
+            "Neuerburg C",
+            "Schmidt H",
+            "Bliemel C",
+            "Ruchholtz S",
+            "Korschinsky A",
+            "Knauf T",
+            "Lendemans S",
+            "Schoeneberg C",
+            "Registry for Geriatric Trauma (ATR-DGU)"
+          ],
+          "abstract": "PURPOSE: Early surgical hip fracture treatment is associated with improved outcomes; however, the optimal time threshold remains debatable. In Germany, a Federal Joint Committee (G-BA) regulation mandates surgery within 24 h. This study evaluates outcomes after surgery within 24 or after 24 h while highlighting non-surgical complications.\n\nMETHODS: We conducted a registry-based cohort study using data from the Registry for Geriatric Trauma (AltersTraumaRegister DGU®, ATR-DGU) between 2022 and 2024. Hip fracture patients ≥ 70 years who underwent surgery were included. Pathologic, peri-implant, periprosthetic fractures, and surgeries performed > 72 h after admission were excluded. Outcomes from patients treated within ≤ 24 and > 24 h were compared. Baseline differences were adjusted. Primary outcomes were in-hospital non-surgical complications (including delirium, urinary tract infections, acute kidney injury, and pneumonia) and mortality. Secondary outcomes included re-surgeries and 120-day follow-up outcomes.\n\nRESULTS: Of 39,239 patients included, 33,117 (84.4%) underwent surgery within 24 h. Patients treated after 24 h presented higher rates of non-surgical complications (45.97% versus 38.03%; p < 0.001) and in-hospital mortality (7.72% versus 4.89%; p < 0.001). Delayed surgery remained independently associated with increased non-surgical complications, intensive care unit transfers, and in-hospital mortality. At the 120-day follow-up, delayed surgery was associated with higher mortality, while complication and re-surgery rates did not differ significantly.\n\nCONCLUSION: Hip fracture surgery within 24 h was associated with significantly lower rates of non-surgical complications and mortality. These findings support current guideline recommendations for early surgical intervention and highlight evaluation of large-scale registry data for real-world outcomes.",
+          "doi": "10.1007/s00068-026-03418-8",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "53",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184748/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03418-8",
+          "journal_key": "ejtes"
+        },
+        {
+          "pmid": "43184739",
+          "title": "Dynamics of circulating PAD2 and its association with traumatic hemorrhagic shock and multiple organ dysfunction syndrome in severely injured trauma patients: a single-center exploratory study.",
+          "authors": [
+            "Wang Q",
+            "Jin F",
+            "Ye J",
+            "Zhou J",
+            "Wang T"
+          ],
+          "abstract": "BACKGROUND: Peptidylarginine deiminase 2 (PAD2) is involved in diverse physiological and pathological processes, including cell cycle regulation, gene transcription, and inflammatory responses. However, its post-traumatic dynamics and clinical significance remain unclear.\n\nOBJECTIVE: This study aimed to characterize the kinetic profile of PAD2 following trauma and to explore its associations with traumatic hemorrhagic shock (THS) and multiple organ dysfunction syndrome (MODS), as well as its preliminary predictive performance for MODS.\n\nMETHODS: This was a single-center, prospective, observational study conducted between April 2024 and March 2025. Serum PAD2 concentrations were measured by ELISA. Non-parametric tests, ROC analysis, linear regression, multivariable logistic regression, and LOWESS non-parametric regression were used to establish a reference interval for serum PAD2 in healthy individuals, to characterize PAD2 concentration distributions across trauma severity categories and its dynamic changes over time post-injury, to evaluate the exploratory diagnostic performance of PAD2 for hemorrhagic shock and its association with MODS in severely injured trauma patients, and to analyze the association between the dynamic slope of PAD2 and MODS development in time-stratified subgroups.\n\nRESULTS: A total of 604 participants were enrolled, including 348 healthy volunteers and 256 trauma patients (177 with mild-to-moderate trauma and 79 with severe trauma). The reference interval for healthy individuals was 0-9.5 ng/mL. Serum PAD2 concentrations increased progressively across healthy individuals, mild-to-moderate trauma, severe trauma without shock, and post-traumatic shock (p < 0.0001). Using healthy individuals as controls, PAD2 showed an expectedly high discrimination for shock (AUC = 1.00), but this comparison has limited clinical relevance. In the clinically relevant comparison among severe trauma patients, PAD2 discriminated shock from non-shock with an AUC of 0.72 (cutoff 30 ng/mL; specificity 88.46%, sensitivity 48.15%). After adjustment for ISS and GCS, PAD2 remained independently associated with shock (OR = 5.36, 95% CI 1.54-20.73). PAD2 showed time-dependent changes post-injury; however, only sustained elevation > 48 h was consistent in the first-sample sensitivity analysis, whereas early rising and declining trends were not robust. PAD2 was correlated with multiple organ- or system-related indicators (Benjamini-Hochberg FDR-adjusted). PAD2 ≥ 30 ng/mL and GCS < 8 were independently associated with MODS, and a nomogram combining both had a C-index of 0.72 (bootstrap-corrected C-index 0.73). Exploratory time-stratified analysis suggested different early PAD2 trajectories between patients who did and did not develop MODS, but group overlap and inter-individual variability were substantial.\n\nCONCLUSIONS: In this single-center, exploratory observational study, circulating PAD2 was independently associated with traumatic hemorrhagic shock and MODS after adjustment for ISS and GCS; these findings indicate association rather than causality or established clinical utility. Exploratory longitudinal analyses suggested an association between early post-traumatic PAD2 kinetic patterns and MODS risk, although substantial group overlap and inter-individual variability were observed. These findings require validation in larger multicenter studies with standardized sampling.",
+          "doi": "10.1007/s00068-026-03410-2",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "53",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184739/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03410-2",
+          "journal_key": "ejtes"
+        },
+        {
+          "pmid": "43184724",
+          "title": "The NEMESIS-trial - new method of sonographic intraoperative screw-assessment: intraoperative ultrasound is a valid and safe method compared to dorsal tangential view for dorsal cortex screw penetration in volar plating of the distal radius.",
+          "authors": [
+            "Stein S",
+            "Rimmele F",
+            "Bewersdorf TN",
+            "Grossner T",
+            "Mick P",
+            "Boepple JC",
+            "Ferbert T",
+            "Findeisen S",
+            "Hoeppchen AJ",
+            "Schmidmaier G",
+            "Schamberger C"
+          ],
+          "abstract": "BACKGROUND: Distal radius fractures are the most common upper extremity fractures, representing 16-20% of all fractures worldwide. Volar plate osteosynthesis is a widely adopted surgical method for their treatment, offering advantages such as stable fixation and rapid recovery. However, complications like dorsal screw penetration can occur, leading to tendon irritation or rupture in 1.5% to 7.5% of cases. Traditionally, intraoperative screw positioning is assessed using dorsal tangential view (DTV) X-ray imaging, which has limitations in detecting dorsal screw penetration and exposes the patient to radiation. Intraoperative sonography, a radiation-free imaging technique, has emerged as a potential alternative, but its efficacy in comparison to DTV X-ray has not been fully evaluated.\n\nMATERIALS AND METHODS: In this prospective study, 103 patients undergoing volar plate osteosynthesis for distal radius fractures were evaluated. All surgeons involved received specialized training in intraoperative sonography before the study began. Screw placement was assessed intraoperatively using both DTV X-ray and a high-frequency (12 MHz) ultrasound transducer placed dorsally on the wrist. Sonographic assessments were conducted by the operating surgeon in real-time. The primary outcome measure was the detection of dorsal screw penetration. Surgical time and ultrasound duration were also recorded to evaluate the efficiency of the sonographic method.\n\nRESULTS: DTV X-ray detected dorsal screw penetration in 6.8% of cases, while intraoperative sonography identified penetrations in 24.3%, revealing a significantly higher sensitivity. The average time for ultrasound evaluation was 108.6 s, with no significant extension of overall surgery time. The detection rate for dorsal screw penetration was consistently higher across different types of distal radius fractures classified by the AO/OTA system. No differences in sonographic assessment accuracy were observed based on patient BMI or fracture complexity.\n\nCONCLUSION: Intraoperative sonography proved superior to DTV X-ray in detecting dorsal screw penetration during volar plate osteosynthesis of distal radius fractures. It offers several advantages, including greater sensitivity, shorter assessment time, and the elimination of radiation exposure. These findings support the adoption of intraoperative sonography as a reliable and more sensitive alternative to traditional X-ray imaging in orthopedic surgery, with the added benefit of eliminating ionising radiation exposure. Further multicenter ​studies are recommended to confirm these results and explore its broader clinical applications. : , , volar plate osteosynthesis, dorsal tangetial view, sonography, wrist.",
+          "doi": "10.1007/s00068-026-03413-z",
+          "journal_ta": "Eur J Trauma Emerg Surg",
+          "volume": "53",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184724/",
+          "doi_url": "https://doi.org/10.1007/s00068-026-03413-z",
+          "journal_key": "ejtes"
+        },
         {
           "pmid": "43170975",
           "title": "Pancreatic trauma in the Netherlands: incidence, management and outcomes.",
