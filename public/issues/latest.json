@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T02:54:05Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:41:47Z",
   "counts": {
-    "articles": 312,
+    "articles": 322,
     "journals_with_articles": 10,
     "journals_searched": 11,
     "new_issues": 0
@@ -7230,8 +7230,60 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 5,
+      "count": 7,
       "articles": [
+        {
+          "pmid": "43190763",
+          "title": "Suture ruptures in hand extensor tendons: a retrospective analysis of incidence and risk factors.",
+          "authors": [
+            "Schaufler A",
+            "Vavricka S",
+            "Basso R",
+            "Kaiser P",
+            "Schmidle G",
+            "Arora R"
+          ],
+          "abstract": "INTRODUCTION: Tendon injuries are the second most common type of hand injury after fractures. Extensor tendon injuries occur more frequently than flexor tendon injuries. Re-rupture following surgical repair is a clinically relevant complication that can compromise functional recovery. Various preoperative, intraoperative, and postoperative factors may affect tendon healing and the risk of repair failure.\n\nMATERIALS AND METHODS: This retrospective, single-center analytical study included 904 patients who underwent primary extensor tendon repair of the hand or wrist between October 1, 2010, and October 16, 2022. Data were obtained from the institutional clinical information system, operative reports, and outpatient medical records. A total of 32 variables were assessed and grouped into demographic, injury-related, surgical and procedural, repair-related, team-related, postoperative management, and complication-related factors.\n\nRESULTS: Among 984 extensor tendon repairs, 9 re-ruptures occurred, corresponding to a rate of 0.91%. Patients who experienced re-rupture were significantly older than those without re-rupture (mean age, 51.6 vs. 37.8 years; p = 0.033). Re-rupture occurred predominantly following complete tendon transection (8 of 9 cases) and was significantly more likely after complete than after partial tendon injury (odds ratio, 10.81; 95% confidence interval, 1.35-86.77; p = 0.006). Longer operative duration was also significantly associated with re-rupture (p = 0.033). No significant associations were identified for sex, injury laterality, surgical technique, or postoperative rehabilitation protocol.\n\nCONCLUSION: Re-rupture after primary extensor tendon repair of the hand or wrist is uncommon but is associated with specific, predominantly non-modifiable risk factors. Older patient age, complete tendon transection, and longer operative duration were significantly associated with an increased likelihood of re-rupture. However, longer operative duration may reflect underlying injury complexity rather than represent an independent risk factor for re-rupture. Although these factors may not be directly modifiable, their identification is clinically relevant for risk stratification, patient counseling, and postoperative surveillance. Further prospective studies are needed to validate these findings and inform evidence-based management strategies for extensor tendon injuries.",
+          "doi": "10.1007/s00402-026-06594-9",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "147",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190763/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06594-9",
+          "journal_key": "aots"
+        },
+        {
+          "pmid": "43190691",
+          "title": "Can kinematic alignment facilitate revision total knee arthroplasty using primary implants? A report of two cases.",
+          "authors": [
+            "Berebichez-Fridman R",
+            "Villet L",
+            "Furioli E",
+            "Rivière C"
+          ],
+          "abstract": "Revision total knee arthroplasty (R-TKA) is usually performed using mechanical alignment and revision implants, often requiring additional bone resection, stemmed components, augments, cones or sleeves, and soft-tissue releases. Kinematic alignment (KA) seeks to restore native tibiofemoral alignment, soft-tissue laxity, and kinematics. In selected patients requiring revision of KA-TKA, preserving the original alignment may permit reconstruction using primary implants while limiting bone and soft-tissue disruption; we refer to this strategy as 'KA-to-KA revision TKA using primary implants'. This report describes the surgical technique and clinical and radiographic outcomes of two cases. Well-fixed femoral and tibial components were removed with minimal bone loss. A 2-mm distal femoral recut preserved the coronal and sagittal orientations of the original resection. Anterior and posterior femoral recuts were performed using a four-in-one cutting block, reducing the anteroposterior dimension. Minimal tibial recuts reproduced the original coronal and sagittal orientations, including posterior slope. Thicker polyethylene inserts compensated for the limited bone resections, allowing reconstruction with primary components while preserving the original KA. Both patients had satisfactory clinical outcomes, with encouraging short-term clinical and radiographic findings. These cases suggest that KA-to-KA revision using primary implants may be a feasible option in carefully selected patients with adequate bone stock and competent collateral ligaments. Further studies involving larger cohorts and longer follow-up are needed to better define the indications and evaluate the safety and durability of this approach. In selected cases, this strategy may offer an alternative to the use of revision-specific implants, potentially reducing implant complexity.",
+          "doi": "10.1007/s00402-026-06592-x",
+          "journal_ta": "Arch Orthop Trauma Surg",
+          "volume": "147",
+          "issue": "1",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190691/",
+          "doi_url": "https://doi.org/10.1007/s00402-026-06592-x",
+          "journal_key": "aots"
+        },
         {
           "pmid": "43180435",
           "title": "Association of nail-to-isthmus ratio and transverse fragment displacement with radiographic healing after intramedullary nailing of tibial shaft fractures.",
@@ -7376,8 +7428,169 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 58,
+      "count": 66,
       "articles": [
+        {
+          "pmid": "43186527",
+          "title": "The contribution of musculoskeletal point-of-care ultrasound in adult and pediatric emergency departments: A narrative review.",
+          "authors": [
+            "Iasci S",
+            "Guermont H",
+            "Amiot F"
+          ],
+          "abstract": "INTRODUCTION: Trauma is a leading reason for emergency department consultation. Although point-of-care ultrasound (POCUS) is established for cardiac and abdominal applications, its musculoskeletal use (MSK POCUS) remains underutilized despite offering dynamic real-time imaging, no ionizing radiation, and bedside availability. This narrative review evaluates MSK POCUS in adult and pediatric emergency trauma.\n\nMETHODS: A narrative review was conducted following the SANRA framework, combining two independent strategies: a manual search (PubMed, ResearchRabbit) and an artificial intelligence-assisted search (Undermind®). Original studies, meta-analyses, and case reports addressing MSK POCUS in adult and pediatric emergency departments were included.\n\nRESULTS: Eighty-four articles were included. MSK POCUS demonstrated high diagnostic accuracy for long bone fractures (sensitivity 73-100%, specificity 83-96%) and was reported to outperform plain radiography for ribs, sternum, and scaphoid. In pediatrics, it provided a reliable radiation-free alternative to radiography for distal forearm fractures. For soft tissue injuries (tendon ruptures, ligament tears, muscle injuries), diagnostic performance frequently approached that of MRI, enabling immediate bedside diagnosis. Beyond diagnosis, MSK POCUS enhanced procedural safety (fracture reduction, foreign body removal) and, in one retrospective study, reduced unnecessary arthrocenteses by up to 50%. These findings position MSK POCUS as a \"gatekeeper\" of advanced imaging, decreasing CT and MRI use and emergency department length of stay. Despite operator dependence, short learning curves (30 min to 6 h) support widespread implementation.\n\nCONCLUSION: MSK POCUS is a major driver of diagnostic efficiency in emergency trauma care. Its systematic integration into the emergency physician's clinical toolkit, supported by structured competency-based training, can deliver safer, faster, and more accurate emergency medicine. Practical recommendations, graded by level of evidence, are proposed.",
+          "doi": "10.1016/j.injury.2026.113995",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186527/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113995",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186526",
+          "title": "Direct discharge for paediatric distal radius buckle fractures-A centre's experience with the Buckle pathway.",
+          "authors": [
+            "Chen Y",
+            "Chen Y",
+            "Quek VJH",
+            "Mahadev A",
+            "Zainuddin MAB",
+            "Chou ACC",
+            "Ganapathy S",
+            "Cruz LR",
+            "Mathiprechakul S",
+            "Mishra N",
+            "Koh SCH",
+            "Wong KPL"
+          ],
+          "abstract": "INTRODUCTION: Paediatric distal radius buckle fractures are stable injuries that can be treated with removable wrist immobilisation, yet our existing pathway requires backslab application in Children's Emergency (CE) followed by routine Orthopaedic Clinic review. This study aims to evaluate whether buckle fractures can be diagnosed and managed definitively in CE without routine Orthopaedic follow-up via the Buckle pathway.\n\nMETHODS: The Buckle pathway was refined and implemented on 11 June 2026, after a pilot study was conducted. Eligible patients aged 4-17 years with radiographically confirmed distal radius buckle fractures were included, and clinical records from 4 March to 30 October 2026 were reviewed. Data collected included age at date of injury, side of injury, treatment protocol, number of Orthopaedic Clinic visits, number of backslabs given, and presence of complications.\n\nRESULTS: A total of 73 patients were identified: 19 (26.0%) pre-implementation, 17 (23.3%) pilot and 37 (50.7%) post-implementation. Mean Orthopaedic Clinic visits per patient decreased from 1.00 pre-implementation to 0.18 during the pilot phase and 0 post-implementation. Mean number of backslabs used decreased from 1.00 to 0 per patient in both intervention phases. One greenstick fracture was misdiagnosed and two patients reattended Orthopaedic Clinic during the pilot phase; no misdiagnoses, unplanned clinic visits or complications were documented post-implementation. The estimated difference in cost between the two pathways was SGD 338 per patient.\n\nCONCLUSION: The Buckle Pathway was feasible, reducing Orthopaedic Clinic use, backslab application and direct cost for patients. Ongoing clinician education, standardised documentation and regular audits remain important to maintain diagnostic accuracy and safety.",
+          "doi": "10.1016/j.injury.2026.113974",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186526/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113974",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186524",
+          "title": "What is the role of fibular fixation in distal tibial nailing? A narrative review and decision algorithm.",
+          "authors": [
+            "Loiodice M",
+            "Vicenti G",
+            "Scarpino A",
+            "Ficele M",
+            "Carrozzo M",
+            "Solarino G"
+          ],
+          "abstract": "BACKGROUND: Intramedullary nailing (IMN) is widely used for extra-articular distal tibial fractures, including distal-third AO/OTA 42 and 43-A patterns, which frequently have an associated fibular fracture. Whether the fibula should be fixed remains controversial, particularly because much of the historical rationale derives from older two-screw nails rather than contemporary multidirectional distal-locking constructs.\n\nMETHODS: A narrative review with a systematic search and structured qualitative synthesis was undertaken, together with a proposed decision algorithm. PubMed/MEDLINE, Scopus, Web of Science and Cochrane CENTRAL were searched for studies published from 2000 to 2026. Records were de-duplicated and screened in Rayyan QCRI by two independent, mutually blinded reviewers; disagreements were resolved by discussion. Risk of bias was assessed using RoB 2.0, ROBINS-I and MINORS. No meta-analysis was planned because of clinical, methodological and implant-generation heterogeneity.\n\nRESULTS: Of 829 records identified, 549 remained after de-duplication and 31 studies were included. Nine studies provided direct fibula-comparison evidence in IMN-only cohorts, including four randomised trials. Some studies using older two-screw constructs reported improved alignment or maintenance of reduction with fibular fixation. With modern multidirectional or multiplanar distal locking, an additional alignment benefit was not consistently demonstrated. The influence of nail generation remains an indirect, hypothesis-generating interpretation. The available evidence did not demonstrate a consistent benefit of fibular fixation for tibial union. Fibular union was reported in a limited number of studies, with variable outcomes after non-fixation. Fibular fixation was associated with longer operative time and additional lateral soft-tissue morbidity in some studies.\n\nCONCLUSION: In extra-articular distal tibial fractures treated with adequately locked contemporary nails, the available evidence does not support routine fibular fixation as a general alignment or union strategy. Clinical considerations include syndesmotic or mortise instability and the selective use of the fibula as a reduction aid when tibial alignment cannot otherwise be obtained or maintained; the final decision should still rest on fracture pattern, reduction quality, distal-locking configuration, syndesmotic stability and soft-tissue condition.",
+          "doi": "10.1016/j.injury.2026.113992",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186524/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113992",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186521",
+          "title": "Observer reliability of RUST and mRUST for long-bone fracture healing assessment: A systematic review and meta-analysis of 54 reports.",
+          "authors": [
+            "Li H",
+            "Zhao Y",
+            "Liu X",
+            "Feng Z"
+          ],
+          "abstract": "PURPOSE: To evaluate inter-rater and intra-rater reliability of the Radiographic Union Score for Tibial fractures (RUST) and modified RUST (mRUST) for long-bone fracture healing, accounting for statistical definitions and clinical context.\n\nMETHODS: PubMed, Embase, Web of Science Core Collection, CNKI, Wanfang, and VIP were searched through November 5, 2026, supplemented by citation searches. Human long-bone fracture studies reporting repeated ratings were included. Intraclass correlation coefficients (ICCs) were pooled using random-effects models, with subgroup and sensitivity analyses. Risk of bias and certainty of evidence were assessed using COSMIN guidance. This review was not prospectively registered.\n\nRESULTS: Fifty-four reports representing 50 studies were included. In traumatic long-bone fracture cohorts, pooled RUST inter-rater ICC was 0.838 (95% CI 0.769-0.888; 14 studies) and intra-rater ICC was 0.870 (0.790-0.921; six studies), both with moderate certainty. Pooled mRUST inter-rater ICC was 0.712 (0.636-0.774; eight studies; low certainty); overall mRUST intra-rater ICC with a CI was available from one ballistic femur study. In subgroup analyses, RUST inter-rater ICC was 0.878 (0.792-0.930) for tibial fractures and 0.870 (0.795-0.918) for intramedullary nailing, compared with 0.681 for distal femoral fractures (interaction P = 0.167 for site and P = 0.103 for fixation). For RUST inter-rater reliability, funnel-plot asymmetry was detected (Egger P < 0.001; Begg P = 0.0046), and trim-and-fill imputation yielded an adjusted ICC of 0.785 (0.685-0.857). Among studies explicitly reporting single-measure absolute-agreement ICCs (three studies each), pooled estimates were 0.722 (0.612-0.804) for RUST and 0.748 (0.616-0.839) for mRUST.\n\nCONCLUSION: RUST inter-rater and intra-rater reliability met the 0.70 reference criterion in traumatic long-bone fracture assessment, whereas the mRUST inter-rater estimate was close to this criterion. Because both single-measure absolute-agreement subgroups had CIs crossing 0.70, clinical interpretation requires reporting the ICC type and rating conditions together.",
+          "doi": "10.1016/j.injury.2026.113991",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186521/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113991",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186525",
+          "title": "The fate of free bone fragments in open long bone fractures. Should we keep them or bin them? A case series, proposal of the Bone Preservation Scoring System (BPSS) and review of the literature.",
+          "authors": [
+            "Apostolou CD",
+            "Chatzipanagiotou G",
+            "Masouros P",
+            "Garnavos C",
+            "Yiannakopoulos C"
+          ],
+          "abstract": "BACKGROUND: The management of devitalized and contaminated free bone fragments in open long bone fractures remains controversial. Retaining such fragments may increase the risk of infection and nonunion, whereas discarding them can result in significant bone defects requiring complex reconstruction.\n\nPURPOSE: To present a case series of patients with open long bone fractures of lower limb and free critical-sized bone fragments and to propose a novel scoring system to assist in decision-making.\n\nMATERIALS AND METHODS: We retrospectively reviewed seven patients, treated in our Hospital, with open long bone fractures (six tibial and one femoral) associated with extruded or free bone fragments measuring 3-10 cm. We propose the Bone Preservation Scoring System (BPSS), based on six parameters: fracture location, patient age, vascular status, fragment size, contamination level and attached or not attached to soft tissues (range 0-8). The BPSS was retrospectively applied to assess its potential utility in guiding treatment decisions. We reviewed also the literature concerning extruded lower limb fragment cases which reimplanted and retrospectively calculated the BPSS for these verified united cases.\n\nRESULTS: Bone union was achieved in all seven patients within 3-7 months. In five patients the bone fragment was retained, while in two patients it was discarded and managed with the induced membrane technique. No major complications were observed. All patients regained pain-free ambulation. The BPSS score was found to be ≥ 5 in patients in whom the free bone fragment was preserved, and ≤ 4 in patients in whom it was discarded. Of the fifteen successful cases, found in the literature twelve had a calculated BPSS equal or greater than 5, two had a score of lower than 5, and one had a score of 4 or 5 due to insufficient data regarding limb vascularity.\n\nCONCLUSION: Preservation of free critical-sized bone fragments in selected patients appears to be safe and feasible. The BPSS may serve as a useful decision-support tool; however, further validation in larger cohorts is required. BPSS ≥ 5 is favorable for successful fragment reimplantation.",
+          "doi": "10.1016/j.injury.2026.113986",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186525/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113986",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186522",
+          "title": "Is a mandatory cranial computed tomography in elderly patients on anticoagulation without any neurological symptoms after a low-energy trauma necessary?",
+          "authors": [
+            "N C F Nascimento D",
+            "Tehlen S",
+            "Wild M"
+          ],
+          "abstract": "INTRODUCTION: Current Guidelines recommends a cranial computed tomography scan (CCT) to rule out intracranial hemorrhage (ICH) after a traumatic brain injury (TBI) in patients ≥ 65 years old who are receiving anticoagulation. This study aimed to investigate whether these patients really require a CCT after a low energy fall in the absence of neurological symptoms.\n\nMATERIALS AND METHODS: We performed a retrospective study in a level 1 trauma center between January 1st 2013 and December 31st 2022. All patients ≥ 65 years with oral anticoagulation presenting to the Emergency Department (ED) after a low-energy trauma receiving a CCT due a TBI were included. We analyzed demographic data, including age, anticoagulation and clinical data like Glasgow Coma Scale (GCS), existence and type of ICH, treatment and mortality.\n\nRESULTS: Among 14,712 patients who underwent CCT, 4523 fulfilled the criteria and were included in this study. The number of CCTs and patients receiving anticoagulant therapy has statistically increased over the past 10 years, respectively 46% increase in CCTs and 115% increase in anticoagulant intake. 264 patients (5.8%) were diagnosed with an ICH, but only 29 patients (0.6%) required surgery and 187 (4,1%) patients were ≥ 80 years old. The mortality rate in the overall sample was 0.8% (37 patients). Significant factors (p < 0.05) for ICH occurrence included monotherapy with clopidogrel, the use of multiple oral anticoagulants and a GCS less than 15.\n\nCONCLUSIONS: The current guidelines do not adequately consider the specific characteristics of anticoagulated elderly patients. Future studies should assess whether CCT is mandatory in these patients following low-energy TBI, given that ICH are rare and, with few exceptions, have no therapeutic consequences. If a CCT were indicated only for patients taking clopidogrel or a combination therapy with a GCS less than 15 and aged 80 years or older, the number of CCTs could be reduced by 23.5%, with an overall mortality rate of only 0.09%. This would reduce both patient radiation exposure and hospital costs. While the findings suggest that CCT may be overused, further evidence is required before CCT imaging can be safely withheld in this patient population.",
+          "doi": "10.1016/j.injury.2026.113965",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186522/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113965",
+          "journal_key": "injury"
+        },
         {
           "pmid": "43179661",
           "title": "Burn-related neurologic injury: a narrative review of mechanisms, clinical manifestations, diagnosis, and management.",
@@ -7402,6 +7615,61 @@
           "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179661/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113994",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186523",
+          "title": "Clinical pattern recognition in hand and wrist trauma for manner-of-injury determination: A prospective medicolegal study.",
+          "authors": [
+            "Sobh ZK",
+            "Balah MIF",
+            "Elwakeel H",
+            "Abdullah IMS",
+            "Jalal CS",
+            "Yassin M",
+            "Abouarab MH"
+          ],
+          "abstract": "BACKGROUND: Determining the manner of injury is an important and challenging task facing clinicians and forensic medicine practitioners. Therefore, this medicolegal study outlined the distinctive features of accidental, assaultive, and self-inflicted hand and wrist injuries.\n\nMETHODS: This prospective observational cohort study included 205 patients with hand and wrist injuries who presented to the Emergency Department at Alexandria Main University Hospital, Alexandria, Egypt.\n\nRESULTS AND CONCLUSIONS: Accidental injuries accounted for 58% of cases, followed by assaultive injuries (38%), with the remaining cases being self-inflicted injuries. When distinguishing assaultive from accidental injuries, predictors of assaultive injuries included unemployment (OR = 2. 012, CI: 1. 026-3. 948), drug abuse (OR = 4. 458, CI: 2. 085-9. 533), injury with sharp instruments (OR = 40. 474, CI: 5. 431-301. 64), and cut injuries (OR = 52. 056, CI: 7. 000-387. 10). Additionally, assaultive injuries were predicted when affecting the right hand (OR = 1. 921, 95% CI: 1. 066-3. 461), wrist (OR = 2. 871, CI: 1. 304-6. 324), distal forearm (OR = 4. 023, CI: 2. 004-8. 076), or when multiple hand injuries were present (OR = 3. 810, CI: 1. 475-9. 838), especially if accompanied by other injuries (OR = 5.768, CI: 1.166-28.536). To differentiate self-inflicted from accidental injuries, predictors of self-inflicted hand injuries included age between 30 and 40 years (OR = 6.267, CI: 1.401 - 28.023), unemployment (OR = 5. 217, CI: 1. 157-23. 532), and drug abuse (OR = 5. 350, CI: 1. 135-25. 225). Moreover, self-inflicted injuries were associated with forearm injuries (OR = 10. 729, CI: 2. 334-49. 311), and nerve injuries (OR = 6.933, CI:1.566-30.698), particularly median nerve injury (OR = 11. 300, CI: 2. 170-58. 848). To distinguish assaultive from self-inflicted injuries, predictors included injury to the right hand (OR = 13. 22; CI: 1. 545-113. 113.124) and dorsum of the hand (OR = 9. 545; CI: 1. 120-81. 366). The current study proposed these predictors, which could be considered supplementary clinical indicators for identifying the manner of hand and wrist injuries.",
+          "doi": "10.1016/j.injury.2026.113968",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186523/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113968",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43186520",
+          "title": "Open tibia and fibula fractures as a marker of severe concomitant injuries in pedestrians struck by vehicles: A national trauma registry study.",
+          "authors": [
+            "Hammerschlag J",
+            "Jeroukhimov I",
+            "Givon A",
+            "Israel Trauma Group",
+            "Muskal Y",
+            "Hershkovitz Y"
+          ],
+          "abstract": "BACKGROUND: Pedestrians struck by vehicles (PSBV) frequently sustain lower extremity fractures, but the association of these fractures with severe concomitant injuries remains poorly characterized. We evaluated whether open tibia and fibula fractures identify PSBV patients at high risk of severe concomitant injuries.\n\nMETHODS: A retrospective cohort study of all adult PSBV patients recorded in a national trauma registry (1997-2024). Patients were stratified into three groups: open tibia and/or fibula fractures (OTFF), closed tibia and/or fibula fractures (CTFF), and no tibia or fibula fracture (NTFF). We compared ISS, severe concomitant injuries (AIS ≥3), operative interventions, in-hospital mortality, and hemodynamic parameters on admission.\n\nRESULTS: Among 26,658 patients, 1250 (4.7%) had OTFF, 4293 (16.1%) CTFF, and 21,115 (79.2%) NTFF. Only 8.9% of OTFF patients had an ISS of 1-8, compared with approximately 50% in the other groups, and 33.0% had an ISS > 15 (vs 20.5% in CTFF and 25.2% in NTFF). OTFF patients had higher rates of severe chest (20.0%), abdominal (8.9%), and pelvic (5.3%) injuries than both other groups, underwent more head, chest, and abdominal surgery, and had higher in-hospital mortality (8.6% vs 3.5% in CTFF and 5.0% in NTFF; all pairwise P < 0.05 after Bonferroni correction). The rate of severe traumatic brain injury in OTFF patients (15.8%) did not differ from that in CTFF patients (13.5%) and was lower than in NTFF patients (20.1%); nevertheless, approximately one in six OTFF patients sustained a severe traumatic brain injury. Most OTFF patients with severe concomitant injuries were normotensive on admission (81%).\n\nCONCLUSIONS: In PSBV, open tibia and fibula fractures identify a subgroup at high risk of severe concomitant injuries and in-hospital mortality. Hemodynamic stability on arrival does not exclude these injuries; these patients therefore warrant a high-risk trauma pathway with systematic multisystem evaluation to prevent under-triage.",
+          "doi": "10.1016/j.injury.2026.113969",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186520/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113969",
           "journal_key": "injury"
         },
         {
