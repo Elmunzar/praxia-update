@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:41:47Z",
+  "generated_at": "2026-12-16T17:38:55Z",
   "counts": {
     "articles": 322,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 0
+    "new_issues": 1
   },
   "groups": [
     {
@@ -2645,478 +2645,403 @@
       "journal": "JBJS (American)",
       "ta": "J Bone Joint Surg Am",
       "volume": "108",
-      "issue": "23",
+      "issue": "24",
       "pub_year": "2026",
       "pub_month": "Dec",
-      "is_new": false,
-      "count": 18,
+      "is_new": true,
+      "count": 15,
       "articles": [
         {
-          "pmid": "42826169",
-          "title": "Proportional Harmony or Radiographic Precision? Interpreting the Role of T4-L1 Pelvic Angle Normalization in Long-Segment Adult Spinal Deformity Fusion: Commentary on an article by Sarthak Mohanty, MD, et al.: \" Impact of T4-L1-Hip Axis Normalization on Outcomes and Complications in Adult Spinal Deformity \".",
+          "pmid": "42441742",
+          "title": "Fix or Fuse: The Lisfranc Debate Persists: Commentary on an article by Wolfram Grün, MD, et al.: \" A Randomized Controlled Trial of Primary Arthrodesis Versus Temporary Bridge Plating in Unstable Lisfranc Injuries. A Concise Follow-up, at 10 Years, of a Previous Report \".",
           "authors": [
-            "Al Abdallat A"
+            "Hartsock LA",
+            "Gross CE"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.00295",
+          "doi": "10.2106/JBJS.26.00749",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1841-1842",
+          "pages": "1937-1938",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42826169/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00295",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42441742/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00749",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42976226",
-          "title": "Staphylococcus aureus Nasal Screening in the Prevention of SSI May Have Limited Value Beyond Arthroplasty : Commentary on an article by L.J. Leijs, BA, BSc, et al.: \" Evaluating the Utility of Staphylococcus aureus Nasal Screening in Preventing Surgical Site Infections in Elective Orthopaedic Surgery. A Propensity-Matched Analysis \".",
+          "pmid": "42331361",
+          "title": "Measuring Pain and Function: Commentary on an article by Epaminondas Markos Valsamis, MB BChir, MA(Cantab), MRCS, PGCert, DPhil, et al.: \" Minimal and Substantial Improvement Thresholds for Oxford Scores Following Primary Hip and Knee Replacement Based on Patient Satisfaction \".",
           "authors": [
-            "Saiz AM"
+            "Williams DH"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.00227",
+          "doi": "10.2106/JBJS.26.00472",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1843",
+          "pages": "1939-1940",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42976226/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00227",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42331361/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00472",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42976231",
-          "title": "Optimal Genetic Profiling in Sarcoma Requires Quality Control and Comparative Studies: Commentary on an article by Satoshi Kamio, MD, et al.: \" Differences Among Genomic Profiling Tests for Bone and Soft-Tissue Sarcomas in a Universal Health Insurance System \".",
+          "pmid": "42318914",
+          "title": "Do Not Judge a Book by Its Cover: Commentary on an article by Johnathan R. Lex, MBChB, MASc, et al.: \"The Effect of Bariatric Surgery on Complication Risk Following Total Hip Arthroplasty in Patients with Morbid Obesity\".",
           "authors": [
-            "Zuckerman LM"
+            "Albani-Forneris A",
+            "Buttaro MA"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.00223",
+          "doi": "10.2106/JBJS.26.00386",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1844-1845",
+          "pages": "1941-1942",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42976231/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00223",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42318914/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00386",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42976228",
-          "title": "Artificial Intelligence in Osteoarthritis Imaging: Promise, Efficiency, and the Path to Clinical Integration: Commentary on an article by KyungYi Kim, et al.: \" Cost-Effectiveness of AI-Assisted Kellgren-Lawrence Grading of Knee Osteoarthritis in the South Korean Health-Care System \".",
+          "pmid": "43043989",
+          "title": "Stacked for Success in Complex Knee Surgery: Commentary on an article by Pranit Kumaran, BS, et al.: \" Stacked-Cone Constructs for Extensive Tibial and/or Femoral Bone Loss in Complex Primary and Revision TKA. A Multicenter Analysis of 84 Cases \".",
           "authors": [
-            "Piuzzi NS"
+            "Siegel HJ"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.00481",
+          "doi": "10.2106/JBJS.26.00778",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1846-1847",
+          "pages": "1943-1944",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42976228/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00481",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43043989/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00778",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42312479",
-          "title": "The Investment Gap in Pediatric Orthopaedic Innovation: Commentary on an article by Jacob Jordan, MD, et al.: \"Twenty-Five Years of Global Private Investment in Pediatric Orthopaedic Start-ups\".",
+          "pmid": "42832586",
+          "title": "What's New in Osteoporosis and Fragility Fractures.",
           "authors": [
-            "Jain A"
+            "Wong RMY",
+            "Yang M",
+            "Costa ML",
+            "Wu X",
+            "Han SB",
+            "Miller AN",
+            "Giannoudis PV",
+            "Zhao C",
+            "Li T",
+            "Wang Y",
+            "Chui CS",
+            "Sawaguchi T",
+            "Duque G",
+            "Tabu I",
+            "Lee JK",
+            "Liu C",
+            "Zhang J",
+            "Zhang X",
+            "Law SW",
+            "Cheung WH",
+            "Tian M",
+            "New Collective Author"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.00521",
+          "doi": "10.2106/JBJS.26.00579",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1848-1849",
+          "pages": "1954-1960",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42312479/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00521",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42832586/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00579",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42821659",
-          "title": "What's New in Musculoskeletal Tumor Surgery.",
+          "pmid": "42771718",
+          "title": "From Fragmented Aid to Coordinated Orthopaedic Humanitarian Trauma Response: The Coordinated Orthopaedic Humanitarian Response Framework.",
           "authors": [
-            "Ruggieri P",
-            "Breda A",
-            "Angelini A"
+            "Smadi Z",
+            "Saleh KJ"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.01114",
+          "doi": "10.2106/JBJS.25.01656",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1850-1860",
+          "pages": "1961-1964",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42821659/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.01114",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42771718/",
+          "doi_url": "https://doi.org/10.2106/JBJS.25.01656",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42479807",
-          "title": "Beyond Prescribing Caps: Advancing Opioid Stewardship After Total Joint Arthroplasty.",
+          "pmid": "42607112",
+          "title": "The Surgeon-Jurist: Reclaiming Judgment in an Era of Defensive Medicine.",
           "authors": [
-            "Siddiqi A",
-            "Jacob PB",
-            "Wickline A",
-            "Yousuf K"
+            "Salphale YS"
+          ],
+          "abstract": "Orthopaedic practice is increasingly shaped by evidence-based guidelines, quality metrics, documentation requirements, insurer authorization pathways, and medicolegal scrutiny. These developments have improved care in important ways, but they may also narrow the space for individualized clinical reasoning when protocols are applied too rigidly. This Viewpoint argues that orthopaedic judgment should be understood not as a license to depart casually from evidence-based care, nor as a defense of paternalism, but as the professional capacity to integrate evidence, clinical context, and patient preferences through shared decision-making. I suggest that the standard of care is best conceptualized as transparent, well-documented, context-sensitive reasoning. When several reasonable options exist, the task of the surgeon is to help patients navigate uncertainty, tradeoffs, and real-world constraints rather than to simply default to the most defensible-looking protocol. Examples from osteoarthritis, distal radial fracture care, and complex trauma illustrate how judgment remains necessary even in an era of guidelines and metrics. The surgeon-jurist, as a conceptual figure, reminds us that responsible care depends not only on evidence and accountability but also on deliberation, communication, and discretion.",
+          "doi": "10.2106/JBJS.26.00506",
+          "journal_ta": "J Bone Joint Surg Am",
+          "volume": "108",
+          "issue": "24",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "1965-1967",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42607112/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00506",
+          "journal_key": "jbjs"
+        },
+        {
+          "pmid": "42566508",
+          "title": "Dorsiflex.",
+          "authors": [
+            "Singh A"
           ],
           "abstract": "",
-          "doi": "10.2106/JBJS.26.00412",
+          "doi": "10.2106/JBJS.26.00832",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1861-1863",
+          "pages": "1968-1969",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42479807/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00412",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42566508/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00832",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42531341",
-          "title": "The Ambulatory Specialty Model: Promise and Pitfalls: Structural Challenges in Spine Care Payment Reform.",
+          "pmid": "42832597",
+          "title": "Reverse and Frugal Innovations in Orthopaedics: Potential Applications in High-Resource Settings.",
           "authors": [
-            "Mitra K",
-            "Wu KA",
-            "Hecht AC"
+            "Yeramosu T",
+            "Sabharwal S"
           ],
-          "abstract": "",
-          "doi": "10.2106/JBJS.26.00039",
+          "abstract": "➢ Reverse innovation refers to the development of solutions in low- and middle-income countries with limited resources that are subsequently adopted in high-income countries. In orthopaedics, these solutions often emphasize simplicity, affordability, and durability while addressing common problems in musculoskeletal care. ➢ Examples of breakthroughs from limited-resource environments include the Ilizarov circular fixator and distraction osteogenesis, the Jaipur Foot prosthesis, and locally manufactured negative-pressure wound therapy systems. These innovations demonstrate that working with limited resources can yield effective and affordable alternatives to expensive, complex technologies. ➢ Processes such as focused factory systems and high-volume, standardized care models can provide affordable care while increasing access. Furthermore, the increase in clinical volume helps to build expertise, efficiency, and value through careful system redesign. ➢ Certain reverse innovations relevant to musculoskeletal care that are developed in limited-resourced environments can potentially be adapted by high-income countries to improve value-based care, control costs, strengthen operations, and enhance access to care for a larger segment of society. ➢ When adapting these innovations to high-resource environments, it is important to use a step-by-step approach. This includes initiating pilot programs, employing quality improvement methods, and closely monitoring safety, outcomes, and costs.",
+          "doi": "10.2106/JBJS.26.00002",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1864-1866",
+          "pages": "1969-1978",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42531341/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00039",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42832597/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00002",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42546113",
-          "title": "Sculptors of Bones, Patrons of the Arts: A Family Lineage.",
+          "pmid": "42743254",
+          "title": "Robotic Arthroplasty in Context: Balancing Evidence and Innovation in Joint Replacement.",
           "authors": [
-            "Slullitel PA",
-            "Slullitel JJ",
-            "Slullitel HJ",
-            "Slullitel GA"
+            "Fraval A",
+            "Rajgopal A",
+            "Bozic KJ",
+            "Bhandari M",
+            "Parvizi J"
           ],
-          "abstract": "",
-          "doi": "10.2106/JBJS.26.00683",
+          "abstract": "➢ This review examines the contemporary evidence surrounding robotic-assisted joint replacement, including its effects on surgical precision, clinical outcomes, and implant survivorship, and the broader implications for innovation in arthroplasty. ➢ Current evidence consistently demonstrates that robotic-assisted arthroplasty improves the precision and reproducibility of component positioning. However, systematic reviews, meta-analyses, randomized trials, and national registry data have not demonstrated consistent improvements in patient-reported outcomes, complication rates, or implant survivorship. ➢ The existing literature is limited by statistical fragility, heterogeneity among robotic platforms, and a disconnect between scientific evidence and public enthusiasm. ➢ Future value may lie in the integration of robotics with large-scale data acquisition and data-driven personalization, although these concepts remain largely unproven. ➢ The experience of robotic-assisted arthroplasty highlights the need for a more rigorous evidence-based framework for innovation in orthopaedic surgery, with adoption guided by demonstrable improvements in patient outcomes and health-care value rather than technical precision alone.",
+          "doi": "10.2106/JBJS.26.00706",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1867-1870",
+          "pages": "1979-1984",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42546113/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00683",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42743254/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00706",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42520097",
-          "title": "The Unseen Cohort.",
+          "pmid": "42424434",
+          "title": "A Randomized Controlled Trial of Primary Arthrodesis Versus Temporary Bridge Plating in Unstable Lisfranc Injuries: A Concise Follow-up, at 10 Years, of a Previous Report.",
           "authors": [
-            "Dinesh A",
-            "Poursalehian M"
+            "Grün W",
+            "Poulsen M",
+            "Riiser MØ",
+            "Hvaal K",
+            "Husebye EE",
+            "Stødle AH"
           ],
-          "abstract": "",
-          "doi": "10.2106/JBJS.26.00429",
+          "abstract": "UNLABELLED: The long-term consequences of preserving versus fusing the first tarsometatarsal joint (TMT 1) in unstable Lisfranc injuries remain unclear. We previously reported 2-year outcomes of a randomized controlled trial comparing primary arthrodesis (PA) with temporary dorsal bridge plating (BP) of TMT 1; all patients underwent PA of TMT 2 and 3. Forty-one (85%) of 48 patients (16 men and 25 women with a mean age of 33.4 years at the time of injury) completed clinical and computed tomography-based follow-up at a mean of 10.8 years. Outcomes included the AOFAS (American Orthopaedic Foot and Ankle Society) midfoot score, MOxFQ (Manchester-Oxford Foot Questionnaire), VAS (visual analogue scale) for pain, SF-36 (Short Form-36), presence of osteoarthritis (OA), and complications. At 10 years, no significant differences between the PA and BP groups were observed in AOFAS scores (89.3 versus 92.6; p = 0.66), MOxFQ, VAS pain, SF-36, return to activity, or orthotic use. Adjacent-joint OA rates were comparable. TMT 1 OA was frequent after BP, and 1 patient required secondary arthrodesis. Thus, both PA and BP yielded comparable long-term clinical and radiographic outcomes, but BP requires routine hardware removal, an additional procedure not required after PA.\n\nLEVEL OF EVIDENCE: Therapeutic Level I . See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.2106/JBJS.26.00020",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1871-1872",
+          "pages": "1985-1991",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42520097/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00429",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42424434/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00020",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42832585",
-          "title": "Biologic and Synthetic Augmentation in Rotator Cuff Repair: Emerging Technologies.",
+          "pmid": "42308495",
+          "title": "Minimal and Substantial Improvement Thresholds for Oxford Scores Following Primary Hip and Knee Replacement Based on Patient Satisfaction.",
           "authors": [
-            "Boufadel P",
-            "Daher M",
-            "Satalich JR",
-            "Su F",
-            "Lindsay A",
-            "Khan AZ",
-            "Black EM",
-            "Abboud JA",
-            "Kassam HF"
+            "Valsamis EM",
+            "Dufresne M",
+            "Chambers K",
+            "Lapner P",
+            "Beaulé P",
+            "Grammatopoulos G"
           ],
-          "abstract": "➢ Biologic and synthetic augmentation grafts have been developed to enhance both the mechanical integrity of rotator cuff repairs and the biologic healing at the tendon-bone interface, particularly in the setting of compromised tissue quality. ➢ Xenograft augmentation is no longer favored because of inconsistent clinical outcomes, inflammatory responses, and a lack of supportive high-quality evidence. ➢ Allograft and synthetic graft augmentation may provide benefit in selected cases; however, optimal indications, implant selection, and long-term outcomes remain incompletely defined. ➢ Bioinductive collagen implants currently demonstrate the highest level of clinical evidence, with Level-I studies supporting improved structural healing and reduced retear rates in appropriately selected patients. ➢ The long head of the biceps tendon autograft represents a viable, cost-effective biologic augmentation option when available, providing favorable biologic compatibility and surgical versatility.",
-          "doi": "10.2106/JBJS.26.00106",
+          "abstract": "BACKGROUND: The mandatory collection of patient-reported outcome measures and the implementation of thresholds for hip and knee replacement surgery represent a growing international trend in value-based health-care policy. Our aim was to investigate whether the Oxford Hip Score (OHS) and Oxford Knee Score (OKS) can be used to accurately predict patient satisfaction, and to estimate thresholds to guide value-based health-care policy.\n\nMETHODS: All primary total hip replacements (THRs) and total knee replacements (TKRs) for osteoarthritis undertaken at a tertiary academic institution over a 6-year period were identified. Logistic regression models were used to evaluate preoperative and postoperative values for the OHS and OKS, and the change between them, as predictors of patient satisfaction. Optimal thresholds for both the minimal clinically important difference (MCID) and the substantial clinical benefit (SCB) were identified.\n\nRESULTS: A total of 1,429 THRs (mean patient age, 66.1 years, standard deviation [SD], 11.1 years; 819 [57.3%] female) and 1,079 TKRs (mean patient age, 68.3 years, SD, 8.4 years; 635 [58.9%] female) were included. For the postoperative OHS, thresholds of 35.5 (95% confidence interval [CI], 29.1 to 41.9) for the MCID and 36.5 (95% CI, 33.0 to 40.0) for the SCB were identified. For the postoperative OKS, thresholds of 30.5 (95% CI, 24.2 to 36.8) for the MCID and 38.5 (95% CI, 36.7 to 40.3) for the SCB were identified. For the change in OHS, thresholds of 19.5 (95% CI, 13.4 to 25.6) for the MCID and 20.5 (95% CI, 16.0 to 25.0) for the SCB were identified. For the change in OKS, thresholds of 13.5 (95% CI, 8.3 to 18.7) for the MCID and 14.5 (95% CI, 11.7 to 17.3) for the SCB were identified. Patients with worse preoperative function had higher thresholds. Preoperative Oxford scores were poor predictors of patient satisfaction.\n\nCONCLUSIONS: The thresholds for the postoperative Oxford scores and change scores may guide value-based health-care decision-making using the OHS and OKS.\n\nLEVEL OF EVIDENCE: Prognostic Level II . See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.2106/JBJS.26.00175",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1873-1881",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42832585/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00106",
-          "journal_key": "jbjs"
-        },
-        {
-          "pmid": "42837429",
-          "title": "From Sprain to End-Stage Osteoarthritis: Why Earlier Intervention in Ankle Cartilage Damage Deserves More Attention.",
-          "authors": [
-            "Hollander JJ",
-            "Dahmen J",
-            "Murawski CD",
-            "Gianakos AL",
-            "Takao M",
-            "Nakasa T",
-            "Lee JW",
-            "Guss D",
-            "Ferkel EI",
-            "Kennedy JG",
-            "Kerkhoffs GMMJ"
-          ],
-          "abstract": "➢ Ankle cartilage damage ranges from osteochondral lesions of the talus to end-stage osteoarthritis. End-stage ankle osteoarthritis has been associated with a health burden comparable with that of major chronic diseases such as congestive heart failure and kidney disease, while predominantly affecting young and active patients. ➢ Ankle osteoarthritis often has a posttraumatic nature, making it possible to study the long-term results of traumatic articular injuries and identify potential targets for early therapeutic interventions. ➢ The scientific literature has been predominantly focused on outcomes after surgical treatment of osteochondral lesions of the talus or osteoarthritis. However, evidence on nonoperative treatment has been limited and methodologically weak, with evidence for early interventions (e.g., lifestyle or biologicals) even more scarce. ➢ The greatest opportunity to improve long-term outcomes in ankle cartilage damage may be early recognition and early initiation of treatment.",
-          "doi": "10.2106/JBJS.26.00827",
-          "journal_ta": "J Bone Joint Surg Am",
-          "volume": "108",
-          "issue": "23",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "1882-1888",
-          "pub_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42837429/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00827",
-          "journal_key": "jbjs"
-        },
-        {
-          "pmid": "42789673",
-          "title": "Is There a Role for Preference-Based Care in Randomized Trial Enrollment?",
-          "authors": [
-            "Nolan AM",
-            "Jones MH",
-            "Silverman BC",
-            "Katz JN"
-          ],
-          "abstract": "",
-          "doi": "10.2106/JBJS.26.00842",
-          "journal_ta": "J Bone Joint Surg Am",
-          "volume": "108",
-          "issue": "23",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "1889-1893",
+          "pages": "1992-1999",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42789673/",
-          "doi_url": "https://doi.org/10.2106/JBJS.26.00842",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42308495/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00175",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42479809",
-          "title": "Impact of T4-L1-Hip Axis Normalization on Outcomes and Complications in Adult Spinal Deformity.",
+          "pmid": "42520102",
+          "title": "Transforming Orthopaedic Trauma Care: Forecasting Operating Room Demand by Harnessing Time-Series Analysis and Machine Learning.",
           "authors": [
-            "Mohanty S",
-            "Sardar ZM",
-            "Reyes JL",
-            "Hassan FM",
-            "Kelly MP",
-            "Coury JR",
-            "Geraghty E",
-            "Lee NJ",
-            "Scheer JK",
-            "Roth SG",
-            "Hung CW",
-            "Lehman RA",
-            "Lombardi JM",
-            "Lenke LG"
+            "Abbas A",
+            "Ravindran D",
+            "Simone M",
+            "Lex JR",
+            "Li D",
+            "Yee A",
+            "Nathens A",
+            "Toor J",
+            "Khalil E",
+            "Whyne C"
           ],
-          "abstract": "BACKGROUND: In asymptomatic adults, a harmonious T4-L1-hip axis requires a T4-pelvic angle (T4PA) within 4° of the L1-pelvic angle (L1PA). We evaluated whether T4PA-L1PA mismatch is associated with mechanical complications (MCs) and patient-reported outcomes (PROs) after long-segment surgery for adult spinal deformity (ASD).\n\nMETHODS: This single-center retrospective study involved a cohort of patients with ASD undergoing >6-level posterior spinal fusion (PSF) for spinal deformity. T4PA - L1PA was assessed at 6 weeks and followed for ≥2 years. The primary outcome was MCs (implant-related reoperations, with a particular focus on proximal junctional failure [PJF]) events. Multivariable logistic regression included linear and quadratic terms for T4PA - L1PA, adjusted for the Charlson Comorbidity Index (CCI), preoperative alignment, upper instrumented vertebra (UIV), pelvic fixation, and correction magnitude. Predicted probability curves depicted MC risk across the T4PA - L1PA spectrum. Secondary outcomes were attainment of the minimal clinically important difference (MCID) for the Scoliosis Research Society (SRS)-22r and Oswestry Disability Index (ODI).\n\nRESULTS: The study included 427 patients (mean age, 61.16 ± 14.82 years; 285 [66.7%] female; mean of 12.50 ± 4.16 instrumented levels), with 78.7% undergoing pelvic fixation; 66 (15.5%) underwent MC-related reoperations. In multivariable analysis (area under the curve [AUC] = 0.72, p < 0.001), higher CCI (OR = 1.21, p = 0.029), pelvic fixation (OR = 2.78, p = 0.022), and greater (T4PA - L1PA) 2 (OR = 1.01, p < 0.001) independently predicted MCs; the modeled risk suggested that both under- and overcorrection increased the risk of MCs. (T4PA - L1PA) 2 was not associated with MCID attainment for the PROs.\n\nCONCLUSIONS: Construct- and patient-related factors-particularly pelvic fixation-were associated with MCs. T4PA-L1PA deviation conferred additional nonlinear (U-shaped) risk: normalization was associated with fewer MCs, undercorrection was associated with implant-related failure, and overcorrection was associated with proximal junctional complications. Normalization was not associated with PRO improvement or attainment of the MCIDs for the SRS-22r and ODI.\n\nLEVEL OF EVIDENCE: Prognostic Level IV . See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.2106/JBJS.25.01263",
+          "abstract": "BACKGROUND: Efficient allocation of operating room (OR) time is critical in trauma centers, where unpredictable volumes lead to wasted resources. Forecasting trauma volume is challenging, but integrating exogenous factors with historical patterns may enable proactive scheduling tailored to daily operative demand. This study develops time-series and machine learning models to predict daily orthopaedic trauma operative caseloads.\n\nMETHODS: Data for patients undergoing operative management for orthopaedic trauma from January 2012 to December 2023 were aggregated. Models predicted daily caseload in hours using features from hospital records plus regional population and environmental data. Data were split in chronological order into the training set (70%), the validation set (15%), and the test set (15%). Time-series and machine learning models were trained to minimize the mean absolute error (MAE). We evaluated the model's accuracy in predicting 7-hour and 8-hour clinical volume thresholds, using 95% predictive intervals (PIs), and compared its performance with rolling averages and an intuitive model.\n\nRESULTS: A total of 9,637 procedures were included. The mean daily caseload was 8.17 ± 5.38 hours. Pattern mining and discovery seasonal autoregressive integrated moving average (PMD-SARIMA) with manually selected features achieved the lowest test MAE of 1.80 hours, outperforming rolling averages over 7 days (MAE, 4.37 hours), 14 days (MAE, 4.23 hours), and 30 days (MAE, 4.15 hours) and intuitive modeling (MAE, 4.73 hours). Most machine learning and time-series models correctly predicted whether daily caseload would exceed an 8-hour OR block ≥85% (95% PI, 77% to 96%) of the time, substantially outperforming rolling average baselines (49% to 57%).\n\nCONCLUSIONS: Integrating exogenous environmental, temporal, and system-level factors with historical trauma patterns enabled accurate forecasting of daily orthopaedic trauma caseload, substantially outperforming current models. This framework serves as a template that trauma centers can calibrate to their local context to support OR scheduling, staffing, and resource allocation.\n\nCLINICAL RELEVANCE: This predictive framework enables trauma centers to proactively allocate OR time and surgical staff in response to anticipated daily demand. By optimizing these operational resources, hospitals can minimize surgical delays and ensure timely, efficient care delivery for patients with orthopaedic trauma.",
+          "doi": "10.2106/JBJS.26.00014",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1894-1902",
+          "pages": "2000-2007",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42479809/",
-          "doi_url": "https://doi.org/10.2106/JBJS.25.01263",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42520102/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00014",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42201990",
-          "title": "Evaluating the Utility of Staphylococcus aureus Nasal Screening in Preventing Surgical Site Infections in Elective Orthopaedic Surgery : A Propensity-Matched Analysis.",
+          "pmid": "42300223",
+          "title": "The Effect of Bariatric Surgery on Complication Risk Following Total Hip Arthroplasty in Patients with Morbid Obesity.",
           "authors": [
-            "Leijs LJ",
-            "Kha ST",
-            "Lucaciu AR",
-            "Gholipour A",
-            "Coan J",
-            "van der Wal RJP",
-            "Xiong GX",
-            "Tobert DG"
+            "Lex JR",
+            "Ekhtiari S",
+            "Entezari B",
+            "Koucheki R",
+            "McLawhorn AS",
+            "Pincus D",
+            "Ravi B"
           ],
-          "abstract": "BACKGROUND: Use of preoperative Staphylococcus aureus nasal screening and decolonization varies across orthopaedic surgery. The efficacy of universal nasal screening with regard to surgical site infection (SSI) rates remains unclear, particularly in elective orthopaedic procedures.\n\nMETHODS: We conducted a multicenter retrospective cohort study of adults who underwent elective orthopaedic surgery. Patients were stratified by S . aureus nasal screening status within 90 days prior to surgery. Deep SSI (within 90 days postoperatively) was the primary outcome, and superficial SSI (within 7 to 30 days postoperatively) was defined as the secondary outcome. We used doubly robust adjustment involving propensity-score matching on 9 variables followed by logistic regression analysis with demographic and clinical covariates.\n\nRESULTS: The cohorts comprised 25,005 patients each (mean age, 63 years; 51% female; 88% White). After adjustment, screening was associated with lower odds of developing deep SSI (odds ratio [OR], 0.52 [95% confidence interval (CI), 0.39 to 0.70]; p < 0.001) and superficial SSI (OR, 0.67 [95% CI, 0.62 to 0.73]; p < 0.001). A positive, versus negative, methicillin-resistant S. aureus (MRSA) result was associated with an increased risk of deep (1.47% versus 0.41%; OR, 3.65 [95% CI, 1.59 to 8.38]; p < 0.001) and superficial (12.96% versus 7.63%; OR, 1.80 [95% CI, 1.34 to 2.42]; p < 0.001) SSI. Among screened patients with a deep SSI, only 5.7% had tested positive for MRSA on the screening test.\n\nCONCLUSIONS: Preoperative S. aureus nasal screening was associated with a significant reduction in the odds of developing deep and superficial SSIs following elective orthopaedic surgery. However, the overall incidence of deep infection was low, and the MRSA infection rate was negligible. These findings suggest that universal S. aureus nasal screening may have limited value and support consideration of targeted screening in higher-risk surgical populations.\n\nLEVEL OF EVIDENCE: Therapeutic Level III . See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.2106/JBJS.25.01171",
+          "abstract": "BACKGROUND: Obesity is an independent risk factor for complications following total hip arthroplasty (THA). Preoperative bariatric surgery to facilitate weight loss has been used to reduce complication risk, but its effectiveness remains unclear. The purpose of this study was to evaluate the impact of bariatric surgery on the risk of surgical complications in patients with morbid obesity undergoing THA.\n\nMETHODS: A population-based, retrospective cohort study was conducted using administrative data from Ontario, Canada. All adults undergoing primary elective THA from 2002 to 2023 were subclassified according to the presence of morbid obesity (body mass index [BMI], ≥40 kg/m 2 ) and whether they had undergone prior bariatric surgery. The primary outcome was a composite of major surgical complications within 1 year, including revision arthroplasty, periprosthetic fracture, periprosthetic joint infection (PJI), and dislocation. Secondary outcomes were 30-day hospital readmission and length of stay. Multivariable logistic regression adjusted for demographic, medical, and surgical factors was used.\n\nRESULTS: A total of 148,977 patients who underwent THA were identified, including 10,287 patients (6.9%) with morbid obesity and 637 patients (0.4%) who had undergone prior bariatric surgery. Patients who had undergone bariatric surgery had the highest risk of major surgical complications, particularly PJI. Even among patients who achieved a BMI of <40 kg/m 2 following bariatric surgery, there was a higher risk of major complications (odds ratio [OR], 1.84 [95% confidence interval (CI), 1.16 to 2.94]) and PJI (OR, 3.36 [95% CI, 1.48 to 7.63]) compared with patients with a similar BMI who had not undergone prior bariatric surgery. Prior bariatric surgery did not reduce revision risk, including in patients achieving a BMI of <40 kg/m 2 (p = 0.077). All bariatric and morbidly obese cohorts demonstrated higher 30-day readmission rates.\n\nCONCLUSIONS: Prior bariatric surgery did not significantly reduce major surgical complications or infection risk following THA. Our findings suggest that THA should not be routinely delayed for bariatric surgery to reduce postoperative complications. Alternative strategies for obesity management and perioperative risk mitigation warrant further investigation.\n\nLEVEL OF EVIDENCE: Therapeutic Level III . See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.2106/JBJS.25.01658",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1903-1911",
-          "pub_types": [
-            "Journal Article",
-            "Multicenter Study"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42201990/",
-          "doi_url": "https://doi.org/10.2106/JBJS.25.01171",
-          "journal_key": "jbjs"
-        },
-        {
-          "pmid": "42202043",
-          "title": "Differences Among Genomic Profiling Tests for Bone and Soft-Tissue Sarcomas in a Universal Health Insurance System.",
-          "authors": [
-            "Kamio S",
-            "Ikegami M",
-            "Kitada R",
-            "Miwa S",
-            "Ogura K",
-            "Iwata S",
-            "Kawai A",
-            "Kobayashi E",
-            "Suehara Y",
-            "Kohsaka S"
-          ],
-          "abstract": "BACKGROUND: Accurate identification of gene fusions is critical for precision oncological approaches to sarcomas, where specific fusion genes are actionable targets of tyrosine kinase (TK) inhibitors. This study provides a descriptive overview of the real-world use, under a universal health insurance program, of 3 different comprehensive genomic profiling (CGP) panels within the Japanese national CGP system: GenMineTOP, which integrates DNA and RNA sequencing, and 2 DNA-based panels, FoundationOne CDx and the OncoGuide NCC Oncopanel System.\n\nMETHODS: We examined 2,633 sarcoma cases from the Center for Cancer Genomics and Advanced Therapeutics (C-CAT) database to identify potentially actionable alterations classified by the Cancer Knowledge Database (CKDB). The mean patient age was 51.1 years, and 45% were female. Detection rates of TK fusions ( FGFR1-4, NTRK1-3, ALK, RET, ROS1, and BRAF ) were compared descriptively. Additionally, 3 sarcoma cases with an NTRK fusion detected by GenMineTOP were functionally validated.\n\nRESULTS: Potentially actionable alterations (CKDB Levels A, B, and C) were identified in 566 patients (21.5%). Actionable TK fusions were detected in 3.1% (8 of 254) with GenMineTOP, 1.4% (31 of 2,211) with FoundationOne CDx, and 0.6% (1 of 168) with NCC Oncopanel. GenMineTOP identified rare NTRK fusions, including RBPMS::NTRK2, HTT::NTRK2, and EML4::NTRK3 . Functional assays suggested their oncogenic potential and demonstrated responsiveness to the TK inhibitors larotrectinib and entrectinib.\n\nCONCLUSIONS: In this cohort, the DNA+RNA-based panel showed a higher detection rate for TK fusions, although the panels were applied to different patient groups and the sensitivity and specificity could not be determined. Future studies evaluating different test types on the same tumor specimens are warranted to clarify whether the dual-sequencing approaches can improve the identification of actionable genetic events.\n\nLEVEL OF EVIDENCE: Diagnostic Level IV . See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.2106/JBJS.25.01105",
-          "journal_ta": "J Bone Joint Surg Am",
-          "volume": "108",
-          "issue": "23",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "1912-1919",
+          "pages": "2008-2015",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42202043/",
-          "doi_url": "https://doi.org/10.2106/JBJS.25.01105",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42300223/",
+          "doi_url": "https://doi.org/10.2106/JBJS.25.01658",
           "journal_key": "jbjs"
         },
         {
-          "pmid": "42234729",
-          "title": "Cost-Effectiveness of AI-Assisted Kellgren-Lawrence Grading of Knee Osteoarthritis in the South Korean Health-Care System.",
+          "pmid": "42340321",
+          "title": "Stacked-Cone Constructs for Extensive Tibial and/or Femoral Bone Loss in Complex Primary and Revision TKA: A Multicenter Analysis of 84 Cases.",
           "authors": [
-            "Kim K",
-            "Kim SY",
-            "Kim SS",
-            "Kim JH",
-            "Ro DH",
-            "Choi BS"
+            "Kumaran P",
+            "Telang SS",
+            "Culler M",
+            "Palmer RC",
+            "Longjohn DB",
+            "Oakes DA",
+            "Anderson LA",
+            "Fillingham YA",
+            "Wolfstadt JI",
+            "Heckmann ND"
           ],
-          "abstract": "BACKGROUND: Early diagnosis of knee osteoarthritis (KOA) is often delayed due to reliance on subjective interpretation of radiographs. Recent advances in artificial intelligence (AI)-based automated Kellgren-Lawrence (KL) grading offer the potential to improve diagnostic accuracy and enable earlier nonoperative treatment. However, the cost-effectiveness of such AI tools has not been comprehensively evaluated. This study aimed to assess the economic value of AI-assisted KL grading in comparison with conventional radiographic assessment by health-care professionals.\n\nMETHODS: We developed a model-based cost-effectiveness analysis comparing AI-assisted KL grading versus conventional human-reader assessment. A hybrid decision tree and Markov model simulated disease progression and treatment pathways in a hypothetical cohort of South Korean adults aged ≥50 years. Outcomes included lifetime costs, quality-adjusted life years (QALYs), and incremental cost-effectiveness ratios (ICERs). Analyses were performed from a health-care system perspective. Deterministic and probabilistic sensitivity analyses (DSAs and PSAs) were conducted to evaluate the effects of uncertainty.\n\nRESULTS: The AI-assisted strategy yielded a total cost of $137,710 and 22.721 QALYs, compared with $140,834 and 22.461 QALYs for usual care. This resulted in cost savings of $3,125 and a QALY gain of 0.260, leading to an ICER of -$12,031 per QALY gained. One-way sensitivity analysis showed that the model was most sensitive to AI-related costs and the effectiveness of nonoperative treatment. PSA demonstrated a 55.1% probability of the AI-assisted strategy being cost-effective at a willingness-to-pay threshold of $34,642.\n\nCONCLUSIONS: AI-assisted radiographic grading of KOA demonstrated potential cost savings and a favorable cost-effectiveness profile compared with usual care. However, given the uncertainty reflected in the PSA, its integration into routine imaging workflows should be approached cautiously and supported by further validation in real-world clinical settings.\n\nLEVEL OF EVIDENCE: Economic and Decision Analysis Level II . See Instructions for Authors for a complete description of levels of evidence.",
-          "doi": "10.2106/JBJS.25.01278",
+          "abstract": "BACKGROUND: Stacked metaphyseal cone constructs can be used to address extensive metaphyseal and metadiaphyseal bone loss encountered during complex primary or revision total knee arthroplasty (TKA). Our study reports the 5-year outcomes of a multicenter cohort of stacked-cone constructs used to manage extensive bone loss encountered during primary or revision TKA.\n\nMETHODS: A retrospective review was conducted to identify patients who underwent primary or revision TKA with tibial and/or femoral stacked-cone constructs between July 2016 and September 2025 at 4 tertiary academic institutions. Demographic, operative, clinical, and radiographic data were obtained and analyzed. Five-year implant survivorship free from all-cause reoperation, all-cause revision, and stacked-cone construct revision for aseptic loosening was analyzed using Kaplan-Meier estimation.\n\nRESULTS: Eighty-four cases with a mean patient age of 67.3 years and a mean follow-up of 20.85 months were identified. Five-year survivorship was 56.5% (95% confidence interval [CI], 22.7% to 78.3%) free from all-cause reoperation, 65.2% (95% CI, 25.8% to 87.1%) free from all-cause revision, and 91.7% (95% CI, 52.5% to 99.8%) free from stacked-cone construct revision for aseptic loosening. Stacked-cone revision due to aseptic loosening was performed on the tibial side in 1 case (1.2%) at 3.6 years following the index surgery. Five other stacked cones were revised for periprosthetic joint infection (4 all femoral stacked-cone cases) and tibial implant fracture (1 tibial stacked-cone case).\n\nCONCLUSIONS: Stacked-cone constructs demonstrated excellent 5-year survivorship free from aseptic loosening. However, all-cause reoperations and revisions were common in this cohort, reflecting the complex nature of this patient population.\n\nLEVEL OF EVIDENCE: Therapeutic Level III . See Instructions for Authors for a complete description of levels of evidence.",
+          "doi": "10.2106/JBJS.26.00165",
           "journal_ta": "J Bone Joint Surg Am",
           "volume": "108",
-          "issue": "23",
+          "issue": "24",
           "pub_year": "2026",
           "pub_month": "Dec",
-          "pages": "1920-1928",
+          "pages": "2016-2023",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42234729/",
-          "doi_url": "https://doi.org/10.2106/JBJS.25.01278",
-          "journal_key": "jbjs"
-        },
-        {
-          "pmid": "42308325",
-          "title": "Twenty-Five Years of Global Private Investment in Pediatric Orthopaedic Start-ups.",
-          "authors": [
-            "Jordan J",
-            "Anari J",
-            "Cahill PJ",
-            "Younger J"
-          ],
-          "abstract": "BACKGROUND: New drugs, devices, and other tools are essential to improving children's orthopaedic care. An often underappreciated aspect of new products is the amount of time and money needed to bring them to the bedside. While grants and other seed money have a role very early in the development of technology by start-ups, the bulk of the expense of such development is borne by private investors.\n\nMETHODS: We examined a quarter century of early-stage investments in pediatric orthopaedic start-ups and compared them with similar investments in adult-focused orthopaedic companies.\n\nRESULTS: Investor backing of pediatric enterprises was much less common, representing only 10% of investments in the field of orthopaedics. Yet, when pediatric companies were supported, the rate at which they acquired subsequent capital and the total amount of capital they raised were comparable with those of adult-focused companies.\n\nCONCLUSIONS: Investments in new pediatric orthopaedic innovations from 2000 to 2024 were far less common than adult orthopaedic investments. Our data underscore the unmet challenges of backing start-ups in the field and provide benchmark data against which founders and investors can judge their financial performance.\n\nCLINICAL RELEVANCE: The availability of new orthopaedic tools is tied to capital investment in the field's youngest companies. A more complete understanding of long-term trends in the private financing of pediatric orthopaedic start-ups is essential for founders, investors, and policymakers.",
-          "doi": "10.2106/JBJS.25.01167",
-          "journal_ta": "J Bone Joint Surg Am",
-          "volume": "108",
-          "issue": "23",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "1929-1935",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42308325/",
-          "doi_url": "https://doi.org/10.2106/JBJS.25.01167",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42340321/",
+          "doi_url": "https://doi.org/10.2106/JBJS.26.00165",
           "journal_key": "jbjs"
         }
       ]
@@ -7428,7 +7353,7 @@
       "pub_year": "2026",
       "pub_month": "Dec",
       "is_new": false,
-      "count": 66,
+      "count": 69,
       "articles": [
         {
           "pmid": "43186527",
@@ -7589,6 +7514,31 @@
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186522/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113965",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43192344",
+          "title": "Catastrophic health expenditures associated with orthopaedic extremity trauma.",
+          "authors": [
+            "Holck H",
+            "Lin IC",
+            "Stimpson JP",
+            "Billig JI"
+          ],
+          "abstract": "INTRODUCTION: Trauma-related disorders including orthopaedic injuries are among the most expensive medical conditions in the United States, disproportionately affecting younger or lower socioeconomic patients. As such, orthopaedic injury can result in substantial financial devastation for patients; however, there is limited information regarding the impact of orthopaedic trauma-related care on catastrophic health expenditures (CHE), defined as out-of-pocket expenditures exceeding 10% of a household's annual income, at the national level. Using a nationally representative database, this study aims to investigate the CHE associated with orthopaedic trauma and evaluates how patient insurance and annual income further influence CHE.\n\nMETHODS: This study used 2016-2022 data from the Medical Expenditure Panel Survey (MEPS), a nationally representative annual cross-sectional survey of families that evaluates health care spending and utilization for non-institutionalized American patients. Patients between the ages of 18-64 who suffered orthopaedic extremity trauma (OET) were included, and a matched non-trauma cohort was created using entropy-balanced weighting. The rate of CHE following OET was compared between cohorts using both descriptive statistics and regression models.\n\nRESULTS: The OET cohort included 5005 patients with a matched non-trauma cohort of 65,701 patients. Patients with OET were 26% more likely to experience CHE compared to non-trauma patients (OR 1.26; 95% CI: 1.11-1.42). Those with public insurance were 61% less likely to experience CHE than privately-insured patients (OR 0.39; 95% CI: 0.35-0.43). Lower family income levels were also significantly associated with increased rates of CHE (OR 29.18; 95% CI: 25.16-33.84).\n\nCONCLUSION: OET is associated with long-term financial consequences for patients, particularly those with lower socioeconomic status and private insurance, highlighting the growing problem of underinsurance. Collectively, these findings underscore the need for policies protecting patients against the financial burdens of unplanned medical care including OET, especially for lower income patients who may benefit from additional services beyond insurance coverage.",
+          "doi": "10.1016/j.injury.2026.113980",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192344/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113980",
           "journal_key": "injury"
         },
         {
@@ -7886,6 +7836,44 @@
           "journal_key": "injury"
         },
         {
+          "pmid": "43192343",
+          "title": "Predicting pediatric firearm injury risk in the emergency department and adverse outcomes after discharge in 11 states.",
+          "authors": [
+            "Newgard CD",
+            "Babcock S",
+            "Lin A",
+            "Malveau S",
+            "Carter PM",
+            "Cook JNB",
+            "Fallat ME",
+            "Kuppermann N",
+            "Jenkins PC",
+            "Mann NC",
+            "Song X",
+            "Lundrigan AM",
+            "Beckstead R",
+            "Kornblith A",
+            "Wei R",
+            "Chess L",
+            "Goldstick JE"
+          ],
+          "abstract": "OBJECTIVE: The development of accurate pediatric firearm injury risk prediction models could facilitate future interventions; however, such models remain underdeveloped. We developed models to predict the risk of firearm injury among children presenting to emergency departments (EDs) in 11 states and to predict adverse events after discharge.\n\nMETHODS: This was a retrospective cohort study of patients 0-17 years presenting to 1434 EDs from 1/1/2013-12/31/2021. We followed the subset of children who survived a firearm injury for one year (through 12/31/2022). Using 202 predictor variables (patient demographics, medical history, public data sources matched to home ZIP Code, and clinical information), we predicted a primary outcome of firearm injury. Secondary outcomes included post-discharge death, repeat firearm injuries, and other violent injuries . We used machine learning (ML) analysis to develop and validate high-specificity risk prediction models stratified by age 0-10 years versus 11-17 years.\n\nRESULTS: There were 22,890,583 patients 0-10 years (1618 [0.007%] with firearm injuries) and 13,117,861 patients 11-17 years (15,027 [0.11%] with firearm injuries). For young children, the ML model had an area under the curve (AUC) of 0.776 for predicting firearm injury, with a sensitivity of 29.3%, a specificity of 94.5%, and a positive predictive value (PPV) of 0.037%. Among older children, the optimal model had an AUC of 0.877, a sensitivity of 51.9%, a specificity of 94.7%, and a PPV of 1.12%. High-yield predictors included race, male sex, age (within the age strata), and neighborhood measures. Among 10,792 pediatric survivors of firearm injuries, adverse outcomes after discharge included 64 (0.6%) deaths and 422 (3.9%) repeat firearm injuries, which were most common within one week of discharge. Prediction of post-discharge adverse events ranged from AUC 0.71 (for any violent injury) to AUC 0.61 (for repeat firearm injury), with high-yield predictors including race, prior ED visits, age, sex, and home neighborhood characteristics.\n\nCONCLUSIONS: The risk of pediatric firearm injury can be predicted with high specificity using available information at healthcare visits. Among survivors, adverse events were common within one week of discharge and were predictable.",
+          "doi": "10.1016/j.injury.2026.113945",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192343/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113945",
+          "journal_key": "injury"
+        },
+        {
           "pmid": "43179666",
           "title": "Methamphetamine exposure and postoperative complications following operatively treated tibial shaft fractures.",
           "authors": [
@@ -7955,6 +7943,38 @@
           "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166059/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113976",
+          "journal_key": "injury"
+        },
+        {
+          "pmid": "43192342",
+          "title": "The role of platelets in skin wound repair: A focus on scar regulation.",
+          "authors": [
+            "Guo Y",
+            "Jia S",
+            "Qin L",
+            "Zhao Z",
+            "Wang L",
+            "Yan S",
+            "Liu J",
+            "Liu Z",
+            "Chen S",
+            "Wang H"
+          ],
+          "abstract": "Skin injuries remain a significant clinical challenge worldwide, with millions of patients each year experiencing complications such as impaired wound healing, pathological scarring, and secondary infections. These issues often result in prolonged hospitalization and an increased risk of mortality. Although platelets are key regulators of cutaneous repair, how their stage-specific activities influence scar formation, and whether platelet-based interventions can meaningfully modify scar outcomes, remain incompletely understood. This review therefore summarizes the roles of platelets during hemostasis, inflammation, proliferation, and remodeling, explores their potential implications for scar regulation and fetal scarless healing, and critically discusses the therapeutic applications of platelet-based products in skin wound repair.",
+          "doi": "10.1016/j.injury.2026.113949",
+          "journal_ta": "Injury",
+          "volume": "58",
+          "issue": "2",
+          "pub_year": "2026",
+          "pub_month": "Dec",
+          "pages": "",
+          "pub_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "section": "Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43192342/",
+          "doi_url": "https://doi.org/10.1016/j.injury.2026.113949",
           "journal_key": "injury"
         },
         {
