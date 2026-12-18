@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:52:16Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:28:58Z",
   "counts": {
     "articles": 307,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 1
+    "new_issues": 0
   },
   "groups": [
     {
@@ -2891,9 +2891,10 @@
           "pub_month": "Dec",
           "pages": "1969-1978",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Review"
           ],
-          "section": "Article",
+          "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42832597/",
           "doi_url": "https://doi.org/10.2106/JBJS.26.00002",
           "journal_key": "jbjs"
@@ -3061,7 +3062,8 @@
           "pub_month": "Dec",
           "pages": "2016-2023",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42340321/",
@@ -5243,7 +5245,9 @@
           "pages": "",
           "pub_types": [
             "Journal Article",
-            "Systematic Review"
+            "Systematic Review",
+            "Meta-Analysis",
+            "Comparative Study"
           ],
           "section": "Systematic Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43199701/",
@@ -5514,9 +5518,10 @@
           "pages": "",
           "pub_types": [
             "Journal Article",
+            "Systematic Review",
             "Review"
           ],
-          "section": "Review",
+          "section": "Systematic Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43181613/",
           "doi_url": "https://doi.org/10.1186/s10195-026-00949-z",
           "journal_key": "jot_trauma"
@@ -7286,9 +7291,10 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Case Reports"
           ],
-          "section": "Article",
+          "section": "Case Report",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190691/",
           "doi_url": "https://doi.org/10.1007/s00402-026-06592-x",
           "journal_key": "aots"
@@ -7363,7 +7369,8 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Comparative Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43180391/",
@@ -7436,7 +7443,7 @@
       "issue": "1",
       "pub_year": "2027",
       "pub_month": "Jan",
-      "is_new": true,
+      "is_new": false,
       "count": 50,
       "articles": [
         {
@@ -7483,7 +7490,8 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Validation Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43132669/",
@@ -7842,7 +7850,8 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42918714/",
@@ -7960,7 +7969,8 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Comparative Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42855380/",
@@ -7984,7 +7994,8 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Comparative Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42855379/",
@@ -8047,9 +8058,10 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42833945/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113751",
           "journal_key": "injury"
@@ -8078,9 +8090,10 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Case Reports"
           ],
-          "section": "Article",
+          "section": "Case Report",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42833944/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113756",
           "journal_key": "injury"
@@ -8326,9 +8339,11 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Comparative Study"
           ],
-          "section": "Article",
+          "section": "Randomized Trial",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42731894/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113666",
           "journal_key": "injury"
@@ -8360,7 +8375,9 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study",
+            "Validation Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42716854/",
@@ -8421,9 +8438,10 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42660689/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113608",
           "journal_key": "injury"
@@ -8831,9 +8849,10 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42527226/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113513",
           "journal_key": "injury"
@@ -8958,9 +8977,10 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184739/",
           "doi_url": "https://doi.org/10.1007/s00068-026-03410-2",
           "journal_key": "ejtes"
@@ -8990,7 +9010,8 @@
           "pub_month": "Dec",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Comparative Study"
           ],
           "section": "Article",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184724/",
