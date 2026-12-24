@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:27:36Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:29:02Z",
   "counts": {
     "articles": 307,
     "journals_with_articles": 10,
@@ -8387,9 +8387,10 @@
           "pub_types": [
             "Journal Article",
             "Multicenter Study",
+            "Review",
             "Validation Study"
           ],
-          "section": "Article",
+          "section": "Review",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42716854/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113687",
           "journal_key": "injury"
