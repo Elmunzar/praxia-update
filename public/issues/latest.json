@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:29:41Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:46:07Z",
   "counts": {
-    "articles": 307,
+    "articles": 309,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 0
+    "new_issues": 1
   },
   "groups": [
     {
@@ -1869,797 +1869,843 @@
       "key": "corr",
       "journal": "Clinical Orthopaedics & Related Research",
       "ta": "Clin Orthop Relat Res",
-      "volume": "484",
-      "issue": "12",
-      "pub_year": "2026",
-      "pub_month": "Dec",
-      "is_new": false,
-      "count": 32,
+      "volume": "485",
+      "issue": "1",
+      "pub_year": "2027",
+      "pub_month": "Jan",
+      "is_new": true,
+      "count": 34,
       "articles": [
         {
-          "pmid": "42879219",
-          "title": "Editor's Spotlight/Take 5: For Love, Money, or Country: What Is the Return on Investment for Orthopaedic Surgeons Who Pursue Fellowship, Academic Practice, and Military-funded Pathways?",
+          "pmid": "43070632",
+          "title": "Editorial: Better Late Than Never-Orthopaedic Surgeons Should Stop Covering Football, At Every Level.",
           "authors": [
-            "Manner PA"
+            "Leopold SS",
+            "Gebhardt MC",
+            "Manner PA",
+            "Rimnac CM",
+            "Wongworawat MD"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004168",
+          "doi": "10.1097/CORR.0000000000004215",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2291-2294",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "1-5",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42879219/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004168",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43070632/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004215",
           "journal_key": "corr"
         },
         {
-          "pmid": "42498277",
-          "title": "For Love, Money, or Country: What Is the Return on Investment for Orthopaedic Surgeons Who Pursue Fellowship, Academic Practice, and Military-funded Pathways?",
+          "pmid": "43153554",
+          "title": "Editor's Spotlight/Take 5: What Is the Proportion of Infants With Late-developing DDH After Breech Presentation and a Normal Ultrasound?",
           "authors": [
-            "Jhand AS",
-            "Elnaggar A",
-            "Almaat A",
-            "Brown M",
-            "Mehaidli A",
-            "Nicholson T",
-            "Andrews E"
-          ],
-          "abstract": "BACKGROUND: More than 90% of graduating orthopaedic residents pursue fellowship, although prior return-on-investment analyses show limited financial advantage. Contemporary compensation, evolving loan policies, and military-funded education may alter these outcomes, yet no prior analysis of which we are aware has integrated contemporary subspecialty compensation, academic versus nonacademic practice, and military-funded education into a single career-long financial model, leaving trainees and advisors without an up-to-date estimate of what each pathway costs or returns.\n\nQUESTIONS/PURPOSES: (1) What is the lifetime net present value (NPV) and internal rate of return (IRR) of orthopaedic subspecialty fellowship training relative to nonacademic general orthopaedic practice, both with and without adjustment for work hours? (2) What is the lifetime financial impact of military-funded medical education pathways (Health Professions Scholarship Program [HPSP] and Uniformed Services University of the Health Sciences [USUHS]) relative to civilian general orthopaedic practice? (3) What is the lifetime financial impact of academic practice relative to nonacademic practice across orthopaedic subspecialties?\n\nMETHODS: A cross-sectional economic model was developed using 2025 compensation data from the American Medical Group Association, Association of American Medical Colleges, and Defense Finance and Accounting Service. We calculated the NPV (the difference in lifetime earnings between a pathway and nonacademic general orthopaedic practice in today's dollars) and the IRR (the effective annual return a pathway earns on the income given up to pursue it) over a 34-year career. Because a dollar today is worth more than a dollar in the future, future earnings were discounted at 5% annually; to confirm that our conclusions did not depend on this assumption, we repeated all calculations at 7.5% and 10% (sensitivity analyses). Fellowship opportunity cost was defined as the general orthopaedic income given up during the additional training year minus the fellowship stipend. Military pathways incorporated in-training compensation and each program's active-duty service obligation, with the model assuming a 4-year (HPSP) or 7-year (USUHS) military career followed by separation to civilian practice. Matched retirement contributions under the Blended Retirement System were evaluated but not included in the primary model because analogous civilian retirement benefits were also excluded; nonmonetary aspects of military service, such as time away from family and risk to life and limb, cannot be credibly expressed in dollars and were not modeled. As subspecialists report longer workweeks than generalists, subspecialty earnings were also normalized to generalist-equivalent work hours (approximately 48 hours per week for generalists versus 54 for subspecialists, according to the American Academy of Orthopaedic Surgeons census), allowing comparison on a per hour basis.\n\nRESULTS: At a 5% discount rate, spine surgery was the only subspecialty with a positive lifetime NPV, achieving break-even 6 years after fellowship. Joint replacement and trauma demonstrated IRRs of 2.6% and 1.2%, respectively; because these fall below the 5% discount rate, the income given up during fellowship would have grown more if simply invested, making them financially unfavorable despite higher eventual earnings. All other subspecialties yielded negative NPVs, that is, less lifetime earning, in today's dollars than general orthopaedic practice. After work-hours adjustment, all subspecialties (including spine surgery) demonstrated negative NPVs, so on a per hour basis no fellowship pathway out-earned general orthopaedic practice. Relative to civilian general orthopaedic practice, and regardless of subsequent subspecialty choice, military-funded education was associated with lifetime NPV reductions of approximately USD 1.7 million for HPSP and USD 3.0 million for USUHS. Academic practice demonstrated a lower lifetime NPV than nonacademic practice across all subspecialties, with the largest reduction (approximately USD 2.4 million) in trauma. As all model inputs were national mean (or fixed military) figures rather than individual-level data, confidence intervals could not be calculated; sensitivity analyses at higher discount rates served as the robustness test and left these findings unchanged.\n\nCONCLUSION: Under contemporary compensation conditions, spine surgery remains the only subspecialty with a positive financial return relative to general orthopaedic practice; most fellowship, academic, and military-funded pathways carry measurable long-term financial trade-offs. Medical schools and residency programs should present career-long earnings comparisons alongside the nonfinancial rewards of each pathway, and trainees may be best served by choosing fellowships based on clinical interest, lifestyle, and job-market realities rather than expected financial gain.\n\nLEVEL OF EVIDENCE: Level III, economic and decision analysis.",
-          "doi": "10.1097/CORR.0000000000004077",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2295-2308",
-          "pub_types": [
-            "Comparative Study",
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42498277/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004077",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42837673",
-          "title": "Cochrane in CORR ®: Autologous Blood and Platelet-rich Plasma Injection Therapy for Lateral Elbow Pain (Review).",
-          "authors": [
-            "Hantouly A",
-            "Khan M"
+            "Leopold SS"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004153",
+          "doi": "10.1097/CORR.0000000000004214",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2309-2314",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "6-8",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42837673/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004153",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43153554/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004214",
           "journal_key": "corr"
         },
         {
-          "pmid": "42847915",
-          "title": "Behind the Mask: Obsessed? Me? Never….",
+          "pmid": "42519976",
+          "title": "What Is the Proportion of Infants With Late-developing DDH After Breech Presentation and a Normal Ultrasound?",
           "authors": [
-            "Zhang SE"
+            "Beber SA",
+            "Scher EM",
+            "Math D",
+            "Lu S",
+            "Kunes JA",
+            "Groff KD",
+            "Allen AK",
+            "Scher DM",
+            "Doyle SM"
+          ],
+          "abstract": "BACKGROUND: Ultrasound at 2 to 6 weeks of age is routine clinical practice in neonates at high risk; however, developmental dysplasia of the hip (DDH) may develop after a normal screening examination. There is a current lack of consensus regarding the use and most appropriate timing of subsequent imaging.\n\nQUESTIONS/PURPOSES: (1) What proportion of neonates with a breech presentation who had a normal screening ultrasound result for DDH developed DDH at 6-month follow-up? (2) Are patient factors (sex and concomitant congenital muscular torticollis) associated with an increased odds of late-developing DDH?\n\nMETHODS: Between January 1, 2016 and July 1, 2025, a total of 367 infants with breech presentation were evaluated by the pediatric orthopaedic service for the possibility of DDH. During that time, we recommended screening ultrasound at 6 weeks of age. The American Academy of Pediatrics and the American Academy of Orthopaedic Surgeons guidelines advise ultrasound at 2 to 6 weeks of age in infants with normal clinical examinations but elevated risks, including breech presentation. Seventy-six percent (280 of 367) of patients had a 6-week ultrasound performed; the mean ± SD age at imaging was 7.1 ± 2.0 weeks. Of those, 87% (243) were normal (defined as an alpha angle of ≥ 60° and femoral head coverage of ≥ 50%). During the study period, we recommended a follow-up ultrasound or plain radiograph at 6 months for all patients with normal ultrasound results. Of the 243 patients with normal ultrasound results, 57% (139) had a 6-month AP pelvis radiograph at a mean age of 6.7 ± 0.8 months. Binary logistic regression with a Firth correction was used to assess the odds of late-developing DDH by sex and concomitant congenital muscular torticollis.\n\nRESULTS: The presence of late-developing DDH was 9% (13 of 139; 11 patients with acetabular dysplasia, 2 patients with hip dislocation). Eight of 13 patients were treated with abduction orthosis, two with closed reduction and spica casting, and three were monitored with serial radiographs. In regression analysis, female sex was associated with greater odds of late-developing DDH compared with male sex (OR 5 [95% confidence interval (CI) 1.2 to 48.0]; p = 0.03). Congenital muscular torticollis was not associated with increased odds of late-developing DDH (OR 3 [95% CI 0.9 to 10.0]; p = 0.06).\n\nCONCLUSION: These findings demonstrate that hip dysplasia can develop after birth, which supports its developmental rather than purely congenital origin. Clinicians should consider routine follow-up imaging at approximately 6 months for infants with breech presentation, even after a normal screening ultrasound result. This approach may be particularly important in female infants, who exhibited higher odds of late-developing DDH in our cohort. However, given the modest sample size and the restriction to newborns with breech presentation, these results cannot be generalized to universal follow-up imaging for all screened populations. Targeted monitoring of higher-risk groups may allow earlier diagnosis and treatment while avoiding unnecessary imaging. The timing of follow-up radiographs and the appropriate endpoint for surveillance after a normal ultrasound result remain to be established.\n\nLEVEL OF EVIDENCE: Level III, diagnostic study.",
+          "doi": "10.1097/CORR.0000000000004086",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "9-15",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42519976/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004086",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "43044093",
+          "title": "What I Wish My Surgeon Knew: Caring for the Young Atypical Patient.",
+          "authors": [
+            "Zook VR"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004157",
+          "doi": "10.1097/CORR.0000000000004208",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2315-2316",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "16-17",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42847915/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004157",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43044093/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004208",
           "journal_key": "corr"
         },
         {
-          "pmid": "42931813",
-          "title": "Medicolegal Sidebar: Could a Malpractice Verdict Bankrupt You?",
+          "pmid": "43044073",
+          "title": "Beyond the Bone: Resuming Daily Life After Surgery or Illness in a Super-aged Society.",
           "authors": [
-            "Bal BS"
+            "Kim TK"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004175",
+          "doi": "10.1097/CORR.0000000000004209",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2317-2319",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "18-20",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42931813/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004175",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43044073/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004209",
           "journal_key": "corr"
         },
         {
-          "pmid": "42841487",
-          "title": "Your Best Life: Write the Script of Your Best Self.",
+          "pmid": "43153552",
+          "title": "Pearls: Low-cost K-wire-guided Technique for Intraosseous Access in TKA.",
           "authors": [
-            "Kelly JD"
+            "Bong YR",
+            "McEwen P",
+            "Ferreira GE",
+            "MacDessi SJ"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004162",
+          "doi": "10.1097/CORR.0000000000004217",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2320-2321",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "21-26",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42841487/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004162",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43153552/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004217",
           "journal_key": "corr"
         },
         {
-          "pmid": "42944544",
-          "title": "Not the Last Word: Are Orthopaedic Surgeons Working Class?",
+          "pmid": "43043782",
+          "title": "Residency Diary: The White Whale.",
           "authors": [
-            "Bernstein J"
+            "Friedman LGM"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004176",
+          "doi": "10.1097/CORR.0000000000004211",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2322-2325",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "27-28",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42944544/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004176",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43043782/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004211",
           "journal_key": "corr"
         },
         {
-          "pmid": "42419290",
-          "title": "CORR Synthesis: Rethinking Value in Orthopaedic Surgery-Why Current Metrics Fall Short.",
+          "pmid": "43012429",
+          "title": "Art in Science: The Consumptive Sopranos.",
           "authors": [
-            "Day CS",
-            "Franchino JT",
-            "Gudi M"
+            "Green SA"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004060",
+          "doi": "10.1097/CORR.0000000000004204",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2326-2336",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "29-32",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42419290/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004060",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43012429/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004204",
           "journal_key": "corr"
         },
         {
-          "pmid": "42419289",
-          "title": "How Is Platelet-rich Plasma Utilized by Outpatient Providers When Covered by Insurance Without Need for Preauthorization?",
+          "pmid": "42485643",
+          "title": "CORR Synthesis: What Is the Role of Patient Factors in Understanding Outcome Variability After Total Shoulder Arthroplasty?",
           "authors": [
-            "Olsen AA",
-            "Goldman AH",
-            "Abraham VM",
-            "Balazs GC"
-          ],
-          "abstract": "BACKGROUND: TRICARE is the primary health insurer for US military personnel, military retirees, and their families. Between October 1, 2019 (FY2020) through September 30, 2024 (FY2024), TRICARE authorized private sector reimbursement of outpatient platelet-rich plasma (PRP) injections for knee osteoarthritis and lateral epicondylitis without the need for prior authorization, despite minimal evidence of efficacy for these conditions. We sought to describe utilization and reimbursement patterns for outpatient PRP injections covered under the TRICARE Provisional Coverage Program to illustrate potential usage patterns where PRP was generally covered without regard for scientific evidence of effectiveness.\n\nQUESTIONS/PURPOSES: (1) What was the total number of, reimbursement for, and temporal variation of PRP injections reimbursed to nonmilitary providers during the TRICARE Provisional Coverage Program? (2) What proportion of reimbursed PRP injections met authorized use criteria under the Provisional Coverage Program? (3) What was the geographic variation in utilization and cost of PRP injections under the Provisional Coverage Program?\n\nMETHODS: The Military Data Repository (MDR) was queried for all paid claims by TRICARE for Current Procedural Terminology code 0232T (injection of platelet-rich plasma) administered at nonmilitary clinics between October 1, 2019, and September 30, 2024 (FY 2020 through 2024); there were 13,277 such claims. To the best of our knowledge, this is the only centralized location containing data on all such claims. Claims were excluded when the injections were performed in an inpatient setting, performed in conjunction with a surgical procedure, administered in an ambulatory surgery center, or the reason for the injection could not be ascertained from the listed ICD-10 diagnosis codes; after applying those exclusions, 95% (12,613) were further considered, encompassing 13,386 injections. Claims were considered to have \"met criteria\" if filed with an associated ICD-10 code for knee osteoarthritis or lateral epicondylitis. Claims were considered to have \"potentially met criteria\" if administered for any diagnosis of the knee or elbow. All other claims were categorized as \"not meeting criteria.\" Mean reimbursement (amount paid by TRICARE to providers) was calculated for the total cohort and for each US state individually.\n\nRESULTS: The number of injections increased annually, from 657 injections in FY2020 to 4140 injections in FY2024. The mean reimbursement increased 266% over the study period from FY2020 (USD 667 per injection) to FY2024 (USD 1764 per injection). Most injections (92% [12,253 of 13,386]) definitively or potentially met TRICARE criteria for reimbursement. One clinic received more than USD 7 million in reimbursement, accounting for nearly one-third of the money reimbursed nationally.\n\nCONCLUSION: During the 5 years that outpatient PRP treatment was covered by TRICARE without preauthorization, utilization showed substantial year-on-year increases, with associated increases in reimbursement to providers. The value of these treatments is questionable given the weak evidence base for its use. The program allowed for one outlier clinic to receive millions of dollars while still technically adhering to requirements. Policymakers should consider both the efficacy of treatment and the potential for exploitation when considering coverage of newer treatments and institute administrative controls to protect against outlier behaviors.\n\nLEVEL OF EVIDENCE: Level IV, therapeutic study.",
-          "doi": "10.1097/CORR.0000000000004034",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2337-2344",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42419289/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004034",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42447318",
-          "title": "CORR Insights®: How Is Platelet-rich Plasma Utilized by Outpatient Providers When Covered by Insurance Without Need for Preauthorization?",
-          "authors": [
-            "McEachan JE"
+            "Lazaridou A",
+            "Freislederer F",
+            "Scheibel M"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004072",
+          "doi": "10.1097/CORR.0000000000004076",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2345-2347",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "33-40",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42447318/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004072",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42485643/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004076",
           "journal_key": "corr"
         },
         {
-          "pmid": "42328737",
-          "title": "Are Age-based Cutoffs for THA Logically Consistent?",
+          "pmid": "42480103",
+          "title": "What Are the Attitudes, Awareness Levels, and Practices of Bone Health Among Women Age 40 to 65 Years With Limited Income in China?",
           "authors": [
-            "Bernstein J",
-            "Lee A",
-            "Kandel L",
-            "Vadhera AS",
-            "Sheth NP"
+            "Zhou Y",
+            "Sun Y",
+            "Zhang D",
+            "Li C",
+            "Wang Z",
+            "Wang M",
+            "Liu Z",
+            "Yang F",
+            "Su M",
+            "Pang X",
+            "Jin R",
+            "Xu F",
+            "Chen X",
+            "Zhang L",
+            "Teng Y",
+            "Tao M"
           ],
-          "abstract": "BACKGROUND: Although THA is routinely offered to patients age 85 years and older, surgeons might hesitate to operate on patients deemed \"too young.\" This study tests whether such hesitancy reflects a consistent standard.\n\nQUESTIONS/PURPOSES: (1) How much utility (net benefit) can be expected from THA, as a function of patient age and operation-related clinical variables? (2) What relative cost must be attributed to revision of a THA such that the imposition of this penalty renders the expected utility of the operation too low to justify it in younger people?\n\nMETHODS: A calculator was programmed using a state-transition Markov model to estimate the expected lifetime benefit of THA as a function of patient age and other user-specified parameters. A novel unit of benefit, the joint-adequate life year (JALY), was defined. One JALY is earned in each postoperative year that the patient has an intact prosthesis and adequate clinical outcome. JALYs can also be forfeited when a patient enters a revision state. Thus, previously accumulated JALYs may be partially or completely offset, resulting in a net lifetime total that is lower than the total years of an adequate outcome. Users of the calculator specify patient sex and age at the time of THA (we modeled sex rather than gender in order to be able to derive life expectancy from sex-specific life tables published by the Social Security Administration), the anticipated fraction of patients expected to have a clinically adequate outcome (termed here the \"satisfaction fraction\"), prosthetic life expectancy, the expected annual risk of revision attributed to catastrophic events such as fracture or infection, and a discount rate, which is used to convert future gains and losses to their net present value. The prosthetic life expectancy parameter was used to calculate an annual risk of needing revision for wear. Users also assign a negative value to the revision state, representing the number of JALYs that a patient would be willing to forgo to avoid that state. This penalty was applied in the first instance the failure state was encountered, and a value 1.5 times this penalty was applied for any subsequent encounter. The model was then interrogated to provide the expected JALYs earned as a function of failure-state penalties ranging from 0 to 40 JALYs. For this calculation, prosthetic life expectancy was set to 15 years, the anticipated satisfaction fraction was set to 90%, the annual rate of catastrophic failure was set to 0.5%, and no temporal discounting was applied. Sensitivity analyses were then performed for different values of prosthetic life expectancy, satisfaction fraction, catastrophic failure rate, second-revision penalty ratio, and with 2% and 10% temporal discounting applied. Based on the common use of THA in 85-year-old patients (a group with a life expectancy of about 6 years after THA), a benchmark of six JALYs was established, as logically no patient can have more \"adequate joint years\" than total years of life. We then determined the penalty that must be assigned to the revision state, such that a 45-year-old male's expected benefit would fall below this six-JALY benchmark.\n\nRESULTS: A cohort of 45-year-old males can be expected to earn 25 lifetime JALYs under the base case assumptions and a revision penalty of five JALYs. Lifetime JALYs for this cohort do not drop below the threshold of six until the revision penalty reaches 25 JALYs. Sensitivity analysis demonstrated that this finding was robust across wide variation in clinically plausible values for prosthetic life expectancy, satisfaction, failure rates, and discounting.\n\nCONCLUSION: Hesitation to offer THA to 45-year-old patients with impairing hip disease is logically inconsistent with the procedure's broad acceptance in 85-year-old patients. This is because under plausible assumptions of the clinical parameters, 45-year-old patients stand to accrue considerably more lifetime benefit. Indeed, even accounting for the inevitable failures younger patients may encounter (and the penalties these failures impose), such patients can expect to accrue more than six JALYs across their lifetimes unless implausibly large failure penalties are assumed.\n\nLEVEL OF EVIDENCE: Level II, Economic and Decision Analyses.",
-          "doi": "10.1097/CORR.0000000000004038",
+          "abstract": "BACKGROUND: Osteoporosis can cause painful, disabling, fatal fractures and impose substantial socioeconomic burdens. Because menopause-related bone loss accelerates during midlife, women with limited income may have difficulty accessing screening, counseling, and bone-healthy nutrition before the first fragility fracture occurs. Assessing bone-health awareness and preventive practices in this group may help identify modifiable gaps and guide targeted prevention for low-income midlife and older women.\n\nQUESTIONS/PURPOSES: (1) What were the attitudes, awareness, and preventive practices regarding bone health among women age 40 to 65 years with limited income in Shanghai, China? (2) Which sociodemographic and health-related factors were associated with bone-health knowledge scores?\n\nMETHODS: We conducted a multidistrict, cross-sectional survey from January to September 2023. We approached 6429 eligible women with limited income at 10 health facilities and community outreach sites in seven Shanghai districts; 94% (6068) completed valid questionnaires and were included in the analysis. Eligible participants were 40 to 65 years of age, had lived in Shanghai for at least 5 years, and received minimum living security assistance. We believe that this group likely is representative of women in this demographic in Shanghai, and may be relevant to similar urban and periurban populations in China and parts of Asia. Data were collected using a researcher-developed questionnaire on osteoporosis knowledge, attitudes, and practices. Multivariable linear regression was used to identify factors associated with knowledge scores.\n\nRESULTS: A clear attitude-practice gap was observed. Although 61% (3698 of 6068) of participants considered bone health important, preventive practice was uncommon in the overall cohort: 12% (720) reported calcium supplementation, 9% (520) reported vitamin D supplementation, and 2% (106) reported menopausal hormone therapy use. Twenty percent (1228) selected dual-energy x-ray absorptiometry (DEXA) as their preferred screening method, while 4% (226) had previously undergone DEXA. Higher educational attainment (β = 1.18; p < 0.001), being married (β = 1.14; p < 0.001), and regular physical activity (β = 1.28; p < 0.001) were associated with slightly higher knowledge scores. Hypertension (β = -0.73; p < 0.001) and diabetes (β = -1.10; p < 0.001) were associated with slightly lower scores.\n\nCONCLUSION: Although most participants believed that bone health was important, women age 40 to 65 years with limited income in Shanghai had limited bone-health knowledge and generally did not take preventative steps that could have improved their bone health.\n\nCLINICAL RELEVANCE: These findings support practical, bone-health education in women's screening programs, community clinics, and chronic disease visits. These materials should be tailored to the anticipated reading levels of the populations served. Programs should explain calcium and vitamin D sources, weightbearing exercise, DEXA referral, and postfracture follow-up. Our findings may also be relevant to other urban and periurban populations in China and in other parts of Asia with similar social and economic characteristics.",
+          "doi": "10.1097/CORR.0000000000004070",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2348-2356",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "41-49",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42328737/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004038",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42480103/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004070",
           "journal_key": "corr"
         },
         {
-          "pmid": "42636408",
-          "title": "CORR Insights®: Are Age-based Cutoffs for THA Logically Consistent?",
+          "pmid": "42679319",
+          "title": "CORR Insights®: What Are the Attitudes, Awareness Levels, and Practices of Bone Health Among Women Age 40 to 65 Years With Limited Income in China?",
           "authors": [
-            "Sambare TD"
+            "Jacobson AR"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004105",
+          "doi": "10.1097/CORR.0000000000004112",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2357-2358",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "50-52",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42636408/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004105",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42679319/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004112",
           "journal_key": "corr"
         },
         {
-          "pmid": "42328728",
-          "title": "Clinical Presentation Patterns and Outcomes of Decompression for Suprascapular Neuropathy: A Retrospective Surgical Series.",
+          "pmid": "42475480",
+          "title": "Does THA Offer Clinically Important Benefits Over Hemiarthroplasty for Femoral Neck Fracture in Patients Age 65 Years or Older? A Systematic Review and Meta-analysis.",
           "authors": [
-            "McCarthy CF",
-            "Bishop KR",
-            "Lansford JL",
-            "Rocchi VJ",
-            "Susmarski AJ",
-            "Dickens JF",
-            "Kilcoyne KG",
-            "LeClere LE"
+            "Cao Z",
+            "Niu C",
+            "Liu W",
+            "Huang W",
+            "Gong C",
+            "Sun Y",
+            "Zeng Y"
           ],
-          "abstract": "BACKGROUND: Suprascapular neuropathy caused by nerve compression or tension at the suprascapular notch is an uncommon but often underappreciated source of shoulder pain and weakness, with limited reporting of presentation types, diagnostic algorithms, and outcomes of surgical treatment.\n\nQUESTIONS/PURPOSES: (1) How does suspected suprascapular nerve compression without rotator cuff tear or space-occupying lesion present in a predominantly young and active military population? (2) How does arthroscopic suprascapular nerve decompression affect VAS pain scores, shoulder motor grading, and return to military duty or sport in this population?\n\nMETHODS: Between 2013 and 2020, two surgeons treated 29 patients for symptoms attributed to suprascapular nerve lesions with arthroscopic suprascapular nerve decompression. The diagnosis was made by a combination of history, physical examination, MRI, and selective use of EMG and diagnostic injection. Ultrasound-guided suprascapular nerve injection at the suprascapular notch with local anesthetic was performed in all patients presenting predominantly with pain to support the diagnosis. Patients who had positive findings from this work-up were offered surgical decompression, with patients presenting predominantly with pain having completed at least 7 months of nonoperative treatment at the time of final diagnosis. Although we do not have the exact numbers, the large majority of patients whose work-up suggested the presence of these nerve lesions underwent surgical decompression. We excluded nine of the original 29 patients because they had concomitant procedures and/or were over the age of 60 years. The remaining 20 patients (median [IQR] age 23 years [21 to 28]; 15 were men) were treated with isolated arthroscopic suprascapular nerve decompression at the suprascapular notch with necessary concomitant subacromial decompression, and all of them had follow-up of a minimum of 2 years (median [range] 6 years [2 to 10]) with respect to the endpoint of VAS pain, motor grading, and return to duty or sport. To answer our first research question, we characterized the patients' presentations descriptively based on whether they presented principally with pain or with weakness. Patients presenting predominantly with pain had VAS pain scores ranging from 4 to 8 with motor grades no worse than 4+ of 5, while patients presenting predominantly with weakness had a motor grading of 4 of 5 or worse and VAS pain scores ranging from 0 to 5 (median and mode 0). To answer our second research question, we collected the following outcome measures: return to active-duty military service, shoulder abduction and external rotation strength (by motor grade), and VAS pain score (worst level at rest or activity). These outcomes were compared with Wilcoxon rank sum tests.\n\nRESULTS: We found two clinical patterns. A primary symptom of weakness was present in 10 of 20 patients, and pain was the main symptom in 10 of 20 patients. Supraspinatus and/or infraspinatus edema and/or atrophy were present on MRI in 10 of 10 patients with weakness and 0 of 10 patients with pain. EMG had denervation changes in 8 of 8 patients with weakness and 0 of 4 patients with pain. Postoperatively, patients who primarily reported pain had improvement in median (IQR) VAS scores (6 [4 to 7] to 1 [0 to 1]; p = 0.009), whereas those who primarily reported weakness had improvement in abduction and external rotation motor grading (4.0 [3.6 to 4.0] to 5.0 [4.8 to 5.0] and 3.3 [3.0 to 3.9] to 4.3 [4.0 to 5.0], respectively; p = 0.004 and p = 0.008). Return to duty or sport occurred in 8 of 10 patients presenting predominantly with pain and 9 of 10 patients presenting predominantly with weakness at a median (IQR) of 13 weeks (13 to 17) and was maintained past at least 1-year follow-up.\n\nCONCLUSION: In this young, active cohort, suspected suprascapular neuropathy caused by compression at the suprascapular notch presented with one of two primary symptoms: pain or weakness. Diagnosis can be supported by concordant findings on history, physical examination, and MRI, with selective use of EMG for weakness and diagnostic injection for pain. Outcomes after arthroscopic suprascapular nerve release with necessary concomitant subacromial decompression involved successful pain relief and strength improvement in patients presenting with pain and weakness, respectively. Future studies could provide valuable insight into the epidemiology of suprascapular neuropathy and further define thresholds for surgical treatment, especially for patients presenting predominantly with pain.\n\nLEVEL OF EVIDENCE: Level III, therapeutic study.",
-          "doi": "10.1097/CORR.0000000000004036",
+          "abstract": "BACKGROUND: Multiple meta-analyses have compared THA with hemiarthroplasty for displaced femoral neck fractures in patients over 65 years of age; however, clinical equipoise persists. We posit that this persistent uncertainty does not reflect a paucity of evidence but rather stems from critical methodological limitations in prior syntheses-including incomplete evidence searches, inadvertent inclusion of duplicate outcome data from overlapping patient cohorts, and inappropriate pooling of RCTs with nonrandomized or retrospective studies. An updated, rigorously conducted meta-analysis of RCTs-designed to rectify these flaws-is therefore needed to inform evidence-based clinical decision-making.\n\nQUESTIONS/PURPOSES: (1) Is THA associated with a reduced risk of revision surgery and death compared with hemiarthroplasty? (2) Is THA associated with fewer hip-related complications-including dislocation, periprosthetic fracture, and infection? (3) Does THA result in clinically important improvements in functional outcomes as measured by validated hip scores (such as the Harris hip score [HHS])? (4) Does hemiarthroplasty result in reduced operative time and estimated blood loss?\n\nMETHODS: Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) guidelines were followed, and the study protocol was published online at PROSPERO under registration number CRD42022344531. We searched the Medline, Embase, Cochrane Library, and Web of Science databases for papers published between January 2000 and October 2025, and the searches were performed from August 2024 to October 2025. We included RCTs that directly compared the postoperative outcomes of the two prosthesis types. Two independent reviewers performed title and abstract screening, full-text assessment, and data extraction. To eliminate duplication and inflated precision, we identified and excluded all reports deriving from the same patient cohort-including secondary publications, subgroup analyses, and extended follow-up reports. A systematic search retrieved 4016 records. After assessment for eligibility against prespecified criteria, 18 RCTs involving 2908 participants (mean ± SD age 78 ± 8 years; 69% female patients) were included in the meta-analysis. Baseline age and sex did not differ between THA and hemiarthroplasty groups. Risk of bias was evaluated using the Cochrane Risk of Bias tool for RCTs, revealing an overall moderate to low risk of bias. Pooled effect estimates were computed using inverse-variance random-effects models (p ≤ 0.1 or I 2 ≥ 50%); otherwise, a fixed-effects model was used. Heterogeneity was quantified using the I 2 statistic. Substantial heterogeneity was observed for the HHS (I 2 = 76%), operative time (I 2 = 98%), and blood loss (I 2 = 98%), for which random-effects models were used. Heterogeneity was low for all other outcomes (I 2 ≤ 41%), and fixed-effects models were applied. Publication bias was evaluated using funnel plots and the Egger test, which did not suggest publication bias. The certainty of evidence was assessed using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) framework, which suggested moderate certainty of evidence for revision risk, mortality, hip-related complications, and dislocation and low for functional outcomes (HHS). For the main outcomes score we used the HHS (range 0 to 100, with higher scores representing less pain and better function; the minimum clinically important difference was taken to be 10 points). The composite endpoint of hip-related complications included dislocation, periprosthetic fracture, implant failure (loosening or subsidence), and abductor mechanism failure-events directly related to the arthroplasty procedure and of comparable clinical importance.\n\nRESULTS: Compared with hemiarthroplasty, THA was not associated with an increased risk of revision surgery (risk ratio [RR] 1.10 [95% confidence interval (CI) 0.82 to 1.49]; p = 0.52) or all-cause mortality (RR 0.99 [95% CI 0.81 to 1.22]; p = 0.54). No difference was observed in the composite endpoint of hip-related complications (RR 0.89 [95% CI 0.74 to 1.08]; p = 0.25). However, THA was associated with a higher risk of dislocation (RR 0.57 [95% CI 0.37 to 0.89]; p = 0.01). We found no clinically important difference in HHS between patients undergoing THA and those undergoing hemiarthroplasty (mean difference 5 points [95% CI 3 to 7]; p < 0.001). Operative time was shorter with hemiarthroplasty (mean difference 31 minutes [95% CI -44.13 to -18.81]; p < 0.001) and blood loss was less (mean difference 115 mL [95% CI -165.87 to -64.15]; p < 0.001) than for those in the THA group. Sensitivity analyses-excluding high risk-of-bias trials, restricting to intention-to-treat analyses, and applying alternative effect models-confirmed the consistency and robustness of these results.\n\nCONCLUSION: For patients age 65 years or older with displaced femoral neck fractures, THA offers no clinically important functional benefit over hemiarthroplasty and increases the risk of dislocation. Hemiarthroplasty can be performed by most call-taking orthopaedic surgeons, whereas THA often requires a specialist; therefore, hemiarthroplasty is the better choice for most older patients. Future research should assess long-term outcomes (≥ 10 years) and compare dual-mobility THA with bipolar hemiarthroplasty to determine whether modern techniques narrow the dislocation gap and how late complications alter the risk-benefit balance.\n\nLEVEL OF EVIDENCE: Level I, therapeutic study.",
+          "doi": "10.1097/CORR.0000000000004068",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2359-2367",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42328728/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004036",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42566314",
-          "title": "CORR Insights®: Clinical Presentation Patterns and Outcomes of Decompression for Suprascapular Neuropathy: A Retrospective Surgical Series.",
-          "authors": [
-            "Duralde XA"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004094",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2368-2370",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42566314/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004094",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42171494",
-          "title": "External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients With Extremity Metastases.",
-          "authors": [
-            "de Groot TM",
-            "Gonzalez MR",
-            "van der Linden LR",
-            "Skornja I",
-            "Groot OQ",
-            "Schwab JH",
-            "Doornberg JN",
-            "Jutte PC",
-            "Lozano-Calderón SA"
-          ],
-          "abstract": "BACKGROUND: Prognostic support tools are increasingly used to guide treatment decisions in patients with metastatic long-bone disease. PathFX is a widely distributed survival prediction model that has been validated worldwide in various settings. Despite this, to our knowledge, there has been no systematic evaluation of PathFX's algorithmic fairness across clinically relevant subgroups within external evaluation studies.\n\nQUESTIONS/PURPOSES: (1) How accurately does PathFX predict survival at 1, 3, 6, 12, 18, and 24 months in an external cohort of patients undergoing surgery for long-bone metastases? (2) Is the performance and error distribution of PathFX fair across key sociodemographic, clinical, and temporal subpopulations within an external cohort of patients undergoing surgery for long-bone metastases?\n\nMETHODS: All patients 18 years or older from a tertiary orthopaedic oncology service who underwent surgery from January 2010 to December 2022 for impending or completed metastatic long-bone fracture were retrospectively studied. Of the 1018 patients, 45% (460 of 1018) were male. Race and ethnicity were self-identified through a standardized institution-wide demographic survey and recorded in the electronic health record. Among patients with available data (n = 991), 88% (874 of 991) identified as White, 5% (51 of 991) as Black, 3% (28 of 991) as Asian, and 4% (38 of 991) as Other. Race and ethnicity data were missing or not reported for 4% (36 of 1018) of patients. The primary outcome was overall survival at prespecified time points (1, 3, 6, 12, 18, and 24 months). Data on the nine predictors required by PathFX (age, sex, primary tumor group, Eastern Cooperative Oncology Group performance status, pathologic fracture status at the index site, presence of multiple skeletal metastases, presence of organ metastases, hemoglobin level, and absolute lymphocyte count) were collected for each patient. We assessed discrimination (time-specific area under the curve [AUC]/C-index with 95% confidence intervals [CIs]), calibration (slope and intercept with CIs and graphical calibration), overall accuracy (Brier score), and decision curve analysis. Discrimination (time-specific AUC/C-index) reflects how well the model distinguishes between patients who experience the event and those who do not; it ranges from 0.5 (no better than chance) to 1.0 (perfect discrimination), with values around 0.7 generally considered acceptable and ≥ 0.8 strong. Calibration assesses whether predicted probabilities agree with observed outcomes: the calibration intercept indicates systematic overestimation or underestimation (ideal = 0), while the calibration slope reflects whether risk predictions are too extreme or too moderate (ideal = 1). Overall accuracy was quantified using the Brier score, which measures the average squared difference between predicted probabilities and actual outcomes; lower values indicate better accuracy, with 0 representing perfect prediction. Finally, decision curve analysis evaluates clinical usefulness by estimating the net benefit of using the model across a range of decision thresholds compared with default strategies (treat all or treat none). We evaluated model performance and error distribution within prespecified sociodemographic, clinical, and temporal subgroups and compared subgroup estimates using Δmetrics with 95% CIs.\n\nRESULTS: In general, the accuracy and other performance parameters we observed for PathFX were inadequate for clinical use. Overall, the best-performing model was the 18-month survival model: AUC 0.63 (95% CI 0.60 to 0.67), Brier 0.22 (95% CI 0.21 to 0.23), calibration slope 0.58 (95% CI 0.33 to 0.83), and intercept 0.21 (95% CI 0.10 to 0.32). The AUC for the other models did not exceed 0.68, with worse calibration metrics. Intercepts were positive for all time points, which means that the model systematically underestimated survival in this patient population. Calibration slopes were < 1 throughout, indicating overconfident (too extreme) probabilities. Brier scores ranged from 0.07 to 0.27, which is consistent with moderate probabilistic accuracy. Because the Brier score is dependent on the baseline event incidence, variation across prediction time points partly reflects changes in outcome frequency rather than pure differences in discriminative or calibration performance. The subgroup analyses suggested heterogeneity; that is, the model exhibited a better discrimination in females and poorer performance in patients who were not White with flatter calibration slopes. There were no clear differences in subgroups based on treatment period.\n\nCONCLUSION: Based on the findings of this study, PathFX in its current form is insufficient for clinical use in patients with long-bone metastases undergoing surgery, as it consistently underestimates survival. Recalibration of the model through development of an updated cohort with stepwise model updating and subgroup stability checks is warranted; however, even after recalibration, complete model redevelopment may ultimately be required before PathFX can be reliably used to guide surgical decision-making.\n\nLEVEL OF EVIDENCE: Level III, prognostic study.",
-          "doi": "10.1097/CORR.0000000000003955",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2371-2386",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42171494/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000003955",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42246615",
-          "title": "CORR Insights®: External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients With Extremity Metastases.",
-          "authors": [
-            "Ramsey DC"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004022",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2387-2389",
-          "pub_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42246615/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004022",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42417549",
-          "title": "Is Dose Reduction After Initial Treatment With Denosumab Associated With Subsequent Skeletal-related Events, Osteonecrosis of the Jaw, or Osteoporotic Fractures in Patients With Metastatic Carcinoma? A Nationwide Retrospective Comparative Study.",
-          "authors": [
-            "Heng XQ",
-            "Lin WH",
-            "Yeh CC",
-            "Liu LY",
-            "Chung CH",
-            "Yen HK",
-            "Chang FL",
-            "Chen HM",
-            "Hu MH",
-            "Fu SH",
-            "Wang CY",
-            "Groot OQ"
-          ],
-          "abstract": "BACKGROUND: Denosumab is widely used for preventing skeletal-related events (SREs) in patients with bone metastases. As advances in systemic cancer therapies have improved survival, the long-term safety and efficacy of denosumab warrant reevaluation. Balancing efficacy in preventing SREs with the cumulative risks associated with prolonged denosumab therapy, particularly osteonecrosis of the jaw (ONJ), a rebound phenomenon of accelerated bone turnover after abrupt discontinuation, and subsequent fragility fractures, has become increasingly important.\n\nQUESTIONS/PURPOSES: (1) Is a lower cumulative number of denosumab doses associated with the risk of surgically treated SREs, ONJ, osteoporotic fractures, or all-cause mortality after dose reduction? (2) Is an extended maximum injection interval associated with the risk of surgically treated SREs, ONJ, osteoporotic fractures, or all-cause mortality after dose reduction? (3) Is a higher frequency of treatment gaps > 60 days associated with the risk of surgically treated SREs, ONJ, osteoporotic fractures, or all-cause mortality after dose reduction?\n\nMETHODS: This nationwide retrospective comparative study utilized data from Taiwan's National Health Insurance Research Database, a population-level resource accounting for 99.9% of Taiwan's residents. By capturing comprehensive medical claims with continuous patient enrollment, this database functionally eliminates loss to follow-up, enabling the construction of highly reliable longitudinal patient histories to evaluate long-term treatment patterns and clinical outcomes. We identified 35,325 patients with breast, prostate, or lung cancer with radiologically confirmed skeletal metastases who initiated denosumab therapy between January 1, 2012, and December 31, 2020. We excluded 75.4% (26,635) of patients, primarily because they received < 3 initial injections (36%), died within 1 year (10%), had prior use of a bone-targeting agent (9%), or switched to another bone-targeting agent during follow-up (2%). Among the 24.6% (8690) of eligible patients (median [IQR] age 65 years [58 to 74]; 58% [5039] female), breast cancer was the most common diagnosis (41% [3577]), followed by lung (30% [2577]) and prostate cancer (29% [2536]). Given that all administered doses throughout the study were standard 120-mg injections, dose reduction strictly reflected decreased administration frequency. Three dose reduction strategies were evaluated based on treatment patterns within the first year after receiving a mandatory three-dose induction phase in the initial 4 months: (1) cumulative dosage (3, 4 to 7, 8 to 10, or ≥ 11 injections), (2) maximum injection interval (≤ 60 days, 61 to 90 days, > 90 days, or no further treatment), and (3) frequency of gaps > 60 days (0, 1, ≥ 2, or no further treatment). Following the initial 1-year exposure window, patients were tracked up to a maximum of 3 years (median [IQR] time 19 months [10 to 33]) or until the occurrence of a study outcome or death. The primary outcome was surgically treated SREs. We excluded nonoperatively treated fractures because conservative management lacks pathologic confirmation in claims data, which introduces substantial ascertainment bias by confusing true metastatic events with osteoporotic or traumatic fractures using ICD codes alone. Therefore, to ensure diagnostic accuracy, an SRE was operationally defined as a fracture surgical procedure accompanied by a concurrent bone tumor excision surgical code, which under the national health insurance system requires a confirmatory pathologic report for reimbursement. Secondary outcomes included surgically treated ONJ, osteoporotic fractures, all-cause fractures, and all-cause mortality. To explicitly differentiate true osteoporotic fractures from SREs or high-energy trauma, we utilized a strict surgical code-based exclusionary definition: We isolated surgical procedures utilizing nontraumatic fracture codes while explicitly ruling out any concurrent tumor excision codes or traumatic fracture codes. To evaluate these outcomes, we estimated cause-specific HRs using Cox proportional hazards models. Additionally, to account for the competing risk of mortality, we calculated subdistribution HRs using Fine and Gray models. Without randomization, patients in this retrospective cohort inherently had unequal baseline risks of skeletal complications. To isolate the independent effect of the dosing strategy from inherent baseline imbalances, both models utilized multivariable analyses to calculate adjusted HRs (cause-specific adjusted HR [cs-aHR] for the Cox models and adjusted subdistribution HR [aSHR] for the Fine-Gray models), controlling for observable confounders that independently influence bone fragility, specifically age, sex, comorbidities, baseline medications, and prior fracture history.\n\nRESULTS: Compared with patients receiving ≥ 11 doses, patients receiving only three doses were associated with a higher risk of surgically treated SREs (cs-aHR 3.20 [95% confidence interval (CI) 1.22 to 8.37]; p = 0.03) and lower risk of surgically treated ONJ (cs-aHR 0.21 [95% CI 0.07 to 0.65]; p < 0.001), with no difference in surgically treated osteoporotic fractures. Compared with patients with intervals of ≤ 60 days, patients extending the maximum injection interval beyond 90 days were associated with a higher proportion of surgically treated SREs (cs-aHR 2.50 [95% CI 1.35 to 4.66]; p = 0.003) and less surgically treated ONJ (cs-aHR 0.54 [95% CI 0.35 to 0.81]; p = 0.002), with surgically treated osteoporotic fractures again being no different. Compared with patients with 0 gaps, patients experiencing ≥ 2 treatment gaps for > 60 days were associated with a lower risk of surgically treated ONJ (cs-aHR 0.36 [95% CI 0.18 to 0.73]; p = 0.001) but showed no association with surgically treated SREs and osteoporotic fractures. Lower treatment intensity across all strategies was associated with higher all-cause mortality. In subgroup analyses stratified by primary cancer site, dose reduction was associated with a higher risk of surgically treated SREs in patients with prostate cancer across all three strategies. Specifically, patients who cumulated only three doses (cs-aHR 17.42 [95% CI 1.87 to 162.50]; p < 0.001), patients extending their maximum injection interval to no further treatment (cs-aHR 11.15 [95% CI 1.58 to 78.90]; p = 0.02), and patients experiencing a frequency of gaps leading to no further treatment (cs-aHR 11.22 [95% CI 1.59 to 79.23]; p = 0.02) were associated with higher risk of surgically treated SREs. Conversely, dose reduction strategies showed no association with the risk of surgically treated SREs in patients in either the breast or lung cancer subgroups. A lower risk of surgically treated ONJ was consistently observed across all types of dose reduction strategies. Finally, the subgroup findings for surgically treated osteoporotic fractures and all-cause mortality mirrored the overall cohort, demonstrating no association with surgically treated osteoporotic fractures and a generally higher risk of mortality associated with lower treatment intensity across cancer types.\n\nCONCLUSION: In this nationwide retrospective comparative study, extending the denosumab dosing interval up to 90 days maintained efficacy against SREs and was associated with a low risk of ONJ. However, dosage intervals beyond 90 days or very low cumulative dosing were associated with a high risk of SREs. These findings support the potential feasibility of modest dose reduction in clinical practice, but they highlight the need for larger controlled trials to confirm the efficacy of extending dosing intervals and adjusting cumulative dosage.\n\nLEVEL OF EVIDENCE: Level III, therapeutic study.",
-          "doi": "10.1097/CORR.0000000000004052",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2390-2410",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "53-69",
           "pub_types": [
             "Journal Article",
-            "Comparative Study"
+            "Systematic Review",
+            "Meta-Analysis"
           ],
-          "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42417549/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004052",
+          "section": "Systematic Review",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42475480/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004068",
           "journal_key": "corr"
         },
         {
-          "pmid": "42593113",
-          "title": "CORR Insights®: Is Dose Reduction After Initial Treatment With Denosumab Associated With Subsequent Skeletal-related Events, Osteonecrosis of the Jaw, or Osteoporotic Fractures in Patients With Metastatic Carcinoma? A Nationwide Retrospective Comparative Study.",
+          "pmid": "42641042",
+          "title": "CORR Insights®: Does THA Offer Clinically Important Benefits Over Hemiarthroplasty for Femoral Neck Fracture in Patients Age 65 Years or Older? A Systematic Review and Meta-analysis.",
           "authors": [
-            "Levin AS"
+            "Bartoletta J"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004100",
+          "doi": "10.1097/CORR.0000000000004107",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2411-2413",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "70-72",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42593113/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004100",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42641042/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004107",
           "journal_key": "corr"
         },
         {
-          "pmid": "43111983",
-          "title": "Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical Outcomes in Pediatric Acute Hematogenous Osteomyelitis?",
+          "pmid": "42837682",
+          "title": "Is the Parkinson Disease Diagnosis-to-Surgery Interval Associated With 5-year Vascular and Periprosthetic Outcomes After TKA? A Nationwide Large-database Study.",
           "authors": [
-            "Hamada S",
-            "Matthews BG",
-            "McDonald ACE",
-            "Joseph R",
-            "Lin JM",
-            "Roberts S",
-            "Cornish J",
-            "Swift S",
-            "Crawford H",
-            "Straub C"
+            "Park HJ",
+            "Park JH",
+            "Suh DH",
+            "Moon SR",
+            "Kwon DY",
+            "Kim JG"
           ],
-          "abstract": "BACKGROUND: Pediatric acute hematogenous osteomyelitis (PAHO) is a bone infection usually caused by Staphylococcus aureus, where bacteria spread through the bloodstream and colonize bone tissue. In many countries, including New Zealand, most cases of PAHO are attributed to methicillin-susceptible S. aureus (MSSA). Although standard antibiotic therapy is effective in many cases (uncomplicated infections), some are difficult to resolve, leading to a poor clinical outcome (complicated infections). These patients often require intensive care admission, extended antibiotic treatment, and sometimes develop chronic infection. While antibiotic resistance and host factors are well-known contributors, bacterial genetic determinants remain relatively underexplored and likely play a critical role in disease severity and therapeutic response.\n\nQUESTIONS/PURPOSES: (1) Are the MSSA isolates found in children who had complicated infections genetically distinct from those from uncomplicated infections? (2) Is a complicated clinical outcome in PAHO associated with MSSA displaying reduced phenotypic susceptibility to antibiotics or the carriage of known genetic determinants of antimicrobial resistance? (3) Which genes and, in particular, which virulence factors are associated with complicated infections?\n\nMETHODS: The study cohort comprised 85 MSSA isolates from 85 patients with PAHO collected at New Zealand's largest children's hospital. These isolates were split into two groups: complicated (n = 38, from patients with infections that required intensive care admission or were difficult to resolve with standard antibiotic treatment) and uncomplicated (n = 47, from patients with readily cleared infections). Phenotypic antimicrobial susceptibility testing was performed for all isolates. Whole-genome sequencing was performed for molecular typing, identification of antimicrobial resistance genes, and virulence factor genes. Isolate relatedness was identified using phylogenetic analysis. A genome-wide association study was conducted to identify genetic determinants associated with a complicated outcome.\n\nRESULTS: MSSA infections in PAHO are caused by a genetically diverse group of isolates, with no clustering of strains between complicated and uncomplicated infections. No differences in the levels of phenotypic susceptibility and presence of beta-lactam resistance genes between complicated and uncomplicated isolates was observed. However, genome-wide association analysis identified several virulence factors associated with complicated outcomes, including Panton-Valentine leukocidin (PVL) genes lukS-PV and lukF-PV (OR 23; q < 0.001), von Willebrand factor-binding protein (vWbp) (OR 13; q = 0.015), and capsular polysaccharide type 8 genes cap8HIJK (OR 11; q = 0.038). The fosfomycin resistance-associated mutation glpT_L27F was also associated with complicated outcomes.\n\nCONCLUSION: Our findings suggest that complicated outcomes in MSSA infections in PAHO are associated with specific virulence gene carriage rather than classical antimicrobial resistance mechanisms. In a clinical setting, these findings have the potential to contribute to improved outcomes by molecular detection of high-risk virulence profiles, enabling targeted management in high-risk cases. Future studies could investigate whether biofilm formation and differential virulence factor gene expression contribute to variable clinical outcomes.\n\nLEVEL OF EVIDENCE: Level II, therapeutic study.",
-          "doi": "10.1097/CORR.0000000000004045",
+          "abstract": "BACKGROUND: Because populations in many countries are aging, a number of large database studies have reported more patients with Parkinson disease undergoing TKA, and the risk of complications after surgery is greater in this population. Because Parkinson disease-related autonomic dysfunction, medication changes, mobility loss, and frailty may evolve after diagnosis, the diagnosis-to-TKA interval could identify clinically different vascular and periprosthetic risk profiles and help guide counseling and selective preoperative assessment; however, 5-year endpoint-specific risks remain insufficiently characterized.\n\nQUESTIONS/PURPOSES: (1) Is Parkinson disease diagnosed before TKA associated with higher 5-year risks of vascular events and periprosthetic complications after TKA? (2) How do these associations appear when patients with Parkinson disease diagnosed before TKA are grouped by a pragmatic 5-year diagnosis-to-TKA interval?\n\nMETHODS: Using the National Health Insurance Service (NHIS) database of South Korea, we identified patients who underwent unilateral TKA between January 2010 and December 2018, with follow-up available through December 2023 to allow assessment of 5-year postoperative outcomes. The database links procedure, diagnosis, prescription, and health-screening data at the individual level, allowing assessment of 5-year vascular and periprosthetic outcomes. Patients with < 5 years of follow-up or preexisting cardiovascular or cerebrovascular disease were excluded to focus on incident postoperative vascular events. The unmatched analytic cohort included 287,075 patients without Parkinson disease and 20,728 patients with Parkinson disease diagnosed before TKA, including 16,877 diagnosed ≤ 5 years before TKA and 3851 diagnosed > 5 years before TKA. All patients in these unmatched groups had at least 5 years of follow-up by design. Parkinson disease was defined by diagnostic codes and prescriptions for Parkinson disease-related medications. Each group of patients diagnosed with Parkinson disease before TKA was propensity score-matched 1:1 to the group of patients without Parkinson disease, yielding 20,707 matched pairs for all patients with Parkinson disease before TKA, 16,860 matched pairs for those diagnosed ≤ 5 years before TKA, and 3848 matched pairs for those diagnosed > 5 years before TKA. After matching, age, sex, comorbidity, health behaviors, dyslipidemia, and year of surgery were balanced. Outcomes were analyzed using Cox regression models, with prespecified time-window analyses to describe temporal patterns in adjusted associations.\n\nRESULTS: After adjustment for age, sex, Charlson comorbidity index, smoking, alcohol use, physical activity, dyslipidemia, and year of surgery, Parkinson disease diagnosed before TKA was associated with a slightly higher 5-year adjusted hazard of cerebrovascular events (adjusted HR 1.11 [95% confidence interval (CI) 1.07 to 1.16]; p < 0.001) but not with cardiovascular events, periprosthetic fracture, or PJI. Among patients with Parkinson disease diagnosed ≤ 5 years before TKA, cardiovascular events (adjusted HR 1.05 [95% CI 1.01 to 1.10]; p = 0.02) and cerebrovascular events (adjusted HR 1.14 [95% CI 1.09 to 1.18]; p < 0.001) were associated with slightly higher adjusted hazards than in matched patients without Parkinson disease. These associations were not observed in patients with Parkinson disease diagnosed > 5 years before TKA. Time-window analyses in patients diagnosed ≤ 5 years before TKA showed a small early inverse association for cardiovascular events at 6 months and a small positive association by 5 years. Periprosthetic fracture and periprosthetic joint infection were not increased across interval subgroups.\n\nCONCLUSION: These findings should not be interpreted as supporting routine cardiovascular or cerebrovascular screening solely because a patient has Parkinson disease. Rather, Parkinson disease status and the diagnosis-to-TKA interval may help surgeons counsel patients and identify selected individuals who warrant multidisciplinary perioperative assessment of vascular risk factors, autonomic symptoms, blood pressure instability, and Parkinson disease medication management. Future studies should incorporate clinical Parkinson disease severity, frailty, mobility, and competing mortality to improve absolute risk prediction and identify patients who may benefit from additional preoperative medical review.\n\nLEVEL OF EVIDENCE: Level III, therapeutic study.",
+          "doi": "10.1097/CORR.0000000000004093",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2414-2426",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "73-84",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43111983/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004045",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42837682/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004093",
           "journal_key": "corr"
         },
         {
-          "pmid": "42628020",
-          "title": "CORR Insights®: Resistance or Virulence: Which Staphylococcus aureus Genes Are Associated With Poor Clinical Outcomes in Pediatric Acute Hematogenous Osteomyelitis?",
+          "pmid": "42980376",
+          "title": "CORR Insights®: Is the Parkinson Disease Diagnosis-to-Surgery Interval Associated With 5-year Vascular and Periprosthetic Outcomes After TKA? A Nationwide Large-database Study.",
           "authors": [
-            "Reinker KA"
+            "Meermans G"
           ],
           "abstract": "",
-          "doi": "10.1097/CORR.0000000000004084",
+          "doi": "10.1097/CORR.0000000000004142",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2427-2429",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "85-87",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42628020/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004084",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42980376/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004142",
           "journal_key": "corr"
         },
         {
-          "pmid": "42413941",
-          "title": "Kyphotic Scapular Posture Increases Posterior Deltoid Demand and Acromial-Spine Strain During Shoulder Motion: A Cadaver Study.",
+          "pmid": "42714392",
+          "title": "CORR Insights®: Foot Shape Changes During Pregnancy and Postpartum Are Associated With Patient Pain and Function.",
           "authors": [
-            "Haddara M",
-            "Sun K",
-            "Hasler J",
-            "Tomka J",
-            "Bokor D",
-            "Zumstein MA",
-            "Appleyard R",
-            "Raniga S"
+            "Stockwell E"
           ],
-          "abstract": "BACKGROUND: Scapulothoracic posture is known to influence shoulder mechanics, with kyphotic (type C) alignment associated with altered scapular orientation and muscle balance. However, the biomechanical consequences of scapular posture on individual muscle loading and bone strain remain poorly defined, limiting the ability to tailor surgical planning and rehabilitation to a patient's baseline alignment.\n\nQUESTIONS/PURPOSES: (1) Does a type C posture alter deltoid recruitment and rotator cuff loading patterns compared with a type A upright posture across dynamic shoulder motions? (2) Does type C posture alter acromial and scapular spine strain compared with type A alignment?\n\nMETHODS: Six fresh-frozen cadaveric shoulders (mean ± SD age 53 ± 10 years; 5 males, 1 female) were tested using a validated dynamic shoulder simulator capable of independently actuating eight muscle groups (supraspinatus, infraspinatus, teres minor, upper and lower subscapularis, and anterior, middle, and posterior deltoid) and measuring acromial and scapular spine bone strain across Levy zones 1, 2, and 3 (subdivided into 3A and 3B). Each specimen was positioned in either a type A upright (scapulothoracic upward rotation 5°, anterior tilt 13°, internal rotation 30°) or kyphotic type C scapular alignment (upward rotation 6.4°, anterior tilt 23.5°, internal rotation 49.2°) via a 6-DOF Stewart platform. Humerothoracic kinematics were imposed across postures during forward flexion, scapular plane elevation, and weighted (1 kg) internal and external rotation. Continuous muscle forces and acromial-spine strains (Levy zones 1 to 3B) were recorded. Repeated-measures ANOVA was used to evaluate group differences using joint angle (1° increments) as the within-subject factor, with only significant (p < 0.05) spans of ≥ 5° reported because smaller differences (even if detectable in this model) probably would be too small to be perceived clinically.\n\nRESULTS: Type C posture shifted deltoid recruitment posteriorly across all tested motions, with posterior deltoid force greater and anterior deltoid force lower; the largest differences during scapular plane elevation were at terminal elevation for the anterior deltoid (type A 96.8 ± 14.5 N versus type C 60.5 ± 19.3 N, mean difference -36.4 [95% confidence interval (CI) -53.7 to -19.1]; p = 0.003) and at mid-elevation for the posterior deltoid (type A 25.6 ± 10.8 N versus type C 60.6 ± 12.2 N, mean difference 35.0 [95% CI 22.4 to 47.7]; p < 0.001). Rotator cuff responses were motion dependent, with supraspinatus and infraspinatus forces varying by task and arc. Type C posture increased scapular spine strain during forward flexion and weighted axial rotation, with the largest increase in zone 3B during forward flexion (type A 261 ± 248 µε versus type C 653 ± 249 µε, mean difference 392 [95% CI 42.2 to 741.5]; p = 0.04), representing a 150% increase in the region of highest clinical fracture risk. Strain did not differ between postures during scapular plane elevation.\n\nCONCLUSION: A type C posture increases posterior deltoid demand and acromial-spine strain while reducing anterior deltoid contribution. These findings suggest posture-dependent mechanical inefficiency rather than joint restriction as a potential driver of reduced shoulder performance in individuals with kyphosis. Preoperative CT-based posture classification may help surgeons anticipate the posterior shift in deltoid demand and elevated acromial strain associated with type C alignment, informing implant positioning decisions to account for the reduced anterior deltoid mechanical advantage in this group.\n\nCLINICAL RELEVANCE: Patients with type C kyphotic scapular alignment experience greater posterior deltoid demand and elevated acromial spine strain during routine shoulder movements compared with those with type A upright alignment. Incorporating scapular posture assessment into preoperative planning may help surgeons identify patients with reduced anterior deltoid mechanical advantage and adjust implant positioning accordingly, while guiding rehabilitation specialists to prioritize anterior deltoid strengthening to reduce fatigue and acromial overload risk in this group.",
-          "doi": "10.1097/CORR.0000000000004053",
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004118",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2430-2444",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "102-103",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42413941/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004053",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42714392/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004118",
           "journal_key": "corr"
         },
         {
-          "pmid": "42612191",
-          "title": "CORR Insights®: Kyphotic Scapular Posture Increases Posterior Deltoid Demand and Acromial-Spine Strain During Shoulder Motion: A Cadaver Study.",
+          "pmid": "42406476",
+          "title": "Which Factors Are Associated With Death, Local Recurrence, and Perioperative Complications After En Bloc Resection for Primary Malignant Tumors of the Mobile Spine?",
           "authors": [
-            "Koh JL"
+            "Jiang J",
+            "Wei R",
+            "Cai Z",
+            "Yang R",
+            "Tang X"
           ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004103",
+          "abstract": "BACKGROUND: Primary malignant tumors of the mobile spine are rare but aggressive, and treatment decisions must balance oncologic control against neurologic risk, perioperative morbidity, and reconstruction durability. Because en bloc resection is technically demanding and associated with substantial morbidity, clinically important unanswered questions include which factors are associated with death and local recurrence after surgery, how prior procedure or local recurrence affects outcomes, and how often complications and revision for mechanical instrumentation problems occur.\n\nQUESTIONS/PURPOSES: (1) What were the overall survival outcomes after en bloc resection, and which factors were associated with death? (2) What were the local recurrence-free survival outcomes after en bloc resection, and which factors-particularly margin status and prior procedure or local recurrence-were associated with local recurrence? (3) What were the proportions and patterns of perioperative complications, postoperative neurologic deterioration, and revision for mechanical instrumentation problems?\n\nMETHODS: We performed a retrospective comparative study using a longitudinally maintained institutional registry at a tertiary referral musculoskeletal tumor center. The study end date was set at December 2023; two patients who underwent surgery after that date were excluded because they no longer met the temporal inclusion criteria. Between August 2007 and December 2023, we included 70 patients with primary malignant tumors of the mobile spine who underwent planned en bloc resection when an oncologically appropriate margin was judged technically feasible and durable local control was expected to provide clinical benefit. Among these 70 patients, 84% (59 of 70) achieved at least 2 years of surveillance, 13% (9 of 70) died within 2 years, and 3% (2 of 70) were lost to follow-up before 2 years for reasons other than death. In addition, 14% (10 of 70) had not been seen within the last 5 years, although 9 of those 10 had already died. The mean ± SD age was 36 ± 17 years, 66% (46 of 70) were male, and chondrosarcoma was the most common histologic subtype, accounting for 33% (23 of 70) of patients. Tumors were staged using the Enneking and Weinstein-Boriani-Biagini systems. Overall survival and local recurrence-free survival were estimated using Kaplan-Meier methods, and factors associated with these outcomes were evaluated using Cox regression. Factors associated with perioperative complications were evaluated using multivariable logistic regression.\n\nRESULTS: Overall survival after en bloc resection was 67.0% at 5 years (95% confidence interval [CI] 54.3% to 79.7%). In the multivariable Cox model, high-grade tumor (HR 8.9 [95% CI 1.1 to 70.3]; p = 0.04), marginal margin (HR 4.4 [95% CI 1.1 to 17.5]; p = 0.04), and intralesional margin (HR 11.3 [95% CI 2.8 to 46.1]; p = 0.001) were associated with a higher hazard of death. Local recurrence-free survival was 67.5% at 5 years (95% CI 55.0% to 80.0%), and local recurrence developed in 31% (22 of 70) of patients. In the multivariable Cox model, prior intralesional procedure, open biopsy, or local recurrence (HR 2.9 [95% CI 1.2 to 7.1]; p = 0.02), marginal margin (HR 4.6 [95% CI 1.2 to 17.8]; p = 0.03), and intralesional margin (HR 9.7 [95% CI 2.6 to 36.5]; p = 0.001) were associated with a higher hazard of local recurrence. Perioperative complications occurred in 50% (35 of 70) of patients, including 18 major complication events. Postoperative neurologic deterioration occurred in 17% (12 of 70) of patients and was more frequent in patients with prior procedure or local recurrence than in those with no prior procedure other than core needle biopsy (31% [8 of 26] versus 9% [4 of 44], OR 4.4 [95% CI 1.2 to 16.7]; p = 0.02). Revision for mechanical instrumentation problems occurred in 6% (4 of 70) of patients; all four revisions were performed for posterior rod fracture. Although revision was more frequent in patients reconstructed with titanium mesh cages than in those reconstructed with three-dimensionally-printed vertebral body prostheses (30% [3 of 10] versus 2% [1 of 52], OR 21.9 [95% CI 2.0 to 240.2]; p = 0.01), no anterior column construct failed or required revision.\n\nCONCLUSION: For selected patients with primary malignant tumors of the mobile spine, en bloc resection can provide durable local control, but the likelihood of benefit depends on achieving an oncologically appropriate margin and avoiding unplanned intralesional procedures or open biopsy before referral. These findings support early referral to specialized centers, image-guided biopsy rather than unplanned open procedures, and multidisciplinary planning before definitive surgery. Future multicenter studies should incorporate tumor-specific analyses and longitudinal functional outcomes to better guide patient selection and counseling.\n\nLEVEL OF EVIDENCE: Level III, therapeutic study.",
+          "doi": "10.1097/CORR.0000000000004055",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2445-2447",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "104-116",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42612191/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004103",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42406476/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004055",
           "journal_key": "corr"
         },
         {
-          "pmid": "42607041",
-          "title": "Letter to the Editor: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instruments in TKA.",
+          "pmid": "42456151",
+          "title": "Are Early-career Orthopaedic Oncologists Performing Fewer Tumor Surgeries as the Number of Fellowships Increase?",
           "authors": [
-            "Bellaire LL"
+            "O'Brien AC",
+            "Farmer SH",
+            "Koyada PK",
+            "Ata A",
+            "DiCaprio MR"
           ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004088",
+          "abstract": "BACKGROUND: Orthopaedic oncology is a low-volume subspecialty in which early-career surgeons may not receive adequate tumor case volume to develop and maintain proficiency. This risk may be greater as more orthopaedic residency graduates pursue tumor training. Surgeons may increasingly complete additional fellowship training in anticipation of low tumor volume and institutional pressure to reach specific clinical metrics. Since Duchman and Miller's report, the number of tumor fellowship positions has continued to grow, and it is unclear how these changes have influenced early-career operative experience with complex tumor cases.\n\nQUESTIONS/PURPOSES: Over the last 22 years: (1) Has the number of candidates completing fellowship in orthopaedic oncology changed over time? (2) Have the volume and proportion of tumor versus nontumor cases reported during the American Board of Orthopaedic Surgery (ABOS) Part II Oral Examination case collection period changed over time? (3) What are the temporal trends in multifellowship training, including the proportion of surgeons completing one or more additional fellowships?\n\nMETHODS: The ABOS Part II Oral Examination Case List Database was queried for candidates reporting completion of an orthopaedic oncology fellowship between January 1, 2002, and December 31, 2023. Cases were classified using both Current Procedural Terminology (CPT) and ICD-9 and ICD-10 codes to identify tumor-related diagnoses; remaining cases were categorized as trauma, adult reconstruction, or other. In this paper we refer to cases (for instance, an individual operation), and a case could have multiple CPT codes and thus multiple procedures. Any time a case had multiple procedures (or CPT codes), it was categorized as a tumor case if any single CPT code, or ICD code, reflected tumor procedure or diagnosis. Fifteen candidates reporting no tumor procedures during the collection period were excluded. Linear and logistic regression were used to evaluate temporal trends. Additional fellowship training was recorded, and procedure distribution was compared between oncology-only and multifellowship candidates.\n\nRESULTS: The number of candidates increased over time, with the median (range) annual number rising from 9 (7 to 15) in 2002 to 2012 to 16 (10 to 21) in 2013 to 2023 (p = 0.002). The mean percentage and count of tumor cases per candidate decreased by 3.1 percentage points (95% confidence interval [CI] 0.9 to 5.3; p = 0.005) and 6.1 cases (95% CI 3.6 to 8.6; p < 0.001) per 5-year increment, respectively. The odds of completing multiple fellowships increased over time (OR 1.4 per 5-year increment [95% CI 1.2 to 1.8]; p = 0.001). Candidates with multiple fellowships reported a lower mean ± SD percentage of tumor cases (26% ± 2% versus 43% ± 2%; p < 0.001) and mean number of tumor cases (29.3 ± 2.7 versus 48.4 ± 2.9; p < 0.001) than oncology-only candidates.\n\nCONCLUSION: Although the number of early-career orthopaedic oncologists increased over the study period, both the proportion and absolute number of tumor cases declined and multifellowship training became more common.\n\nCLINICAL RELEVANCE: These findings suggest that early-career orthopaedic oncologists are entering practice with declining tumor case exposure without clearly defined thresholds for maintaining oncologic proficiency. In the absence of established volume-outcome benchmarks in orthopaedic oncology, our results highlight the need for future studies to define minimum case volumes associated with improved patient outcomes. At a systems level, the continued expansion of fellowship-trained surgeons despite the relative rarity of musculoskeletal tumors warrants evaluation of workforce alignment, including the number of fellowship positions and the potential role of regionalized referral networks to concentrate tumor care. For individual surgeons, these data support consideration of strategic employment at established referral centers or in areas with sufficient catchment populations to support a high oncologic volume. Supplementing tumor surgery with related procedures (such as level 1 trauma, adult reconstruction, or spine) may help maintain operative skillsets in lower volume environments. Further research is needed to determine whether such strategies mitigate potential volume-related differences in outcomes and to guide evidence-based recommendations for training and early-career practice.",
+          "doi": "10.1097/CORR.0000000000004064",
           "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2448-2449",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42607041/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004088",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42837674",
-          "title": "Reply to the Letter to the Editor: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instruments in TKA.",
-          "authors": [
-            "Monadjemi S",
-            "Villatte G",
-            "Erivan R",
-            "Descamps S"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004158",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2450-2452",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42837674/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004158",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42640950",
-          "title": "Letter to the Editor: Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Inflammatory Response After Lumbar Spine Surgery?",
-          "authors": [
-            "Li D",
-            "Ye S"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004110",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2453",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42640950/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004110",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42771009",
-          "title": "Reply to the Letter to the Editor: Do Perineural Dexamethasone and Dexmedetomidine Improve Analgesia and Inflammatory Response After Lumbar Spine Surgery?",
-          "authors": [
-            "Reysner T",
-            "Ciftci B",
-            "Alver S",
-            "Wieczorowska-Tobis K",
-            "Neumann-Podczaska A",
-            "Reysner M"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004132",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2454-2455",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42771009/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004132",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42771440",
-          "title": "Letter to the Editor: Is a Resorbable Citrate-based Bioceramic Device Associated With Osseous Integration? An Early Retrospective MRI Analysis.",
-          "authors": [
-            "Sağlıcak H"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004140",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2456-2457",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42771440/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004140",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42879240",
-          "title": "Reply to the Letter to the Editor: Is a Resorbable Citrate-based Bioceramic Device Associated With Osseous Integration? An Early Retrospective MRI Analysis.",
-          "authors": [
-            "Berberian WS",
-            "Day J",
-            "Schon L"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004163",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2458-2459",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42879240/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004163",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42550041",
-          "title": "Letter to the Editor: A Novel Classification System for Fifth Metatarsal Base Fractures Is Reliable and Clinically Validated.",
-          "authors": [
-            "Bolaños Bermúdez IA",
-            "Ariza Echavarría DM",
-            "Vallejo AD",
-            "Páez Rueda HD"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004091",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2460-2461",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42550041/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004091",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42809313",
-          "title": "Reply to the Letter to the Editor: A Novel Classification System for Fifth Metatarsal Base Fractures Is Reliable and Clinically Validated.",
-          "authors": [
-            "Marcus RE",
-            "Rascoe AS",
-            "Pasternack J",
-            "Guyton GP"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004148",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2462-2463",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42809313/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004148",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42447387",
-          "title": "Letter to the Editor: What Factors and Patient-reported Outcome Measures Are Associated With Stress Fracture After Periacetabular Osteotomy?",
-          "authors": [
-            "Qin K",
-            "Xu Y",
-            "Liang W"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004065",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2464-2465",
-          "pub_types": [
-            "Letter"
-          ],
-          "section": "Letter",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42447387/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004065",
-          "journal_key": "corr"
-        },
-        {
-          "pmid": "42993527",
-          "title": "Erratum to: Can Orthopaedic Surgery Go Green? Environmental Footprint of Disposable Versus Reusable Instruments in TKA.",
-          "authors": [
-            "Monadjemi S",
-            "Villatte G",
-            "Erivan R",
-            "Descamps S"
-          ],
-          "abstract": "",
-          "doi": "10.1097/CORR.0000000000004156",
-          "journal_ta": "Clin Orthop Relat Res",
-          "volume": "484",
-          "issue": "12",
-          "pub_year": "2026",
-          "pub_month": "Dec",
-          "pages": "2466",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "117-127",
           "pub_types": [
             "Journal Article"
           ],
           "section": "Article",
-          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42993527/",
-          "doi_url": "https://doi.org/10.1097/CORR.0000000000004156",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42456151/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004064",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42993716",
+          "title": "CORR Insights®: Are Early-career Orthopaedic Oncologists Performing Fewer Tumor Surgeries as the Number of Fellowships Increase?",
+          "authors": [
+            "Woo EJ"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004089",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "128-130",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42993716/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004089",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42475485",
+          "title": "What Is the Diagnostic Accuracy of Clinical Examination and Dynamic Radiographs for Acute Vertebral Compression Fractures in Older Adults? A Prospective Study.",
+          "authors": [
+            "Yamamoto N",
+            "Shibata M",
+            "Konishi M",
+            "Tomita Y"
+          ],
+          "abstract": "BACKGROUND: MRI is considered the reference standard for diagnosing acute vertebral compression fractures (VCFs), but its limited availability in many clinical settings necessitates alternative diagnostic strategies. The diagnostic accuracy of clinical examination and dynamic radiographs in a prospective setting remains insufficiently established.\n\nQUESTIONS/PURPOSES: (1) What is the diagnostic accuracy of clinical examination findings for detecting acute VCFs? (2) What is the diagnostic accuracy of dynamic radiographs at the patient and vertebral levels? (3) Can a stepwise diagnostic approach integrating clinical examination and dynamic radiographs increase the posttest probability of acute VCF compared with the pretest probability?\n\nMETHODS: Between April 2025 and February 2026, a total of 136 patients age 50 years or older presented with acute low back or thoracolumbar back pain within 3 weeks of onset and were clinically suspected of having an acute VCF. All 136 patients were invited to participate in this prospective study evaluating the diagnostic accuracy of clinical examination and dynamic radiographs for the diagnosis of acute VCF. Of those, all 136 patients agreed to participate, and all 136 had full data sets that were analyzed. The mean ± SD age was 85 ± 8 years, and 71% (97 of 136) were female. We applied the following clinical examination elements in this order: clinical examination was performed first and included history of low-energy trauma, the closed-fist percussion test, and turning-over ability in bed. A positive closed-fist percussion test result was defined as localized pain anatomically corresponding to the suspected vertebral level. Dynamic radiographs were obtained after the initial clinical examination when clinical suspicion of VCF remained and were used as confirmatory tests. These included sitting lateral and supine flexion-extension lateral views. A positive dynamic radiographic test result was defined as a decrease in vertebral body height or a new morphologic change compared with the neutral supine image. MRI was used as the primary reference standard in 63% (86 of 136) of patients; 95% (82 of 86) of these patients underwent MRI within 7 days of the initial radiographic assessment. For patients unable to undergo MRI, CT was used in 28% (38 of 136) and sequential radiographs in 9% (12) as predefined alternative reference standards. A reference standard test was given to every study participant regardless of the result of the clinical examination or the results of dynamic radiographs. A positive MRI result was defined as signal change consistent with bone marrow edema within the vertebral body. A positive CT result was defined as vertebral body collapse or endplate or cortical disruption consistent with an acute compression fracture. A positive result on sequential radiographs was defined as progressive vertebral collapse or a new vertebral deformity during follow-up. Sensitivity, specificity, and likelihood ratios were calculated for each clinical examination maneuver at the patient level. For dynamic radiographs, these diagnostic accuracy measures were calculated at both the patient and vertebral levels. To answer the third research question, we used Bayesian updating to estimate whether a stepwise diagnostic approach integrating clinical examination and dynamic radiographs increased the posttest probability of acute VCF compared with the pretest probability.\n\nRESULTS: The closed-fist percussion test demonstrated the highest sensitivity among clinical findings (93% [95% confidence interval (CI) 87% to 97%]) but low specificity (20% [95% CI 9% to 38%]). At the patient level, sitting radiographs showed the best overall diagnostic performance, with sensitivity of 77% (95% CI 65% to 85%) and specificity of 86% (95% CI 68% to 95%). At the vertebral level, sitting radiographs achieved very high specificity (99% [95% CI 98% to 99%]) and a strong positive likelihood ratio (positive likelihood ratio = 51), indicating strong rule-in capability. Flexion-extension radiographs demonstrated lower sensitivity (60% [95% CI 47% to 72%]) but high specificity (95% [95% CI 93% to 96%]). A sequential diagnostic approach increased the posttest probability of VCF from 22% to 97%.\n\nCONCLUSION: The closed-fist percussion test may be useful for initial screening, whereas sitting radiographs provide strong confirmatory value. A stepwise diagnostic approach integrating clinical examination and dynamic radiographs may improve diagnostic efficiency and support more selective use of MRI in routine clinical practice; we have created a freely available online tool to help surgeons make these decisions at the point of care ( https://norio-yamamoto.github.io/vcf-bayesian-simulator/ ).\n\nLEVEL OF EVIDENCE: Level II, diagnostic study.",
+          "doi": "10.1097/CORR.0000000000004071",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "131-140",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42475485/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004071",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42679348",
+          "title": "CORR Insights®: What Is the Diagnostic Accuracy of Clinical Examination and Dynamic Radiographs for Acute Vertebral Compression Fractures in Older Adults? A Prospective Study.",
+          "authors": [
+            "Cheung JPY"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004102",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "141-143",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42679348/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004102",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42821998",
+          "title": "Disruption of Intrinsic Healing Elements Does Not Alter Early Functional or Mechanical Outcomes After Zone II Flexor Tendon Repair in a Large-animal Model.",
+          "authors": [
+            "Selim OA",
+            "Yousefi F",
+            "Flath NL",
+            "Adam EA",
+            "Amadio PC",
+            "Moran SL",
+            "Zhao C"
+          ],
+          "abstract": "BACKGROUND: Loss of finger motion after zone II flexor tendon repair remains common and is largely caused by adhesion formation. Although intrinsic vascular and cellular contributions to tendon healing have been examined in canine, avian, and primate models, prior studies have emphasized biochemical or perfusion-based endpoints without comprehensive assessment of functional and mechanical outcomes after clinically relevant repair. Consequently, the influence of intrinsic healing elements on early postoperative function remains unclear. In this study, we employed a novel avian model of intrasynovial (zone II) tendon injury, which enables clinically relevant operative repair, postoperative rehabilitation, and quantitative assessment of tendon function and biomechanics, to investigate the contribution of intrinsic healing elements to tendon repair.\n\nQUESTIONS/PURPOSES: (1) Does operative ablation of intrinsic healing elements worsen early ROM after zone II flexor tendon repair? (2) Does disruption of intrinsic pathways increase adhesion formation, as measured by normalized work of flexion and gross adhesion scores? (3) Does intrinsic tendon component ablation compromise mechanical properties, including ultimate load to failure and stiffness? (4) Does removal of intrinsic elements alter the expression of fibrotic and matrix-related genes during early healing?\n\nMETHODS: Using a clinically relevant, large-animal avian ( Meleagris gallopavo ) model of zone II flexor tendon repair, flexor digitorum longus (FDL) tendons underwent sharp transection and primary repair and were assigned to one of four groups: (1) control repair with intact intrinsic elements (3 weeks postinjury, n = 11; 6 weeks postinjury, n = 18), (2) vincular ligation and transection (3 weeks postinjury, n = 12; 6 weeks postinjury, n = 16), (3) tenocyte cryoablation via intraoperative freeze-thaw devitalization (3 weeks postinjury, n = 13; 6 weeks postinjury, n = 13), or (4) complete tendon devitalization (3 weeks postinjury, n = 13; 6 weeks postinjury, n = 16). A total of 112 male and female birds were used for this study. Harvested tendons were evaluated at 3 and 6 weeks postoperatively. Outcomes included interphalangeal ROM, normalized work of flexion, semiquantitative gross adhesion scoring, ultimate load to failure, stiffness, qualitative histologic assessment, qualitative immunofluorescence, and quantitative PCR for fibrotic and matrix-related genes.\n\nRESULTS: Operative ablation of the intrinsic healing elements did not worsen total ROM and/or increase normalized work of flexion. All experimental groups demonstrated reduced total ROM of the operative digit at 3 weeks postoperatively compared with the contralateral nonoperative digit: mean ± SD control repair with intact intrinsic healing elements (50° ± 10° versus 14° ± 6°, mean difference 36.41° [95% confidence interval (CI) 26.87° to 45.94°]; p < 0.001), vincular disruption group (50° ± 10° versus 14° ± 7°, mean difference 35.97° [95% CI 21.44° to 45.51°]; p < 0.001), tenocyte cryoablation group (50° ± 10° versus 15° ± 8°, mean difference 35.27° [95% CI 25.99° to 44.55°]; p < 0.001), and complete tendon devitalization group (50° ± 10° versus 11° ± 4°, mean difference 38.97° [95% CI 29.44° to 48.50°]; p < 0.001). However, no differences between the groups were detected. Similarly, the total ROM was impaired at 6 weeks postinjury compared with the nonoperative digit in all groups. We did not detect any differences between the groups, and results did not demonstrate time-dependent differences between the two time points. Furthermore, normalized work of flexion, a proxy for peritendinous adhesion severity, was increased in all experimental groups at 3 weeks postinjury: mean ± SD control repair with intact intrinsic healing elements (0 ± 0 N mm/° versus 4 ± 3 N mm/°, mean difference -3.33 [95% CI -5.73 to -0.93]; p = 0.003), vincular disruption group (0 ± 0 N mm/° versus 4 ± 2 N mm/°, mean difference -3.09 [95% CI -5.49 to -0.69]; p = 0.006), tenocyte cryoablation group (0 ± 0 N mm/° versus 3 ± 2 N mm/°, mean difference -2.99 [95% CI -5.33 to -0.66]; p = 0.006), and complete tendon devitalization group (0 ± 0 N mm/° versus 4 ± 2 N mm/°, mean difference -3.31 [95% CI -5.70 to -0.91]; p = 0.003). However, no group differences were detected. At the 6-week follow-up, the normalized work of flexion was also elevated in all groups without any differences between the treatments. Furthermore, the integrity of the tendon intrinsic components has been presumed to be a major determinant of flexor tendon healing strength after zone II tendon repair. However, our results do not support this assumption. At both time points, there were no differences in ultimate load and stiffness between the experimental groups, and there were no group × time interaction effects. Additionally, structural removal of the intrinsic healing elements did not result in meaningful qualitative histologic differences in extrinsic fibrosis, neovascularization, or collagen fiber organization. The profibrotic gene, transforming growth factor beta induced (TGFBI), was upregulated in all experimental groups compared with the normal FDL tendon. Matrix remodeling, measured by matrix metalloproteinase 7 (MMP7) activity, was also activated in all groups relative to the normal FDL tendon. However, no differences were detected between the groups.\n\nCONCLUSION: Operative ablation of intrinsic healing elements, including the flexor vincular system and resident tenocytes, did not worsen early ROM, adhesion formation, or mechanical properties after zone II flexor tendon repair in a clinically relevant large-animal model. Early healing was characterized by a robust fibrovascular response across all groups, indicating that extrinsic mechanisms predominate during the early reparative phase. Paradigms that modulate the extrinsic tendon healing mechanisms could represent a more viable approach to flexor tendon healing outcomes than focusing on bolstering the intrinsic components.\n\nCLINICAL RELEVANCE: Our findings suggest that early functional recovery in this model may depend more on modulation of the extrinsic fibrotic response than on preservation of intrinsic vascular or cellular elements, supporting the development of antiadhesion therapies. Additional preclinical studies are needed to identify the cellular niches that drive extrinsic fibrosis and adhesion formation, determine whether they can be selectively modulated without impairing tendon healing, and establish the translational relevance of these mechanisms across species before clinical application.",
+          "doi": "10.1097/CORR.0000000000004149",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "144-162",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42821998/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004149",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "43002099",
+          "title": "CORR Insights®: Disruption of Intrinsic Healing Elements Does Not Alter Early Functional or Mechanical Outcomes After Zone II Flexor Tendon Repair in a Large-animal Model.",
+          "authors": [
+            "Beredjiklian PK"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004196",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "163-165",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43002099/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004196",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42771467",
+          "title": "Letter to the Editor: How Is Lumbar Fusion Associated With Compensatory Hip Motion After THA?",
+          "authors": [
+            "Yang S",
+            "Zhang H"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004150",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "166-167",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42771467/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004150",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42841855",
+          "title": "Reply to the Letter to the Editor: How Is Lumbar Fusion Associated With Compensatory Hip Motion After THA?",
+          "authors": [
+            "Tokuyasu H",
+            "Tsushima E"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004154",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "168-169",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42841855/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004154",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42640620",
+          "title": "Letter to the Editor: Virtue Ethics in a Value-driven World: Bringing a Knife to a Gunfight.",
+          "authors": [
+            "Sharma P",
+            "Sharma G"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004111",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "170-171",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42640620/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004111",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42714349",
+          "title": "Reply to the Letter to the Editor: Virtue Ethics in a Value-driven World: Bringing a Knife to a Gunfight.",
+          "authors": [
+            "Humbyrd CJ"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004126",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "172",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42714349/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004126",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "43117941",
+          "title": "Letter to the Editor: JBJS , The Bone & Joint Journal , and Clinical Orthopaedics and Related Research Require Prospective Registration of Randomized Clinical Trials-Why Is This Important?",
+          "authors": [
+            "Çelik D"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004129",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "173-174",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117941/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004129",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42757944",
+          "title": "Letter to the Editor: Synovial Fluid Leukocyte Count and Differential Are Poor Standalone Rule-in Tests for Periprosthetic Joint Infection: Results of a Methodological Audit and Reanalysis of the 2025 Meta-analysis Underpinning the Unified Periprosthetic Joint Infection Criteria.",
+          "authors": [
+            "Sousa R",
+            "Clauss M",
+            "Ribau A",
+            "Sabater-Martos M"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004130",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "175-176",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42757944/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004130",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42841938",
+          "title": "Reply to the Letter to the Editor: Synovial Fluid Leukocyte Count and Differential Are Poor Standalone Rule-in Tests for Periprosthetic Joint Infection: Results of a Methodological Audit and Reanalysis of the 2025 Meta-analysis Underpinning the Unified Periprosthetic Joint Infection Criteria.",
+          "authors": [
+            "Parthasarathi A",
+            "Setoguchi S",
+            "Kupchak P",
+            "Donnelly P",
+            "Kardos K",
+            "McLaren AC",
+            "Fillingham YA",
+            "Levine BR",
+            "Deirmengian C"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004164",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "177-178",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42841938/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004164",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42696649",
+          "title": "Letter to the Editor: CORR Insights®: Are LGBTQ+ Allyship Symbols Associated With Patient Trust in the Orthopaedic Surgeon? A Dual Cohort Study.",
+          "authors": [
+            "Rogerson A",
+            "Bellamy J",
+            ",Pride Ortho Board of Directors"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004115",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "179-180",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42696649/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004115",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "43002114",
+          "title": "Reply to the Letter to the Editor: CORR Insights®: Are LGBTQ+ Allyship Symbols Associated With Patient Trust in the Orthopaedic Surgeon? A Dual Cohort Study.",
+          "authors": [
+            "Nolan BM"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004197",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "181",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43002114/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004197",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "42771443",
+          "title": "Letter to the Editor: The Forward Movement: Amplifying Black Voices on Race and Orthopaedics-The Hidden Organizational Tax of Bias.",
+          "authors": [
+            "Melamed E"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004141",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "182",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42771443/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004141",
+          "journal_key": "corr"
+        },
+        {
+          "pmid": "43253094",
+          "title": "Erratum to: Cigarette Smoking Was Not Associated With Lower Odds of Radiographic Fusion After Combined TLIF and Posterolateral Lumbar (270°) Arthrodesis: A CT-based Retrospective Cohort Evaluation.",
+          "authors": [
+            "Ohana N",
+            "Benharroch D",
+            "Abu-Gameh A",
+            "Koch JE",
+            "Baruch Y",
+            "Schleifer D",
+            "Engel I"
+          ],
+          "abstract": "",
+          "doi": "10.1097/CORR.0000000000004192",
+          "journal_ta": "Clin Orthop Relat Res",
+          "volume": "485",
+          "issue": "1",
+          "pub_year": "2027",
+          "pub_month": "Jan",
+          "pages": "183-186",
+          "pub_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43253094/",
+          "doi_url": "https://doi.org/10.1097/CORR.0000000000004192",
           "journal_key": "corr"
         }
       ]
@@ -7659,9 +7705,11 @@
           "pub_month": "Jan",
           "pages": "",
           "pub_types": [
-            "Journal Article"
+            "Journal Article",
+            "Observational Study",
+            "Validation Study"
           ],
-          "section": "Article",
+          "section": "Observational Study",
           "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42982638/",
           "doi_url": "https://doi.org/10.1016/j.injury.2026.113881",
           "journal_key": "injury"
