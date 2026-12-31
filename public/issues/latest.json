@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:46:07Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:57:41Z",
   "counts": {
     "articles": 309,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 1
+    "new_issues": 0
   },
   "groups": [
     {
@@ -1873,7 +1873,7 @@
       "issue": "1",
       "pub_year": "2027",
       "pub_month": "Jan",
-      "is_new": true,
+      "is_new": false,
       "count": 34,
       "articles": [
         {
