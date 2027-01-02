@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:27:02Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:08:18Z",
   "counts": {
     "articles": 297,
     "journals_with_articles": 10,
     "journals_searched": 11,
-    "new_issues": 2
+    "new_issues": 0
   },
   "groups": [
     {
@@ -16,7 +16,7 @@
       "issue": "1",
       "pub_year": "2027",
       "pub_month": "Jan",
-      "is_new": true,
+      "is_new": false,
       "count": 23,
       "articles": [
         {
@@ -724,7 +724,7 @@
       "issue": "1",
       "pub_year": "2027",
       "pub_month": "Jan",
-      "is_new": true,
+      "is_new": false,
       "count": 13,
       "articles": [
         {
